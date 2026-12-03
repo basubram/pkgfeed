@@ -37314,11 +37314,11 @@ Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
 Depends: busybox, dosfstools, e2fsprogs-mke2fs, initramfs-framework-base, parted, util-linux-blkid
 Recommends: busybox-syslog
 Filename: ./initramfs-module-install-efi_1.0-r0_amd64.deb
-Size: 3896
-MD5sum: b0e4265f420197870fa9b4cd01e1ad96
-SHA1: 79e86097d2ea9a3b5c68e21bbaa8620e103e8074
-SHA256: a1d7f70f3665d7858512b85603e833a7cf95caa48c5ab29c3fa7de00594d8dee
-SHA512: d1fbd3e1f659059279e2bd8f8f51eea7ad7f6c181f95cc060bbba8e3e85cc4abe48c67c72a38b3125621571f83befa27350b0fa33ba8b26762b05d346c44fbb4
+Size: 3948
+MD5sum: 13adf88292b978ee4d3d53b0e3bea640
+SHA1: 41be76715a53e082f8dd8e914b50077d4eda1180
+SHA256: e7c8dafa7e0925244017b704b234ed2e3f48e0f8fefebd9b23cffc2d89a71309
+SHA512: 9d44b924cac9b91190b01acea6ec954ef4f90309ce6bf8288ad8df1d03a69383dab59fa5de0902da108cf75d2d97f47bcffeb44a407ccb58114557fe1ae9d787
 Description: initramfs-framework module for EFI installation option
  initramfs-framework module for EFI installation option.
 OE: initramfs-module-install-efi
@@ -74710,13 +74710,13 @@ Priority: optional
 Section: base
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
 Depends: autoconf, automake, binutils, bison, cmake, cpp, cpp-symlinks, diffutils, flex, g++, g++-symlinks, gcc, gcc-symlinks, gfortran, gfortran-symlinks, git, glib-2.0-dev, glibc-dev, gstreamer1.0-dev, ldd, libdrm-dev, libegl-mesa-dev, libgbm-dev, libgcc-dev, libgfortran-dev, libgl-mesa-dev, libgles1-mesa-dev, libgles2-mesa-dev, libgpiod-dev, libinput-dev, libstdc++-dev, libtool, libxkbcommon-dev, m4, make, mesa-dev, ncurses-dev, ninja, openssl-dev, packagegroup-core-buildessential, patch, perl-dev, pkgconf, python3-dev, vulkan-loader-dev, wayland-dev, zlib-dev
-Recommends: libclc-dev, libosmesa-dev, llvm-dev, spirv-tools-dev
+Recommends: libclc-dev, libosmesa-dev, llvm-bin, llvm-dev, spirv-tools-dev
 Filename: ./packagegroup-amd-dev_1.0-r0_amd64.deb
-Size: 1180
-MD5sum: 1b12996e5f37374ee5fb8654ce075415
-SHA1: af6bcdef847482cff1915d335e6ffdbecc9371ec
-SHA256: 27a92a0759bf1dd746fe135e90fc6f999c976549b29ffef231f0b14b13bd301a
-SHA512: 9f0a2af1e1eb028e928e46d952bcc088a8ccce8f10d8138b7a29795fc022b367b5af3b9f2d86e664fbd06a02fd02be7ce7e4a06ef6beca5f28ff354b04fe99f9
+Size: 1184
+MD5sum: 8922602f1ed2306784e0836457607e0c
+SHA1: 37dc320c6967cdc7aedfd4d9ee8917a6d63ab6f6
+SHA256: 59f2df529a30d570c2382ec82647ca325dd3fb7f9c1cf6ed6ac3a229627039c3
+SHA512: 12c0889345baa4ec9386f88c2f3060f3ea4707045f68c01f951edaa06b04d8aadb057f50e4709cd9469a36e96f0fae7c6c15d7d9c85dcbc8bcda022a06725241
 Description: Native toolchain and development headers, installed from the apt feed
  Deliberately kept out of the images. Install on a running target with
  'apt update && apt install packagegroup-amd-dev' to get a native
@@ -74838,6 +74838,63 @@ Description: All basic tool packages
 OE: packagegroup-amd-gstreamer
 PackageArch: zen5
 
+Package: packagegroup-amd-qt-dbg
+Architecture: amd64
+Version: 1.0-r0
+Priority: optional
+Section: devel
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+Recommends: qtbase-dbg, qtdeclarative-dbg, qtsvg-dbg, qtwayland-dbg
+Filename: ./packagegroup-amd-qt-dbg_1.0-r0_amd64.deb
+Size: 860
+MD5sum: 3b7aadf91382f3359530fe29e5958305
+SHA1: f10840c06ee91c7c57700a3f49dfec3cda165ef5
+SHA256: 2bffd84d788b25604c00b3fbbc2a5cafe7d340c27b7404f5aeb33f85d7df2d9e
+SHA512: b834e755c5952764ef86623ccdd56bc231f5a1952f38044e861e8eb5b7e7e7d02b047953c8ba92dcd3a88cdad69cf08e44ea8963b4cabf3ab29bbc9488c4b275
+Description: All packages required for AMD VM creation - Debugging files
+ All packages required for AMD VM creation.  This package contains ELF
+ symbols and related sources for debugging purposes.
+OE: packagegroup-amd-qt
+PackageArch: zen5
+
+Package: packagegroup-amd-qt-dev
+Architecture: amd64
+Version: 1.0-r0
+Priority: optional
+Section: devel
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+Recommends: packagegroup-amd-qt (= 1.0-r0), qtbase-dev, qtdeclarative-dev, qtsvg-dev, qtwayland-dev
+Filename: ./packagegroup-amd-qt-dev_1.0-r0_amd64.deb
+Size: 884
+MD5sum: f58a9546dfef2fc1168cd09347eb40de
+SHA1: c34970f80952a625ca744d42d102f584fac98434
+SHA256: a1546fb2e0f8607d3af89e2f68332602de636379ceb29a906c9f90eddd19a702
+SHA512: 60c27e0ee3d5b1b82016f9140fd87183fc0bd02902bc43574069de60310adc7464fe53fae4e07ee0d0f1f21986d1554221f22cc01460a4d08904104f5f698a94
+Description: All packages required for AMD VM creation - Development files
+ All packages required for AMD VM creation.  This package contains
+ symbolic links, header files, and related items necessary for software
+ development.
+OE: packagegroup-amd-qt
+PackageArch: zen5
+
+Package: packagegroup-amd-qt
+Architecture: amd64
+Version: 1.0-r0
+Priority: optional
+Section: base
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+Depends: qtbase, qtdeclarative, qtsvg, qtwayland
+Filename: ./packagegroup-amd-qt_1.0-r0_amd64.deb
+Size: 788
+MD5sum: b79417c9e7b73ab84654eda342a67e01
+SHA1: 545106746638815df28f5c5fb936e2154caed9c4
+SHA256: f2c03e0711f7d29875998bdaa0a437abc0013ddb0d87c3c5492000b7b134e9b2
+SHA512: ebf09dcdbae350437afa6a477bb1e4b8fc4d887d1d0d85cca7b4a2342c5aeb7daab66097d2a4ebb3463a9a078e6ce5dd9d3e1c1450145c43c69a5d564df07fee
+Description: All packages required for AMD VM creation
+ All packages required for AMD VM creation.
+OE: packagegroup-amd-qt
+PackageArch: zen5
+
 Package: packagegroup-amd-uprof-dbg
 Architecture: amd64
 Version: 1.0-r0
@@ -74901,13 +74958,13 @@ Version: 1.0-r0
 Priority: optional
 Section: devel
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-Recommends: alsa-utils-dbg, bridge-utils-dbg, dmidecode-dbg, dosfstools-dbg, e2fsprogs-dbg, e2fsprogs-resize2fs-dbg, ethtool-dbg, f2fs-tools-dbg, ffmpeg-dbg, gcc-dbg, glmark2-dbg, gptfdisk-dbg, htop-dbg, hwloc-dbg, i2c-tools-dbg, ifupdown-dbg, iperf3-dbg, ldd-dbg, libgpiod-dbg, libgpiod-tools-dbg, libkcapi-dbg, libtool-dbg, libva-utils-dbg, lshw-dbg, make-dbg, mesa-demos-dbg, mokutil-dbg, mpv-dbg, netplan-dbg, numactl-dbg, nvme-cli-dbg, opkg-dbg, p7zip-dbg, parted-dbg, rpm-dbg, spidev-test-dbg, spitools-dbg, stress-ng-dbg, tar-dbg, umr-dbg, util-linux-dbg, vim-dbg, vulkan-tools-dbg
+Recommends: alsa-utils-dbg, bridge-utils-dbg, dmidecode-dbg, dosfstools-dbg, e2fsprogs-dbg, e2fsprogs-resize2fs-dbg, ethtool-dbg, f2fs-tools-dbg, ffmpeg-dbg, gcc-dbg, glmark2-dbg, gptfdisk-dbg, htop-dbg, hwloc-dbg, i2c-tools-dbg, ifupdown-dbg, iperf3-dbg, ldd-dbg, libgpiod-dbg, libgpiod-tools-dbg, libkcapi-dbg, libtool-dbg, libva-utils-dbg, lshw-dbg, make-dbg, mesa-demos-dbg, mokutil-dbg, mpv-dbg, mtd-utils-dbg, netplan-dbg, numactl-dbg, nvme-cli-dbg, opkg-dbg, p7zip-dbg, parted-dbg, qv4l2-dbg, rpm-dbg, spidev-test-dbg, spitools-dbg, stress-ng-dbg, systemd-analyze-dbg, tar-dbg, umr-dbg, util-linux-dbg, vim-dbg, vulkan-tools-dbg
 Filename: ./packagegroup-amd-utils-dbg_1.0-r0_amd64.deb
-Size: 1052
-MD5sum: 66274944f845208ea84e5d71d5e57b6c
-SHA1: fb2397a3798e0955f5154bb98682010d7cdab3e2
-SHA256: 6efa3fdc0b455acbdf0ae589978f51e1056fb22d40b7436798c0b2bc6f3d03cb
-SHA512: 980aa3437bb959cfa802ba809c9415f52bfb4a77f68ea04566060e70fd5de8a1a870deaede2ea36c0b727420381ea01d753fddf4713ee91acc9f42b3035658b3
+Size: 1076
+MD5sum: 0374ca7c9a046a3f9d283292047a97d5
+SHA1: 192b0056478eeab4bce3d482adc1917ea74015d5
+SHA256: 0fa676dc31a696474762d0325c5b333b66a982691705a2c39c4c76ca3cc00cd6
+SHA512: d6c33ee3d0283b235674ae0f2aee865c59d5cf28d98eb2d419727a2355b7c6ad610260aaaa98e75be72b3f952704bcf686bdfb277684218f77740a12141db17d
 Description: All basic tool packages - Debugging files
  All basic tool packages.  This package contains ELF symbols and related
  sources for debugging purposes.
@@ -74920,13 +74977,13 @@ Version: 1.0-r0
 Priority: optional
 Section: devel
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-Recommends: alsa-utils-dev, bridge-utils-dev, dmidecode-dev, dosfstools-dev, e2fsprogs-dev, e2fsprogs-resize2fs-dev, ethtool-dev, f2fs-tools-dev, ffmpeg-dev, gcc-dev, glmark2-dev, gptfdisk-dev, htop-dev, hwloc-dev, i2c-tools-dev, ifupdown-dev, iperf3-dev, ldd-dev, libgpiod-dev, libgpiod-tools-dev, libkcapi-dev, libtool-dev, libva-utils-dev, lshw-dev, make-dev, mesa-demos-dev, mokutil-dev, mpv-dev, netplan-dev, numactl-dev, nvme-cli-dev, opkg-dev, p7zip-dev, packagegroup-amd-utils (= 1.0-r0), parted-dev, rpm-dev, spidev-test-dev, spitools-dev, stress-ng-dev, tar-dev, umr-dev, util-linux-dev, vim-dev, vulkan-tools-dev
+Recommends: alsa-utils-dev, bridge-utils-dev, dmidecode-dev, dosfstools-dev, e2fsprogs-dev, e2fsprogs-resize2fs-dev, ethtool-dev, f2fs-tools-dev, ffmpeg-dev, gcc-dev, glmark2-dev, gptfdisk-dev, htop-dev, hwloc-dev, i2c-tools-dev, ifupdown-dev, iperf3-dev, ldd-dev, libgpiod-dev, libgpiod-tools-dev, libkcapi-dev, libtool-dev, libva-utils-dev, lshw-dev, make-dev, mesa-demos-dev, mokutil-dev, mpv-dev, mtd-utils-dev, netplan-dev, numactl-dev, nvme-cli-dev, opkg-dev, p7zip-dev, packagegroup-amd-utils (= 1.0-r0), parted-dev, qv4l2-dev, rpm-dev, spidev-test-dev, spitools-dev, stress-ng-dev, systemd-analyze-dev, tar-dev, umr-dev, util-linux-dev, vim-dev, vulkan-tools-dev
 Filename: ./packagegroup-amd-utils-dev_1.0-r0_amd64.deb
-Size: 1072
-MD5sum: c56c0dc2b120ab0328c00ff1cb143e7a
-SHA1: f869fcf6a9041764ccced75f03db661d312bfef9
-SHA256: bcf6612c210368eed8b32167ae05f1fd2561c5ad6c32cc7fb9b8a2faf104dff8
-SHA512: 4f27bf65c5a84e38f4741d8e9f86c8ed8fcb57c1b0eb16d27cfe2a82d0248adc94e3e8dc23b85020d0982fa492e6b63be055bca91deb4a79ccc9cbd78a9aaa44
+Size: 1096
+MD5sum: 8251574c566a9bd9d048de024ad46a5d
+SHA1: eef9656240fc7f7dd5ba4e9cab7b635bf9780318
+SHA256: 536ff8f901586fa14a1b89e6e3168cce741cd5841860c340019832f72c94b464
+SHA512: 24135b7e56973e365cf2c8fe1a570f74f48d5e58d152f2718a2c1dabea3325e72e301bc90dcd89456d624ebbe4ee4f1299b1a58c08bb9be985c2e0a9295a16f8
 Description: All basic tool packages - Development files
  All basic tool packages.  This package contains symbolic links, header
  files, and related items necessary for software development.
@@ -74939,13 +74996,13 @@ Version: 1.0-r0
 Priority: optional
 Section: base
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-Depends: alsa-utils, bridge-utils, dmidecode, dosfstools, e2fsprogs, e2fsprogs-resize2fs, ethtool, f2fs-tools, ffmpeg, gcc, glmark2, gptfdisk, htop, hwloc, i2c-tools, ifupdown, iperf3, ldd, libgpiod, libgpiod-tools, libkcapi, libtool, libva-utils, lshw, make, mesa-demos, mokutil, mpv, netplan, numactl, nvme-cli, opkg, p7zip, parted, rpm, spidev-test, spitools, stress-ng, tar, umr, util-linux, vim, vulkan-tools
+Depends: alsa-utils, bridge-utils, dmidecode, dosfstools, e2fsprogs, e2fsprogs-resize2fs, ethtool, f2fs-tools, ffmpeg, gcc, glmark2, gptfdisk, htop, hwloc, i2c-tools, ifupdown, iperf3, ldd, libgpiod, libgpiod-tools, libkcapi, libtool, libva-utils, lshw, make, mesa-demos, mokutil, mpv, mtd-utils, netplan, numactl, nvme-cli, opkg, p7zip, parted, qv4l2, rpm, spidev-test, spitools, stress-ng, systemd-analyze, tar, umr, util-linux, vim, vulkan-tools
 Filename: ./packagegroup-amd-utils_1.0-r0_amd64.deb
-Size: 980
-MD5sum: f912e9a3412fcd4bf5b0c88879c7430b
-SHA1: f087d5ffad1dba7a2ddabdd4ad442fa839f50256
-SHA256: b4657da1aadb86479229586620b7df1d19b614fe2f81b5d1517eb8666bda83e5
-SHA512: 2a9f2775619343d0916a58ce612bc62b2e90952b75cd0e439b1cb1a9005aca0bdbec6c50cddbe74a8ccc0a6e6431658fd7b907b3979a40eeb0cc99fc0728b399
+Size: 1004
+MD5sum: 3a2028741deccffbc030304bb633c8af
+SHA1: 39f540438d9a7f61c0e2610ce949bcc24b71da75
+SHA256: 677af0400ad25d4cef1ac8eb7d89467e6a3a51ab4b38622d9a23586848861c2c
+SHA512: 6face9c6a406dfec4eccae32cc065a183341c0f503c8fa9070619218b0fdcf267d083bbb08b7a68fd329187545954c9b4c20c2109d9c03760201b429ada33047
 Description: All basic tool packages
  All basic tool packages.
 OE: packagegroup-amd-utils
