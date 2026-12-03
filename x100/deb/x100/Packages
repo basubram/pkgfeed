@@ -1266,6 +1266,71 @@ Description: Minimal runtime set required to boot an AMD board
 OE: packagegroup-amd-base
 PackageArch: x100
 
+Package: packagegroup-amd-common-dbg
+Architecture: amd64
+Version: 1.0-r0
+Priority: optional
+Section: devel
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+Recommends: libgfortran-dbg, llvm-bin-dbg, llvm-dbg, ncurses-dbg, packagegroup-amd-base-dbg, packagegroup-amd-dbg, packagegroup-amd-gpu-hang-dbg, packagegroup-amd-graphics-dbg, packagegroup-amd-gstreamer-dbg, packagegroup-amd-qt-dbg, packagegroup-amd-secure-vaapi-dbg, packagegroup-amd-uprof-dbg, packagegroup-amd-utils-dbg, packagegroup-core-weston-dbg, qtwayland-plugins-dbg
+Filename: ./packagegroup-amd-common-dbg_1.0-r0_amd64.deb
+Size: 1076
+MD5sum: d96bc8c71833e55b7644b14f7e47af20
+SHA1: faa9cf0369da9d9fc6b1badf0d7a1325e797125e
+SHA256: d3460defa2a4de4b8ab690146b4b4c66a5cd6b911ba853fb37184d3403c6806e
+SHA512: 449d7e0a4f676912d97880dc4670d0565cf737ba40bd929048587b9b05765e10c92bd2948797eb6ce66819a5a1c065cdef371b1b08aa06476eed353337c15378
+Description: GPK common userspace shared by RT and non-RT deployments - Debugging files
+ Common GPK userspace installed from the package feed. This group includes
+ the AMD base and Weston, graphics, multimedia, utilities, development,
+ debug and Qt stacks. It is intentionally not installed in the lean base
+ image.  This package contains ELF symbols and related sources for
+ debugging purposes.
+OE: packagegroup-amd-common
+PackageArch: x100
+
+Package: packagegroup-amd-common-dev
+Architecture: amd64
+Version: 1.0-r0
+Priority: optional
+Section: devel
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+Recommends: libgfortran-dev, llvm-bin-dev, llvm-dev, ncurses-dev, packagegroup-amd-base-dev, packagegroup-amd-common (= 1.0-r0), packagegroup-amd-dev, packagegroup-amd-gpu-hang-dev, packagegroup-amd-graphics-dev, packagegroup-amd-gstreamer-dev, packagegroup-amd-qt-dev, packagegroup-amd-secure-vaapi-dev, packagegroup-amd-uprof-dev, packagegroup-amd-utils-dev, packagegroup-core-weston-dev, qtwayland-plugins-dev
+Filename: ./packagegroup-amd-common-dev_1.0-r0_amd64.deb
+Size: 1100
+MD5sum: a2a70b16bc7d4bd0d03b518b68d647f6
+SHA1: 9bc87dfc4dc98f01335a309332e25f7803441405
+SHA256: 24ed06cc63c3968c94d61ed2ddb3db4b52703c732f4f828a29b329d6f4e4e1ef
+SHA512: d1d3dab23ba31574cffeb684f2b4025d9b6bb0784ef1e19f143bc279cd03889136c5884687d14f2202962df997253be931811a178c16a9c2f80ead40f8911d88
+Description: GPK common userspace shared by RT and non-RT deployments - Development files
+ Common GPK userspace installed from the package feed. This group includes
+ the AMD base and Weston, graphics, multimedia, utilities, development,
+ debug and Qt stacks. It is intentionally not installed in the lean base
+ image.  This package contains symbolic links, header files, and related
+ items necessary for software development.
+OE: packagegroup-amd-common
+PackageArch: x100
+
+Package: packagegroup-amd-common
+Architecture: amd64
+Version: 1.0-r0
+Priority: optional
+Section: base
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+Depends: libgfortran, llvm-bin, llvm-dev, ncurses, packagegroup-amd-base, packagegroup-amd-dbg, packagegroup-amd-dev, packagegroup-amd-gpu-hang, packagegroup-amd-graphics, packagegroup-amd-gstreamer, packagegroup-amd-qt, packagegroup-amd-secure-vaapi, packagegroup-amd-uprof, packagegroup-amd-utils, packagegroup-core-weston, qtwayland-plugins
+Filename: ./packagegroup-amd-common_1.0-r0_amd64.deb
+Size: 1016
+MD5sum: 87b6111719c9f78623e7be5cd75fae55
+SHA1: 8330c240e136e4edccf543e3de0bcb0e42aaa3fa
+SHA256: 5da4b7c2364ca6f3fb339a5d05b59c277f3876a195b6dfd27984c276730f2d1a
+SHA512: c9f3aa53e2771c8959e40dbd2dd249f1e3409e5c0b82b965e4efbe9081be7912ea5870e500e1d6a6034885e8163459cd79c5005a7331a6175f3084deb94a676a
+Description: GPK common userspace shared by RT and non-RT deployments
+ Common GPK userspace installed from the package feed. This group includes
+ the AMD base and Weston, graphics, multimedia, utilities, development,
+ debug and Qt stacks. It is intentionally not installed in the lean base
+ image.
+OE: packagegroup-amd-common
+PackageArch: x100
+
 Package: packagegroup-amd-graphics-dbg
 Architecture: amd64
 Version: 1.0-r0
@@ -1404,26 +1469,86 @@ Description: On-target kernel-module build environment, installed from the apt f
 OE: packagegroup-amd-kernel-dev
 PackageArch: x100
 
+Package: packagegroup-amd-nonrt-dbg
+Architecture: amd64
+Version: 1.0-r0
+Priority: optional
+Section: devel
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+Recommends: kernel-modules-dbg, packagegroup-amd-common-dbg
+Filename: ./packagegroup-amd-nonrt-dbg_1.0-r0_amd64.deb
+Size: 948
+MD5sum: 25aa20c022309ff62d25b5a1bceddeb5
+SHA1: c06b45e80e35d5c4ea4a96955d42c2e60d45dfde
+SHA256: 5bf8de8db36bb0cc2e9525ecc131093998d6354ac2b52d6b8faab7066c98d3c4
+SHA512: fa7d1beb1a7daf287127fb448183e595977d2a8ec04b934669f26b1bf7607e37fefe699c8bfba09816387627c9676389d56720a1e632e07f4ca1d923eba21ee4
+Description: GPK common userspace for the standard-kernel system - Debugging files
+ Install the GPK common userspace stack on a system using the standard
+ kernel. The standard kernel is supplied by the lean base image; use the
+ GRUB standard entry to boot it.  This package contains ELF symbols and
+ related sources for debugging purposes.
+OE: packagegroup-amd-nonrt
+PackageArch: x100
+
+Package: packagegroup-amd-nonrt-dev
+Architecture: amd64
+Version: 1.0-r0
+Priority: optional
+Section: devel
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+Recommends: kernel-modules-dev, packagegroup-amd-common-dev, packagegroup-amd-nonrt (= 1.0-r0)
+Filename: ./packagegroup-amd-nonrt-dev_1.0-r0_amd64.deb
+Size: 972
+MD5sum: 267ecb896952f0a95c5984a325699a47
+SHA1: 406f3649f1c9a3092c7a0da8ad026414b563b133
+SHA256: 266f87cfdeb9ba2e9626c68fab8fee934f489005856590b3126242f8295fbec4
+SHA512: 8fb3aab14ad39c1e60102a55454f218a677328113b1fdb5d16c2a1f3107d1764fd650b72fa429084d85efe1499d12a1d311273a97c01b82cc2c715c1bdc2aada
+Description: GPK common userspace for the standard-kernel system - Development files
+ Install the GPK common userspace stack on a system using the standard
+ kernel. The standard kernel is supplied by the lean base image; use the
+ GRUB standard entry to boot it.  This package contains symbolic links,
+ header files, and related items necessary for software development.
+OE: packagegroup-amd-nonrt
+PackageArch: x100
+
+Package: packagegroup-amd-nonrt
+Architecture: amd64
+Version: 1.0-r0
+Priority: optional
+Section: base
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+Depends: kernel-modules, packagegroup-amd-common
+Filename: ./packagegroup-amd-nonrt_1.0-r0_amd64.deb
+Size: 872
+MD5sum: 9cac0b37ce59917be7b27b604a9fe540
+SHA1: 60f556b0feb5c2a6d9cd2a873f9f4b42945e3f39
+SHA256: e22843bc6c11b94135d704d8ef7dd6cc3b6f0b69e1edd56d1828075849a0b93d
+SHA512: 10b1c868eaf43043c9ea131094a21c532b71a07cc6ac681bc1c5269f9e6e4d1efc9fcedc7eb803dc30811e80c31581402abe4401a8eadd82e37aaf7fae079843
+Description: GPK common userspace for the standard-kernel system
+ Install the GPK common userspace stack on a system using the standard
+ kernel. The standard kernel is supplied by the lean base image; use the
+ GRUB standard entry to boot it.
+OE: packagegroup-amd-nonrt
+PackageArch: x100
+
 Package: packagegroup-amd-rt-dbg
 Architecture: amd64
 Version: 1.0-r0
 Priority: optional
 Section: devel
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-Recommends: cpupower-dbg, kernel-rt-modules-dbg, rtla-dbg, stress-ng-dbg
+Recommends: cpupower-dbg, kernel-rt-modules-dbg, packagegroup-amd-common-dbg, rt-tests-dbg, rtla-dbg, stress-ng-dbg
 Filename: ./packagegroup-amd-rt-dbg_1.0-r0_amd64.deb
-Size: 1048
-MD5sum: f905cdee51411b3e555227e6d6fe7b7b
-SHA1: 4ab3b636ca7810a6696e6e217043ecab6d94d368
-SHA256: 97926212dc9556c30d1e11834b1d29ac4421b00f928e353fa97cbc324428436c
-SHA512: 8eb23a0610d3da9ca1b886507ab0d0d955ca1907684540d4e31d1b772c69a96e5f93cb99fccabbf9a8fbcb29edb6a89f72864887c52e43c337b9b7f691a986a6
-Description: Real-time (PREEMPT_RT) kernel and tooling, installed from the apt feed - Debugging files
- Runtime upgrade path to the AMD real-time kernel. Installs the co-
- installable kernel-rt packages (standard linux-amd stays installed) plus
- latency tooling. After 'apt install packagegroup-amd-rt', reboot and
- select the '-amd-rt' entry in GRUB to run the PREEMPT_RT kernel; pick the
- standard entry to go back.  This package contains ELF symbols and related
- sources for debugging purposes.
+Size: 988
+MD5sum: 38de5a20cc478281b6d77724ca64d641
+SHA1: 2de265bdbd2c0194ab6183221197fb03707c44e3
+SHA256: da1e220fcca990a1f095422cadf9a93cb49a0c9539ff2e04ead7ecd619b222b3
+SHA512: a88b17584b1a4d6a4ee69d4910f288746697a8cd7b5719f70c838d026f5e1e415d3973315e1da2bb5a3635dfd4251b7e8282eab978d4fd3a1620af308328519f
+Description: GPK common userspace and PREEMPT_RT kernel/tools - Debugging files
+ Install the common GPK userspace, co-installable RT kernel and RT tools.
+ Reboot after installation and select the PREEMPT_RT entry in GRUB. The
+ standard kernel remains installed as a fallback.  This package contains
+ ELF symbols and related sources for debugging purposes.
 OE: packagegroup-amd-rt
 PackageArch: x100
 
@@ -1433,20 +1558,19 @@ Version: 1.0-r0
 Priority: optional
 Section: devel
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-Recommends: cpupower-dev, kernel-rt-modules-dev, packagegroup-amd-rt (= 1.0-r0), rtla-dev, stress-ng-dev
+Recommends: cpupower-dev, kernel-rt-modules-dev, packagegroup-amd-common-dev, packagegroup-amd-rt (= 1.0-r0), rt-tests-dev, rtla-dev, stress-ng-dev
 Filename: ./packagegroup-amd-rt-dev_1.0-r0_amd64.deb
-Size: 1072
-MD5sum: 3db6b5ec37d14eca1b826acf7fa2e304
-SHA1: c83740add4bb88c4d1fbd2e8cd03981fe86e3135
-SHA256: daa5ccd01467e741ba6d95fcfd73c5bdbb7621c4e69066ec131a0b081a4a58eb
-SHA512: 258b80e699e6960cbee94bee5fbdb204eb8835358464bd0d8d917ef6268f1fa6ba3224c982e37f3ff6ad89e96fca582c30708dad85d178989c15c7d36365acdf
-Description: Real-time (PREEMPT_RT) kernel and tooling, installed from the apt feed - Development files
- Runtime upgrade path to the AMD real-time kernel. Installs the co-
- installable kernel-rt packages (standard linux-amd stays installed) plus
- latency tooling. After 'apt install packagegroup-amd-rt', reboot and
- select the '-amd-rt' entry in GRUB to run the PREEMPT_RT kernel; pick the
- standard entry to go back.  This package contains symbolic links, header
- files, and related items necessary for software development.
+Size: 1012
+MD5sum: 5cf48d34d35220c2f1bb5823a48cad8d
+SHA1: 957f4dea4971a07c9d2f89a3a96118485c267c86
+SHA256: 895306e3c87820fe81bd0df4fd2076df3d1d09972ab13cc1b8dcb5c0520642e0
+SHA512: f198cb009b294cac1e6dddb206f3ec700b88e9346b368ba9c380421e3e9a71a8d752afec83c3bd0044ef54a2a8a7b90326bcaa0e30366217f5f58fd631e533f2
+Description: GPK common userspace and PREEMPT_RT kernel/tools - Development files
+ Install the common GPK userspace, co-installable RT kernel and RT tools.
+ Reboot after installation and select the PREEMPT_RT entry in GRUB. The
+ standard kernel remains installed as a fallback.  This package contains
+ symbolic links, header files, and related items necessary for software
+ development.
 OE: packagegroup-amd-rt
 PackageArch: x100
 
@@ -1456,20 +1580,17 @@ Version: 1.0-r0
 Priority: optional
 Section: base
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-Depends: cpupower, kernel-rt-modules, rtla, stress-ng
-Recommends: rt-tests
+Depends: cpupower, kernel-rt-modules, packagegroup-amd-common, rt-tests, rtla, stress-ng
 Filename: ./packagegroup-amd-rt_1.0-r0_amd64.deb
-Size: 992
-MD5sum: a4544a733ee60cd925a4cb1cb41d1cd8
-SHA1: 4bbf4fd627625d88a24eca78228c085bcad71a8b
-SHA256: 52bb3b05f0ff7821ce31d41dae2c1fe66d8dbe8ff500c34b1c124dd66666c1c1
-SHA512: 966992842b9a9da606c02ee7d103da276b167e2278a6b27251fa48b86b94b2f7a0412cae67e836a0a5677a7e9e8d06ccfc936ddc217b3bc4912282d5d2ddb4ea
-Description: Real-time (PREEMPT_RT) kernel and tooling, installed from the apt feed
- Runtime upgrade path to the AMD real-time kernel. Installs the co-
- installable kernel-rt packages (standard linux-amd stays installed) plus
- latency tooling. After 'apt install packagegroup-amd-rt', reboot and
- select the '-amd-rt' entry in GRUB to run the PREEMPT_RT kernel; pick the
- standard entry to go back.
+Size: 916
+MD5sum: 5f6cc84b9f42bda2e6af5e6250f6213c
+SHA1: e4d7ab36b71ed012c93a71707dc0e658d4709694
+SHA256: c3b9e9b06664055c240c819c4cc471c9bc54d4b4962093a47846250bcb1d5cf5
+SHA512: 4bd7bd4261263a8059932760b506b27bfe092756ff927395d56a4af2710c740a595974d99eb39ccd8d6021210d5457d60c1d7f6910edf1bd35f722720340367a
+Description: GPK common userspace and PREEMPT_RT kernel/tools
+ Install the common GPK userspace, co-installable RT kernel and RT tools.
+ Reboot after installation and select the PREEMPT_RT entry in GRUB. The
+ standard kernel remains installed as a fallback.
 OE: packagegroup-amd-rt
 PackageArch: x100
 
@@ -1536,20 +1657,17 @@ Version: 1.0-r0
 Priority: optional
 Section: devel
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-Recommends: glmark2-dbg, gtk+3-demo-dbg, matchbox-terminal-dbg, packagegroup-amd-gpu-hang-dbg, packagegroup-amd-graphics-dbg, packagegroup-amd-gstreamer-dbg, packagegroup-amd-secure-vaapi-dbg, packagegroup-amd-uprof-dbg, packagegroup-amd-utils-dbg, packagegroup-core-weston-dbg, weston-xwayland-dbg
+Recommends: gtk+3-demo-dbg, matchbox-terminal-dbg, packagegroup-amd-common-dbg, weston-xwayland-dbg
 Filename: ./packagegroup-amd-weston-dbg_1.0-r0_amd64.deb
-Size: 1104
-MD5sum: c5339127b86a949497eda313665742ab
-SHA1: f31535c4e1f3cee9aec7edf020369432b4b29389
-SHA256: ddbeaeee8c3bd14ebda76a88f5224109f023224f03cacf31d2afaf304c54eb17
-SHA512: 440e605ba8970e432b719126e3004255df6fdd437ad2c2478fe7ff27f53a0740dbe05fa414065b9745f8de98a542d2a6300dd8cc500baf8cf982c943d9def66c
-Description: Upgrade a minimal image to the AMD Wayland/Weston image - Debugging files
- Runtime upgrade path from core-image-minimal to the full AMD Weston
- image. Installs the same graphics, multimedia and board userspace that
- core-image-weston-amd ships, plus the Weston compositor autostart, so a
- booted minimal board can be turned into a Weston image from the apt feed
- with 'apt install packagegroup-amd-weston'.  This package contains ELF
- symbols and related sources for debugging purposes.
+Size: 912
+MD5sum: 999a7adfe884b6f678729d5b47412f31
+SHA1: 33d51f2f218f25b2eb7c1cb9c4b93656c70a0427
+SHA256: 24bde4ce4d313acf4f1270ef4a81bcdedbbbc692cc3502c7a98847539c01740c
+SHA512: 14af913e14a896a8d7ff05e0a4fbbc1331de301ee096ae5e3b9cc5eadbc978f563194422a286e82b27d7ce6abbf574bde83aea6ec240352561a02e1c8d56285f
+Description: GPK common userspace with the Weston desktop - Debugging files
+ Install the common GPK userspace stack and Weston desktop from the
+ package feed.  This package contains ELF symbols and related sources for
+ debugging purposes.
 OE: packagegroup-amd-weston
 PackageArch: x100
 
@@ -1559,21 +1677,17 @@ Version: 1.0-r0
 Priority: optional
 Section: devel
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-Recommends: glmark2-dev, gtk+3-demo-dev, matchbox-terminal-dev, packagegroup-amd-gpu-hang-dev, packagegroup-amd-graphics-dev, packagegroup-amd-gstreamer-dev, packagegroup-amd-secure-vaapi-dev, packagegroup-amd-uprof-dev, packagegroup-amd-utils-dev, packagegroup-amd-weston (= 1.0-r0), packagegroup-core-weston-dev, weston-xwayland-dev
+Recommends: gtk+3-demo-dev, matchbox-terminal-dev, packagegroup-amd-common-dev, packagegroup-amd-weston (= 1.0-r0), weston-xwayland-dev
 Filename: ./packagegroup-amd-weston-dev_1.0-r0_amd64.deb
-Size: 1128
-MD5sum: 459124e19abfb2589a90a22df51ad6cf
-SHA1: c82425ef6b9f6be3d481d38e4d57351094a274ca
-SHA256: 6c3e562e86edfb9762066c5a9eeb758765784f1a4a845acd2d32a4e59984cdd4
-SHA512: 975e53c5ee8e03473e58157696fb3c97bff7f0e856abb29e581b77cae442d7aa4c56d823c01ca071bc6d57eca89a681997b5f597c028edfb3e5c12a2b78ffb5b
-Description: Upgrade a minimal image to the AMD Wayland/Weston image - Development files
- Runtime upgrade path from core-image-minimal to the full AMD Weston
- image. Installs the same graphics, multimedia and board userspace that
- core-image-weston-amd ships, plus the Weston compositor autostart, so a
- booted minimal board can be turned into a Weston image from the apt feed
- with 'apt install packagegroup-amd-weston'.  This package contains
- symbolic links, header files, and related items necessary for software
- development.
+Size: 936
+MD5sum: 159105ac01c147c3bf1d8449b35458e4
+SHA1: 09cb1006910cd87defbb6f1bab2ace5b3c5ded47
+SHA256: b6d7d24e9fc5b5acfea228a98bc124ec1df73959172e18ccdece9e917598eb54
+SHA512: 535d0bd61c84db93801fcbf3bb464ee724d30babcfed9d5d42f8754204345f057b602584e2ae5d94e48a706cc056b03f2df1ebdd253df822e6114f8570876b25
+Description: GPK common userspace with the Weston desktop - Development files
+ Install the common GPK userspace stack and Weston desktop from the
+ package feed.  This package contains symbolic links, header files, and
+ related items necessary for software development.
 OE: packagegroup-amd-weston
 PackageArch: x100
 
@@ -1583,19 +1697,16 @@ Version: 1.0-r0
 Priority: optional
 Section: base
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
-Depends: glmark2, gtk+3-demo, matchbox-terminal, packagegroup-amd-gpu-hang, packagegroup-amd-graphics, packagegroup-amd-gstreamer, packagegroup-amd-secure-vaapi, packagegroup-amd-uprof, packagegroup-amd-utils, packagegroup-core-weston, weston-xwayland
+Depends: gtk+3-demo, matchbox-terminal, packagegroup-amd-common, weston-xwayland
 Filename: ./packagegroup-amd-weston_1.0-r0_amd64.deb
-Size: 1036
-MD5sum: 499917bd8477af7203074b4fb67a3079
-SHA1: 286758fc5eaee1fb713cbc151ab2cf13fc3d7c46
-SHA256: fac0fbe0f28396dca46d6eed792875ca0ca4b220d2d8bcf30f8c5d4a2a6b92aa
-SHA512: 4b1b724b73e936b3d2037ed542c81046fef598a715d4ca5a6fb79206754d7d5d473acc3e84ed1a9495830e277ee30fdb6b7decafc90eeab9a0980a54c6681ef6
-Description: Upgrade a minimal image to the AMD Wayland/Weston image
- Runtime upgrade path from core-image-minimal to the full AMD Weston
- image. Installs the same graphics, multimedia and board userspace that
- core-image-weston-amd ships, plus the Weston compositor autostart, so a
- booted minimal board can be turned into a Weston image from the apt feed
- with 'apt install packagegroup-amd-weston'.
+Size: 844
+MD5sum: 41e3aedf06f6b433a43673da9e93b520
+SHA1: ffe3ecca66d6fb9c0c103c7d5dab90a743c083cd
+SHA256: af918a4bee6c80f7d1b8720bb51497dfe32d002ce32346bea8b7432991d74a49
+SHA512: e56f8543b86be6b3b0f3138e0faec7e0a68d720ec5485646ce3d427e13462e7fc0df2867054d06bc90d97d25d249c32922e0a407bccdf8e13bb5db8f5b025aa9
+Description: GPK common userspace with the Weston desktop
+ Install the common GPK userspace stack and Weston desktop from the
+ package feed.
 OE: packagegroup-amd-weston
 PackageArch: x100
 
