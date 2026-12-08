@@ -108,11 +108,11 @@ Priority: optional
 Section: base
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
 Filename: ./acp-services_1.0-r0_amd64.deb
-Size: 3132
-MD5sum: 02488ebe6c6cdefbbd019a8e4c85ee33
-SHA1: 436e7ff0eb6edd749e803eccb0f0d72f9a72e7f1
-SHA256: 46e5f8b910eb993f5fb4f22ae5efd16af10140d3ad36c11ecaa3d9988eae39b7
-SHA512: 1d1207ae795914c9646cb8ff5f443e7990e93bdffc66a42e265ee02bde7b1db86b3bd623afe03400b76255f640db388040c583971e5c7726f7b92b9ac1639b5e
+Size: 3108
+MD5sum: f0b3bd6e0bc1b9502e5988dffa553ebc
+SHA1: 916ea06e12518b7eb8879daf7edb371c6af30c2a
+SHA256: 0e6106eec247bc8dfe9729ad9b6caa51e609dc5591f0298184aabb62b6d8037c
+SHA512: 3fb8d32c36bd6e0c581774ced4f7c931293e572cfc10ea6c0490ff0451ca00fa82108c5374203c325e90e231e24773a4fbf3b9fb44c57bb3231441ba04260016
 Description: ACP Systemd Services
  This recipe installs and enables two systemd services: snd_be.service for
  sound Backend  and awedriver.service for tuning relay driver
