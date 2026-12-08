@@ -785,10 +785,10 @@ Provides: kernel-module-amd-hello
 Depends: kernel-6.18.46-amd-standard
 Filename: ./kernel-module-amd-hello-6.18.46-amd-standard_0.1-r0_amd64.deb
 Size: 4328
-MD5sum: 548a8f5e01a010ba3508298f0ebcffb6
-SHA1: 9581ed59d0aeafa3bc7c91368a27c0da5e159cba
-SHA256: 02c1618e86c6527f361e04a96a268ef8265205b43f6d5bcc2df3cf6c38fbeab9
-SHA512: 7e1a15b817af90ec74fdacf53ae3927344f8433609ded18304bf02ba1f1c4c16bcfc4ea67fc0d04bf2cf7f7658222fe696fadef2ac897f27161e27e0a59e26e7
+MD5sum: f3ae5f2c3f04ab1c05b600836c0e599c
+SHA1: c2ac19e113d00965560bd7a61c1a1e10eefd580b
+SHA256: f91979d9ce51e9d3be26505a9745dfe3a64416e4a42813f718c1c585c7cc5f59
+SHA512: 55750861032f6008940bb01f8a3fc207e4a56ca3e08aadad09fced67e57e9bbb39b9f6aaa5e9d9dee45ae4d10d0862a993ea0a57d302bba730d8bdc66a026a5f
 Description: amd-hello kernel module
  amd-hello kernel module; AMD OOT DKMS sample: procfs + params + timer +
  atomics
@@ -820,11 +820,11 @@ Priority: optional
 Section: kernel
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
 Filename: ./kernel-modules_6.18.46-r1.0_amd64.deb
-Size: 66055828
-MD5sum: 380dce593ee595f9960466ca216df9dc
-SHA1: 14e66338ed6cfbfd86407bbeac88b93b901b9a0d
-SHA256: ed18cdc3b1d13e65c273b9bab6609c5025ee8e9461b38e0e0ee20f1258f41f23
-SHA512: 3c67dfa7bd1e5227e8dadbbbac3a4e22926e0f7dc622137b25a87f976b75785821ab4fc4f6f56d777da0ab3922335244f09f25ec0531a838bdd7c73fbee0a746
+Size: 66082016
+MD5sum: ac01604984aa210f6a347602132104c4
+SHA1: 43b2b17053873c3d8aedb1919b536c80f56b9797
+SHA256: 6adb8e1c241b492abe7f625a35828261614cec3c3f7990fd9a47cdc00bd1f08e
+SHA512: dafec8bbed64d48446a8bbb497dfc74eaa7e66ee81715e1cab3d8e7956d57dbcb6b17428f8e466fd0013569d539bea1d744d0b6b0cff7d3300b960a928a4bb94
 Homepage: https://www.yoctoproject.org/
 Description: Linux kernel
  Kernel modules meta package
@@ -906,11 +906,11 @@ Priority: optional
 Section: kernel
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
 Filename: ./kernel-rt-modules_6.18.46-r0_amd64.deb
-Size: 79612068
-MD5sum: d4bedeab02a437a06ebc239352540ac5
-SHA1: a5fbd3ac91ba911b06747f9406d0fbdd67d883c0
-SHA256: 97712d930395ba7847c317cdcf3fc41c50aeb8fb03a125855b8cd94a1337a969
-SHA512: d372da7bff5e5fd59999b16a77b536d1ee7d591c7354c772a74b766d7c0f4396749aa1dfcf8167382852bb1a46321c4cc9a5f40a416b2ed92a89ab603b4068c8
+Size: 79606128
+MD5sum: f78cee6ac927d7e03276c52e4ebbf46c
+SHA1: 67824eb5674229dcf31e039fa9e44a75838c9838
+SHA256: e26c1af6273e75bbf9856afd8a61fe4b2aeaa7ae7a571da54fb9139d41264c78
+SHA512: bdac76581833f8c683c37218d2259de853f1b46e690865f37ce771d144ffd4463daa5e909c2e00e3fb5d751d9dd0257c77756a45186fe48b99199d192d667760
 Homepage: https://www.yoctoproject.org/
 Description: Linux kernel
  Kernel modules meta package

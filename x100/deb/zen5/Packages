@@ -41020,11 +41020,11 @@ Section: devel
 Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
 Recommends: fontconfig-dbg, freetype-dbg, fribidi-dbg, glibc-dbg, harfbuzz-dbg
 Filename: ./libass-dbg_0.17.4-r0_amd64.deb
-Size: 297916
-MD5sum: a62f6a81fa786f1ffc7bcbb0dd5c81d8
-SHA1: b41d9773303e24e7add347acd1c74472b570e9da
-SHA256: d2e95ef055ab777f491d6ed672d4b1d3db8456027cec96d99d449dd594b3331b
-SHA512: 34a0127444a0a82b74b231570556cee2f8d2d4aaeb9cd29b9677852807b0a047a876e54deb176f9ef4e31f265b90b208877c895d9edbcd33a937f9b40fe889b1
+Size: 298080
+MD5sum: 5f297f03058b632e5dd242dc9d37e3e2
+SHA1: 31b054a1cafa2b6ce69ce4690794f7765a9ed2fd
+SHA256: d1c4f27b0636da04a8dd6f6519772873a473178084a9ae0b9c453963feacd418
+SHA512: 56259a95e0843d5e6184ec72a99f91467de4c4095b76a4443b91b7c42bf5bd52c999498e1bae283cb6e07edd26ccdb59271dca722a99e801ca369f074c931257
 Homepage: https://github.com/libass/libass
 Description: libass version 0.17.4-r0 - Debugging files
  libass is a portable subtitle renderer for the ASS/SSA (Advanced
@@ -41066,11 +41066,11 @@ Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
 Provides: libass
 Depends: libc6 (>= 2.43+git0+ce1013a197), libfontconfig1 (>= 2.17.1), libfreetype6 (>= 2.14.3), libfribidi0 (>= 1.0.16), libharfbuzz0 (>= 12.3.2)
 Filename: ./libass9_0.17.4-r0_amd64.deb
-Size: 102400
-MD5sum: d793cf66fb18a3b05ce661cabd52097d
-SHA1: 7fb6a8e6f53fd2a30e3e05ed3567758f5454c318
-SHA256: 906d1bcb7ab9348bd75d6691487a46faa71a166ec7e067e5ea50211f2c895a03
-SHA512: 4483d1b3c31e97f46828017cdd7a814a50087be752962f555515b165eedd4332c6710c082c7ffeb9bbc291da1c8f060213d3072df5eee86f4d37f5eafadf43d1
+Size: 102496
+MD5sum: cca974bd5889cdd7bcb96ef07e246ecb
+SHA1: 4ca13fd6e6a2bcc68e366fa07c20b799e59618b9
+SHA256: 91fcea7b374243fa0809408e3fd023fb4b05395027bb03b96b97bccf8729519c
+SHA512: 6449964a1c73a5763d673d7a9b4dd70eec36ab5feca2ac61cfa7b66193d95567e39ffe0d9d8ef81f233118bcf91dbf0eac34a5636ac432572822b7841c7ccb8b
 Homepage: https://github.com/libass/libass
 Description: libass version 0.17.4-r0
  libass is a portable subtitle renderer for the ASS/SSA (Advanced
@@ -50216,11 +50216,11 @@ Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
 Provides: libopencv-core
 Depends: libc6 (>= 2.43+git0+ce1013a197), libgcc1 (>= 15.2.0), libstdc++6 (>= 15.2.0), libz1 (>= 1.3.2), tbb (>= 2022.3.0)
 Filename: ./libopencv-core413_4.13.0-r0_amd64.deb
-Size: 1147436
-MD5sum: 2dc31f5050745db720c89992912b0b34
-SHA1: d0a9919ee903bd60ef88d0f4f241b02bb0a99c15
-SHA256: 55608f80cb3a6ed0004def282d96e447ad60682fe6628b9229f0a4e44f7fbcb6
-SHA512: c0ad5bfcb237566bf3027e2df06c642dfb07bac22cd1fdb1d71ca0840226dd5d2b4fc1e345ddad9bb14b34e1a1bb16632213f17dc6bd00048ad0d681380a2ed0
+Size: 1147188
+MD5sum: d16105f4553390c9c4d7c8d23acd5bce
+SHA1: 7277ffc8a05cc89c8297a558ffb27164388c0971
+SHA256: d3b9cab16d9b32e92e1df95b3bdacde087df1a9c6d2ccf98ab008a8cab287a44
+SHA512: f719657701b552071216c3cc1fc80942bdad63741fa3e4500effbd681255a460462b998d7f062743aad5885347e992646f4b90902d30a573def5d4bcb3e76827
 Homepage: http://opencv.org/
 Description: OpenCV opencv-core library
  OpenCV opencv-core library
@@ -53107,6 +53107,128 @@ Description: The Python Programming Language
  Python is a programming language that lets you work more quickly and
  integrate your systems more effectively.
 OE: python3
+PackageArch: zen5
+
+Package: libqt5svg-dbg
+Architecture: amd64
+Version: 5.15.16+git0+ba3671e467-r0
+Priority: optional
+Section: devel
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+Provides: qtsvg-dbg
+Recommends: glibc-dbg, libstdc++-dbg, qtbase-dbg, zlib-dbg
+Filename: ./libqt5svg-dbg_5.15.16+git0+ba3671e467-r0_amd64.deb
+Size: 2325260
+MD5sum: 89094315a29f44001a400ddb21270b26
+SHA1: 47c89a1d15e9abf57cc3a54337e7b784ad4094dd
+SHA256: d3c537605e21b5a85251519789a15cdb5f8c07fc6e4ab40b60c46edc08889fe2
+SHA512: 0e629be563c6db3a041b2593e595888d03ba817b97e2507eadf0e8e5b895272637f9274016d1d96d2d76fe33d77453a21820a519e251a2eca923420a1cb19fe3
+Homepage: http://www.qt.io
+Description: qtsvg version 5.15.16+git-r0 - Debugging files
+ qtsvg version 5.15.16+git-r0.  This package contains ELF symbols and
+ related sources for debugging purposes.
+OE: qtsvg
+PackageArch: zen5
+
+Package: libqt5svg-dev
+Architecture: amd64
+Version: 5.15.16+git0+ba3671e467-r0
+Priority: optional
+Section: devel
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+Provides: qtsvg-dev
+Depends: qtbase-dev, qtsvg
+Recommends: glibc-dev, libstdc++-dev, qtbase-dev, qtsvg, qtsvg-mkspecs, qtsvg-qmldesigner, zlib-dev
+Filename: ./libqt5svg-dev_5.15.16+git0+ba3671e467-r0_amd64.deb
+Size: 14952
+MD5sum: 5268f62963da8cf5ce3d1029d287ee4a
+SHA1: fd8035f428a562c187f8aa703cc800e32129bfaf
+SHA256: 9e9b44d34923e8a7e0c48a0321f657a75d1332a64ca27aea0fd5490787752845
+SHA512: b6842c1223e84c07595154ca2d09e298e4234ba5743c8947b7a38acca9a8d8756ff224f38767cde07739fda747f5f9519baa95abd24a496ad0ab870ac42a1f21
+Homepage: http://www.qt.io
+Description: qtsvg version 5.15.16+git-r0 - Development files
+ qtsvg version 5.15.16+git-r0.  This package contains symbolic links,
+ header files, and related items necessary for software development.
+OE: qtsvg
+PackageArch: zen5
+
+Package: libqt5svg-mkspecs
+Architecture: amd64
+Version: 5.15.16+git0+ba3671e467-r0
+Priority: optional
+Section: base
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+Provides: qtsvg-mkspecs
+Filename: ./libqt5svg-mkspecs_5.15.16+git0+ba3671e467-r0_amd64.deb
+Size: 1188
+MD5sum: 56481b3a33bde289becacd8de123cad9
+SHA1: 37292e0892e682479ce3d92f41586917214b3d6b
+SHA256: 0239461d4760d3230527f87b3b8be5b60dd2430c0964dc9f0c7a214d743c8968
+SHA512: 53b92069daee9d285a075ebc88dbc8d8e6c91b959208f5638d17ba732da665e0b04deba4807039297f30a2085773e9db4e2932d105a532feeec94a7047448739
+Homepage: http://www.qt.io
+Description: qtsvg version 5.15.16+git-r0
+ qtsvg version 5.15.16+git-r0.
+OE: qtsvg
+PackageArch: zen5
+
+Package: libqt5svg-plugins
+Architecture: amd64
+Version: 5.15.16+git0+ba3671e467-r0
+Priority: optional
+Section: base
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+Provides: qtsvg-plugins
+Depends: libc6 (>= 2.43+git0+ce1013a197), libqt5svg5 (>= 5.15.16+git0+ba3671e467), libstdc++6 (>= 15.2.0), qtbase (>= 5.15.16+git0+8ad94db938)
+Filename: ./libqt5svg-plugins_5.15.16+git0+ba3671e467-r0_amd64.deb
+Size: 18028
+MD5sum: ae0ba39105c1449c2bf271ac88b61fcf
+SHA1: 00c34310d89b7231fe2f993e823d6f5f03d2988a
+SHA256: 0dc6cef6efbb56dac6d4551c6e60748970ed8e294ec5b4ae4217d4f8d1c826ad
+SHA512: c6b9656b8f847ddfbcc75e731f06a45f4579809e39ab96baf834f1f1e2c0218bcf8515d1fcea79d988fb0feff0c8d26558e415844090fa168e6188a1cd30ca9a
+Homepage: http://www.qt.io
+Description: qtsvg version 5.15.16+git-r0
+ qtsvg version 5.15.16+git-r0.
+OE: qtsvg
+PackageArch: zen5
+
+Package: libqt5svg-qmlplugins
+Architecture: amd64
+Version: 5.15.16+git0+ba3671e467-r0
+Priority: optional
+Section: base
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+Provides: qtsvg-qmlplugins
+Filename: ./libqt5svg-qmlplugins_5.15.16+git0+ba3671e467-r0_amd64.deb
+Size: 788
+MD5sum: 76d5d3162b3a0067cc391ebcb30ee6d4
+SHA1: cd64a6a1654b60a2885952a1ffcd7335e6f25b84
+SHA256: f870a4719a7717f6683abc2015af91dddcd183abc262355cd399f20f9794dbd6
+SHA512: d3e6477ac2c80401649d092140d284389225a31541d236bec6d0f480b15c4c741bb5c1bccbe5ad97e275f37566f8203959a7c18476d4f156e4c56d46c2e02887
+Homepage: http://www.qt.io
+Description: qtsvg version 5.15.16+git-r0
+ qtsvg version 5.15.16+git-r0.
+OE: qtsvg
+PackageArch: zen5
+
+Package: libqt5svg5
+Architecture: amd64
+Version: 5.15.16+git0+ba3671e467-r0
+Priority: optional
+Section: base
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+Provides: qtsvg
+Depends: libc6 (>= 2.43+git0+ce1013a197), libstdc++6 (>= 15.2.0), libz1 (>= 1.3.2), qtbase (>= 5.15.16+git0+8ad94db938)
+Recommends: qtsvg-plugins, qtsvg-qmlplugins
+Filename: ./libqt5svg5_5.15.16+git0+ba3671e467-r0_amd64.deb
+Size: 115904
+MD5sum: 92b8e1b97684f8826a7167477746e522
+SHA1: 577b67ed05d24ab48ea34263a8c21fecf63a010c
+SHA256: a93e1c95182a4690052d42bc6e736c76f375b6ec56b2c13d04dd921a48f0f538
+SHA512: dfbc2dbe5e4a5c05679d4ccf421c4ce88a93453799fe155bc65d7402870d166f343385b3657dcf5fe8a3eabeaf617bb9ebad9ee8b3cd3b1b863a38ccc12a6b90
+Homepage: http://www.qt.io
+Description: qtsvg version 5.15.16+git-r0
+ qtsvg version 5.15.16+git-r0.
+OE: qtsvg
 PackageArch: zen5
 
 Package: libquadmath-dev
@@ -70774,10 +70896,10 @@ Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
 Depends: libc6 (>= 2.43+git0+ce1013a197), libgcc1 (>= 15.2.0), libstdc++6 (>= 15.2.0), libz1 (>= 1.3.2)
 Filename: ./lshw_02.20+git0+4c6497c8b0-r0_amd64.deb
 Size: 2342220
-MD5sum: 081d4b37620fae23660f7dd12990acba
-SHA1: 913860eadfaa7459daf01a45d80343c97cf99d12
-SHA256: 5e6c321b51fd2335db83242a19bd2836515ec6620a9b398b8fc2342b3395ad9f
-SHA512: 81152193152e3b1a0c0ebae88ba94b06d36839c7119e19cedb8b6be7252f44c0d2be96cc324e19d3b9c4e6e6055d84de93d025d4ed4e45cc3131d4d4c5b40175
+MD5sum: 0e5b3057dd09697535f526dba6c7db9f
+SHA1: 589d047ec1ccccab2badd100862bed354b2e3121
+SHA256: a5433ca05a73a1a67ada4e74997ad4c3a691d129ec3b38bb8e5d0ac27f5009dd
+SHA512: 7348055a241b21b206cdaf8a3ecec6accde2f1fed3dec89fdd72c5597ef63af4787b133df68d2a17f8ee2da9dcabc84ef65c3d45000ea7bc98b7da96e4fffc9a
 Homepage: http://ezix.org/project/wiki/HardwareLiSter
 Description: Hardware lister
  A small tool to provide detailed information on the hardware
