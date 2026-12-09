@@ -43012,6 +43012,34 @@ PackageArch: zen5
 
 Package: libegl-mesa-dev
 Architecture: amd64
+Version: 2:26.2.1-r0.0
+Priority: optional
+Section: x11
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+Provides: libegl-dev
+Depends: libdrm-dev, libegl-mesa, libx11-dev, libxcb-dev, libxext-dev, libxfixes-dev, libxxf86vm-dev
+Recommends: elfutils-dev, expat-dev, glibc-dev, libdrm-dev, libgallium-dev, libgbm-dev, libva-initial-dev, libx11-dev, libx11-xcb-dev, libxcb-dev, libxcb-dri3-dev, libxcb-present-dev, libxcb-randr-dev, libxcb-shm-dev, libxcb-xfixes-dev, libxdamage-dev, libxext-dev, libxfixes-dev, libxshmfence-dev, libxxf86vm-dev, llvm-dev, vulkan-headers-dev, vulkan-loader-dev, wayland-dev, wayland-protocols-dev, xorgproto-dev, xrandr-dev, zlib-dev
+Conflicts: libegl-dev
+Replaces: libegl-dev
+Filename: ./libegl-mesa-dev_26.2.1-r0.0_amd64.deb
+Size: 21756
+MD5sum: e61ee8d81e70ddb1f32bd40f1acdf47b
+SHA1: 1cb00941f69c0f6b799299e21bbd72e26f395872
+SHA256: 4ab3d5ae043aed95b3eafa6fef4d9b31e3f89af9a2475d84fb7c51792defb08e
+SHA512: 2db08e3d9c51ffa5f07b4f14786b3d6401de4dd1da957af9d97c5b10b102fdcd4889be92bbc8e23a9bbd2a42f4b0f78ec17d3cf97ee5fccb1d30af862d5ba6db
+Homepage: http://mesa3d.org
+Description: A free implementation of the OpenGL API
+ Mesa is an open-source implementation of the OpenGL specification - a
+ system for rendering interactive 3D graphics.  A variety of device
+ drivers allows Mesa to be used in many different environments ranging
+ from software emulation to complete hardware acceleration for modern
+ GPUs. Mesa is used as part of the overall Direct Rendering Infrastructure
+ and X.org environment.
+OE: mesa
+PackageArch: zen5
+
+Package: libegl-mesa-dev
+Architecture: amd64
 Version: 2:26.2.1-r0
 Priority: optional
 Section: x11
@@ -43027,6 +43055,34 @@ MD5sum: 3867a3cdd5487d4baee859f96d253cd3
 SHA1: 40316ba3cd274992a3fe78ff5c2ce3db35619daf
 SHA256: ce226f3461ebf8b1780a269857376a1545cbe180d94438fc3fd497bf71ddb122
 SHA512: 542118da2d00cf58e74fbb8b6a98f645114c61b1a80f2c65e637ce97c608d9544afdf5db355e32043df84579cc4821d9b40d72478abfc7fa3177154d20068e32
+Homepage: http://mesa3d.org
+Description: A free implementation of the OpenGL API
+ Mesa is an open-source implementation of the OpenGL specification - a
+ system for rendering interactive 3D graphics.  A variety of device
+ drivers allows Mesa to be used in many different environments ranging
+ from software emulation to complete hardware acceleration for modern
+ GPUs. Mesa is used as part of the overall Direct Rendering Infrastructure
+ and X.org environment.
+OE: mesa
+PackageArch: zen5
+
+Package: libegl-mesa
+Architecture: amd64
+Version: 2:26.2.1-r0.0
+Priority: optional
+Section: x11
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+Provides: libegl, libegl1
+Depends: libc6 (>= 2.43+git0+ce1013a197), libdrm2 (>= 2.4.133), libexpat1 (>= 2.7.5), libgallium (>= 26.2.1), libgbm1 (>= 26.2.1), libx11-6 (>= 1.8.9), libx11-xcb1 (>= 1.8.9), libxcb-dri3-0 (>= 1.17.0), libxcb-present0 (>= 1.17.0), libxcb-randr0 (>= 1.17.0), libxcb-shm0 (>= 1.17.0), libxcb-xfixes0 (>= 1.17.0), libxcb1 (>= 1.17.0), wayland (>= 1.24.0)
+Recommends: mesa-megadriver
+Conflicts: libegl, libegl1
+Replaces: libegl, libegl1
+Filename: ./libegl-mesa_26.2.1-r0.0_amd64.deb
+Size: 119164
+MD5sum: e7a2d5bdc2ff70de0045987d63409772
+SHA1: a03292f678d388e08c38bc3bf3707ef76f011f37
+SHA256: eba1733e2619551530415e27f1ada7526bc20ff3411625c16720793cfded9eac
+SHA512: 8bd25410eae4b3a48728dfd8318fc5f235b4caa2a2e77bf85f47ec3470da5f2613de17b6d53f3a2ccd1c22d10cf28ba83f8e34539077f95b98d42aae1e04bc75
 Homepage: http://mesa3d.org
 Description: A free implementation of the OpenGL API
  Mesa is an open-source implementation of the OpenGL specification - a
@@ -44121,6 +44177,30 @@ PackageArch: zen5
 
 Package: libgallium
 Architecture: amd64
+Version: 2:26.2.1-r0.0
+Priority: optional
+Section: x11
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+Depends: libc6 (>= 2.43+git0+ce1013a197), libdrm-amdgpu1 (>= 2.4.133), libdrm2 (>= 2.4.133), libelf1 (>= 0.194), libexpat1 (>= 2.7.5), libgcc1 (>= 15.2.0), libstdc++6 (>= 15.2.0), libx11-xcb1 (>= 1.8.9), libxcb-dri3-0 (>= 1.17.0), libxcb-present0 (>= 1.17.0), libxcb-randr0 (>= 1.17.0), libxcb-sync1 (>= 1.17.0), libxcb-xfixes0 (>= 1.17.0), libxcb1 (>= 1.17.0), libxshmfence1 (>= 1.3.2), libz1 (>= 1.3.2), libzstd1 (>= 1.5.7), llvm (>= 22.1.3)
+Filename: ./libgallium_26.2.1-r0.0_amd64.deb
+Size: 7119904
+MD5sum: f4bce4496629dd539ca06b573529aee4
+SHA1: b5a03b6ca9ec05e04d3915b50162513f9a078f29
+SHA256: d4c226cc92f19ea1e178dcbd58092cbcfe24c591ac1b5ea03e5ab733765043fe
+SHA512: 4b44a5de786b3bdc3a8ec95e1555e294f4dbe357e75ccc3a461bc8d9ec1a4ddd6a165033cf8d871dde7bf37febbc1b43de5784e2f66e8a7a732a0a265b5525e8
+Homepage: http://mesa3d.org
+Description: A free implementation of the OpenGL API
+ Mesa is an open-source implementation of the OpenGL specification - a
+ system for rendering interactive 3D graphics.  A variety of device
+ drivers allows Mesa to be used in many different environments ranging
+ from software emulation to complete hardware acceleration for modern
+ GPUs. Mesa is used as part of the overall Direct Rendering Infrastructure
+ and X.org environment.
+OE: mesa
+PackageArch: zen5
+
+Package: libgallium
+Architecture: amd64
 Version: 2:26.2.1-r0
 Priority: optional
 Section: x11
@@ -44132,6 +44212,31 @@ MD5sum: 2955a19f8327642feb89a8ef86b3aea9
 SHA1: be33eef8def492eb563f313cd53203ce910b2d6b
 SHA256: 11c53bb8abf62e5a014fdd7c2a2d4500432bde19a23166a859e5bcac1303ff59
 SHA512: a07783ebb3c89b40539328ff1b24dbfbf019a974d111ec0e81e24a3cce292e2e6a2184102cf9fa6d25f9df79559e3d22516ad23778bb2657388e76e8697c1d84
+Homepage: http://mesa3d.org
+Description: A free implementation of the OpenGL API
+ Mesa is an open-source implementation of the OpenGL specification - a
+ system for rendering interactive 3D graphics.  A variety of device
+ drivers allows Mesa to be used in many different environments ranging
+ from software emulation to complete hardware acceleration for modern
+ GPUs. Mesa is used as part of the overall Direct Rendering Infrastructure
+ and X.org environment.
+OE: mesa
+PackageArch: zen5
+
+Package: libgbm-dev
+Architecture: amd64
+Version: 2:26.2.1-r0.0
+Priority: optional
+Section: x11
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+Depends: libgbm
+Recommends: elfutils-dev, expat-dev, glibc-dev, libdrm-dev, libgallium-dev, libva-initial-dev, libxdamage-dev, libxext-dev, libxfixes-dev, libxshmfence-dev, libxxf86vm-dev, llvm-dev, vulkan-headers-dev, vulkan-loader-dev, wayland-dev, wayland-protocols-dev, xorgproto-dev, xrandr-dev, zlib-dev
+Filename: ./libgbm-dev_26.2.1-r0.0_amd64.deb
+Size: 7468
+MD5sum: 35fba5b5c329fabc5c7a2eba8451cf3b
+SHA1: b327216c9d52705404e72878f7f48fca315349b1
+SHA256: 0399e18279214ca563cae28c71ed30682343f3b0abd980f3272120583fd4fe1a
+SHA512: be703d69154c93d2adbf2bdc7fdeb07a75eeff45a8c4b86a7b6ba164ef9bafc868c9e94ca757d618e83f376c12b769aa23af48f7720132548ab749fe1b582016
 Homepage: http://mesa3d.org
 Description: A free implementation of the OpenGL API
  Mesa is an open-source implementation of the OpenGL specification - a
@@ -44157,6 +44262,31 @@ MD5sum: 85c06ecb4d369383d43bcd9ca5aa3f2b
 SHA1: f3d4c416ef4f205140f5a98c98505002590c6aa3
 SHA256: f0727542323439d9f2e95913a66d04f9522c0178d4bc08c529f68184b3bcceac
 SHA512: 36cfc7a45314afb03474bb6ea4b1a4b7f5eafd20da4f763d52aa243841791f41ed3499d03bab35ebfb0ae1ded001798cf987627b04305840b3e4c544a60f07f4
+Homepage: http://mesa3d.org
+Description: A free implementation of the OpenGL API
+ Mesa is an open-source implementation of the OpenGL specification - a
+ system for rendering interactive 3D graphics.  A variety of device
+ drivers allows Mesa to be used in many different environments ranging
+ from software emulation to complete hardware acceleration for modern
+ GPUs. Mesa is used as part of the overall Direct Rendering Infrastructure
+ and X.org environment.
+OE: mesa
+PackageArch: zen5
+
+Package: libgbm1
+Architecture: amd64
+Version: 2:26.2.1-r0.0
+Priority: optional
+Section: x11
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+Provides: libgbm
+Depends: libc6 (>= 2.43+git0+ce1013a197), libdrm2 (>= 2.4.133), libexpat1 (>= 2.7.5), libgallium (>= 26.2.1)
+Filename: ./libgbm1_26.2.1-r0.0_amd64.deb
+Size: 39720
+MD5sum: 9bcbf038861ecd86a4ae45d49415e826
+SHA1: 1d06b8c5cf4cb1777f162257f33715dc478a7138
+SHA256: 433486d52ed33e5cbcfcadf755468217f3c6b86b3936972e39f26efee3b99309
+SHA512: bc84f601b53bc61ad84010f62c47abff7f510da6932ca59c2d9f3f78bbd5d799fe230599f6be6bfaa8b3e5192366166b6c620a8b823646c3312e63bc97ab3ba5
 Homepage: http://mesa3d.org
 Description: A free implementation of the OpenGL API
  Mesa is an open-source implementation of the OpenGL specification - a
@@ -44954,6 +45084,34 @@ PackageArch: zen5
 
 Package: libgl-mesa-dev
 Architecture: amd64
+Version: 2:26.2.1-r0.0
+Priority: optional
+Section: x11
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+Provides: libgl-dev
+Depends: libdrm-dev, libgl-mesa, libx11-dev, libxcb-dev, libxext-dev, libxfixes-dev, libxxf86vm-dev
+Recommends: elfutils-dev, expat-dev, glibc-dev, libdrm-dev, libgallium-dev, libva-initial-dev, libx11-dev, libx11-xcb-dev, libxcb-dev, libxcb-dri3-dev, libxcb-glx-dev, libxcb-present-dev, libxcb-shm-dev, libxcb-xfixes-dev, libxdamage-dev, libxext-dev, libxfixes-dev, libxshmfence-dev, libxxf86vm-dev, llvm-dev, vulkan-headers-dev, vulkan-loader-dev, wayland-dev, wayland-protocols-dev, xorgproto-dev, xrandr-dev, zlib-dev
+Conflicts: libgl-dev
+Replaces: libgl-dev
+Filename: ./libgl-mesa-dev_26.2.1-r0.0_amd64.deb
+Size: 103352
+MD5sum: a57c65aabc0ffc94ed925a194c0ced34
+SHA1: 828c309014af391369339620c726bcad5445ced6
+SHA256: 0935b7e3881e092c5d9ba4a2033faf04ddacbdfd314fcdc92eba1e049816a117
+SHA512: a693607dedcb590e15f3056bdcf6a22a2813249e5daad10780ecf785106e38a879cea1887027724a452b5fa63d848a17c43e63951a435f4f70fc4dbf566455c1
+Homepage: http://mesa3d.org
+Description: A free implementation of the OpenGL API
+ Mesa is an open-source implementation of the OpenGL specification - a
+ system for rendering interactive 3D graphics.  A variety of device
+ drivers allows Mesa to be used in many different environments ranging
+ from software emulation to complete hardware acceleration for modern
+ GPUs. Mesa is used as part of the overall Direct Rendering Infrastructure
+ and X.org environment.
+OE: mesa
+PackageArch: zen5
+
+Package: libgl-mesa-dev
+Architecture: amd64
 Version: 2:26.2.1-r0
 Priority: optional
 Section: x11
@@ -44969,6 +45127,34 @@ MD5sum: 93716d15f92fb5d81274797ae7176eab
 SHA1: 60d1e5e602669cef15c6de17950289c863d1efa6
 SHA256: 66d58755bab38c2cd37200f6f9e16eae52907135c39fc96e547e62789f3f4356
 SHA512: cee3ecdc2a9c0cc3a8680977d9fcc1357ae8831360cd7d0368b02bcb67f6a2297f1301b0c6b7d0ad546341329a406050be81fe418649402984488f9c65ea0f7e
+Homepage: http://mesa3d.org
+Description: A free implementation of the OpenGL API
+ Mesa is an open-source implementation of the OpenGL specification - a
+ system for rendering interactive 3D graphics.  A variety of device
+ drivers allows Mesa to be used in many different environments ranging
+ from software emulation to complete hardware acceleration for modern
+ GPUs. Mesa is used as part of the overall Direct Rendering Infrastructure
+ and X.org environment.
+OE: mesa
+PackageArch: zen5
+
+Package: libgl-mesa
+Architecture: amd64
+Version: 2:26.2.1-r0.0
+Priority: optional
+Section: x11
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+Provides: libgl, libgl1
+Depends: libc6 (>= 2.43+git0+ce1013a197), libdrm2 (>= 2.4.133), libexpat1 (>= 2.7.5), libgallium (>= 26.2.1), libx11-6 (>= 1.8.9), libx11-xcb1 (>= 1.8.9), libxcb-dri3-0 (>= 1.17.0), libxcb-glx0 (>= 1.17.0), libxcb-present0 (>= 1.17.0), libxcb-shm0 (>= 1.17.0), libxcb-xfixes0 (>= 1.17.0), libxcb1 (>= 1.17.0), libxext6 (>= 1.3.6), libxxf86vm1 (>= 1.1.5)
+Recommends: mesa-megadriver
+Conflicts: libgl, libgl1
+Replaces: libgl, libgl1
+Filename: ./libgl-mesa_26.2.1-r0.0_amd64.deb
+Size: 126868
+MD5sum: 9b7df498f796e2bce1bbbbfaa8754189
+SHA1: 7fa0d298c9e348875946601f84dc8b17e6b8a26d
+SHA256: e0c670b1d9bc18ccd9016f51c408b371746e7e96e3a6052f7fc071f43b1e29c8
+SHA512: c7f8b110ffbbbaa4a05713d280dd825b2fae504b45416fba57a0cc050670c3c36edc571f4697c8a51188b6d5016e50e3604cbedcb42705cbb9498209bb412b7f
 Homepage: http://mesa3d.org
 Description: A free implementation of the OpenGL API
  Mesa is an open-source implementation of the OpenGL specification - a
@@ -45010,6 +45196,34 @@ PackageArch: zen5
 
 Package: libgles1-mesa-dev
 Architecture: amd64
+Version: 2:26.2.1-r0.0
+Priority: optional
+Section: x11
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+Provides: libgles1-dev
+Depends: libgles1-mesa
+Recommends: elfutils-dev, expat-dev, libdrm-dev, libgallium-dev, libva-initial-dev, libxdamage-dev, libxext-dev, libxfixes-dev, libxshmfence-dev, libxxf86vm-dev, llvm-dev, vulkan-headers-dev, vulkan-loader-dev, wayland-dev, wayland-protocols-dev, xorgproto-dev, xrandr-dev, zlib-dev
+Conflicts: libgles1-dev
+Replaces: libgles1-dev
+Filename: ./libgles1-mesa-dev_26.2.1-r0.0_amd64.deb
+Size: 13220
+MD5sum: e900ddfec06a4f20ca1207f81095eca8
+SHA1: a35c4a5ffa3074f1c23edf0665ee95b05812801e
+SHA256: 856c94e2e1875ebc508d0265a3522f96b24907240fe4245f67a0e8f0c9e8a8ff
+SHA512: fccc9bf20bb4889e3d3f129cc70b95304a050c43d05a28f48ac271c5edf3bac1a8b16d6b7afa27a0da93fe339ac7c8a67c46bf884db3ed24a1176b914e25afea
+Homepage: http://mesa3d.org
+Description: A free implementation of the OpenGL API
+ Mesa is an open-source implementation of the OpenGL specification - a
+ system for rendering interactive 3D graphics.  A variety of device
+ drivers allows Mesa to be used in many different environments ranging
+ from software emulation to complete hardware acceleration for modern
+ GPUs. Mesa is used as part of the overall Direct Rendering Infrastructure
+ and X.org environment.
+OE: mesa
+PackageArch: zen5
+
+Package: libgles1-mesa-dev
+Architecture: amd64
 Version: 2:26.2.1-r0
 Priority: optional
 Section: x11
@@ -45025,6 +45239,34 @@ MD5sum: b23f7af7eb206d47916a7378a0287d48
 SHA1: 019b807d500a1f1b78170aa8690dc5cdd4ec9fb3
 SHA256: d903c320db3766e003f12901d3ded8e291835082279aa3d63598627e6646c920
 SHA512: e4781a5ffb362014e5b2baebb31a762486435aec6a7c957650d6f3b2ddc194f07008e046da6e68471e8f2c3c18daecb15dfbb1331e7d4e9f5721ad1b40dcbb4a
+Homepage: http://mesa3d.org
+Description: A free implementation of the OpenGL API
+ Mesa is an open-source implementation of the OpenGL specification - a
+ system for rendering interactive 3D graphics.  A variety of device
+ drivers allows Mesa to be used in many different environments ranging
+ from software emulation to complete hardware acceleration for modern
+ GPUs. Mesa is used as part of the overall Direct Rendering Infrastructure
+ and X.org environment.
+OE: mesa
+PackageArch: zen5
+
+Package: libgles1-mesa
+Architecture: amd64
+Version: 2:26.2.1-r0.0
+Priority: optional
+Section: x11
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+Provides: libgles1, libglesv1-cm1
+Depends: libgallium (>= 26.2.1)
+Recommends: mesa-megadriver
+Conflicts: libgles1, libglesv1-cm1
+Replaces: libgles1, libglesv1-cm1
+Filename: ./libgles1-mesa_26.2.1-r0.0_amd64.deb
+Size: 4968
+MD5sum: a76e1df05b840b8752df28c3271a473e
+SHA1: 76d5dbb5e07c4425445c2ccb2a9b43f5ebbb0229
+SHA256: 0f07763fa4c0d43f00f17a506b0558dd4d7bc8237a83bda5808ea677c6b2846f
+SHA512: e57769d551e0d15b23779c602a5156313f1150c974cbf3e52b07d2fcbd50c242129e801069e68c38eb423282da8c5330a1c45b8d76d89f1273dc57d7b37d2597
 Homepage: http://mesa3d.org
 Description: A free implementation of the OpenGL API
  Mesa is an open-source implementation of the OpenGL specification - a
@@ -45066,6 +45308,34 @@ PackageArch: zen5
 
 Package: libgles2-mesa-dev
 Architecture: amd64
+Version: 2:26.2.1-r0.0
+Priority: optional
+Section: x11
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+Provides: libgles2-dev, libgles3-mesa-dev
+Depends: libgles2-mesa
+Recommends: elfutils-dev, expat-dev, libdrm-dev, libgallium-dev, libva-initial-dev, libxdamage-dev, libxext-dev, libxfixes-dev, libxshmfence-dev, libxxf86vm-dev, llvm-dev, vulkan-headers-dev, vulkan-loader-dev, wayland-dev, wayland-protocols-dev, xorgproto-dev, xrandr-dev, zlib-dev
+Conflicts: libgles2-dev
+Replaces: libgles2-dev
+Filename: ./libgles2-mesa-dev_26.2.1-r0.0_amd64.deb
+Size: 42024
+MD5sum: a881f1c1205142859f0f6e4a40644799
+SHA1: e813e360fb568bcc8e79162949f4826a5f5db607
+SHA256: 4cafe218ee55744bfeca8601fd796d9cd53139ec411131db17cfc4e73b00f0d3
+SHA512: bb95d9f94b3d07aaf7f1d0bbb2c73483f1fbd38384fd197033f05bc104dccfc3ce400670adac84a1bf4c65fe0297356c2041aad1d50cec8b7bac659fb91007da
+Homepage: http://mesa3d.org
+Description: A free implementation of the OpenGL API
+ Mesa is an open-source implementation of the OpenGL specification - a
+ system for rendering interactive 3D graphics.  A variety of device
+ drivers allows Mesa to be used in many different environments ranging
+ from software emulation to complete hardware acceleration for modern
+ GPUs. Mesa is used as part of the overall Direct Rendering Infrastructure
+ and X.org environment.
+OE: mesa
+PackageArch: zen5
+
+Package: libgles2-mesa-dev
+Architecture: amd64
 Version: 2:26.2.1-r0
 Priority: optional
 Section: x11
@@ -45081,6 +45351,34 @@ MD5sum: 370430c505dce8d084c575806f000d82
 SHA1: b185f834a64be8d1b3a322c6ce60fc92ca3864c2
 SHA256: bae7b12aefa90c07c2981e70e467929820cefdc4929f142cc42c82c5509fff21
 SHA512: 19bbe08ed2f088a62b9362ca8a4ee61f27631834544e9c014e29f5f6f08c78fc66f6a288f444db8936d7ef6a768cd1575730b26a232c79363be7662504d068f2
+Homepage: http://mesa3d.org
+Description: A free implementation of the OpenGL API
+ Mesa is an open-source implementation of the OpenGL specification - a
+ system for rendering interactive 3D graphics.  A variety of device
+ drivers allows Mesa to be used in many different environments ranging
+ from software emulation to complete hardware acceleration for modern
+ GPUs. Mesa is used as part of the overall Direct Rendering Infrastructure
+ and X.org environment.
+OE: mesa
+PackageArch: zen5
+
+Package: libgles2-mesa
+Architecture: amd64
+Version: 2:26.2.1-r0.0
+Priority: optional
+Section: x11
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+Provides: libgles2, libgles3, libgles3-mesa, libglesv2-2
+Depends: libgallium (>= 26.2.1)
+Recommends: mesa-megadriver
+Conflicts: libgles2, libgles3, libglesv2-2
+Replaces: libgles2, libgles3, libglesv2-2
+Filename: ./libgles2-mesa_26.2.1-r0.0_amd64.deb
+Size: 8564
+MD5sum: 6543dc3a48a9b2bedce0b03c81ed82e7
+SHA1: cbc016a7a8362c61b5672ba5b8720b2dcd5cc2e9
+SHA256: 1675cb62a030f7542c89128c9fdd4d2246d51d2a9568735237537bbb0b05feb9
+SHA512: 7a52b3e40533e185fc766f026420966ffcf919367c4875c43ffc1ddae528f55dad8ea65e6c06f37c79225f1aad85739f6d97645f19aa62ea14f5996cc4feb22b
 Homepage: http://mesa3d.org
 Description: A free implementation of the OpenGL API
  Mesa is an open-source implementation of the OpenGL specification - a
@@ -51260,6 +51558,30 @@ Homepage: http://gstreamer.freedesktop.org/modules/orc.html
 Description: ORC orc-test-0.4 library
  ORC orc-test-0.4 library
 OE: orc
+PackageArch: zen5
+
+Package: libosmesa-dev
+Architecture: amd64
+Version: 2:26.2.1-r0.0
+Priority: optional
+Section: x11
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+Recommends: elfutils-dev, expat-dev, libdrm-dev, libva-initial-dev, libxdamage-dev, libxext-dev, libxfixes-dev, libxshmfence-dev, libxxf86vm-dev, llvm-dev, vulkan-headers-dev, vulkan-loader-dev, wayland-dev, wayland-protocols-dev, xorgproto-dev, xrandr-dev, zlib-dev
+Filename: ./libosmesa-dev_26.2.1-r0.0_amd64.deb
+Size: 1116
+MD5sum: b21c7b76964f9381265119707eb2f780
+SHA1: 60739b99ca648fdbcc32517fab5548f00a01ee46
+SHA256: a8eb0e7c350882923837577b18cb7435aace05689273c0d5508fcab85bd5a8a4
+SHA512: 3df3a5c92d056b2a2a0855e028d2568b1471617b2c70c667024f9a6508ffe9292c95da8c2fa9e9b49c9aa514343709a8fdd9c6f0d850a69ff8ccde68be19553c
+Homepage: http://mesa3d.org
+Description: A free implementation of the OpenGL API
+ Mesa is an open-source implementation of the OpenGL specification - a
+ system for rendering interactive 3D graphics.  A variety of device
+ drivers allows Mesa to be used in many different environments ranging
+ from software emulation to complete hardware acceleration for modern
+ GPUs. Mesa is used as part of the overall Direct Rendering Infrastructure
+ and X.org environment.
+OE: mesa
 PackageArch: zen5
 
 Package: libosmesa-dev
@@ -70996,6 +71318,34 @@ PackageArch: zen5
 
 Package: mesa-dbg
 Architecture: amd64
+Version: 2:26.2.1-r0.0
+Priority: optional
+Section: devel
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+Provides: mesa-dri-dbg
+Recommends: expat-dbg, glibc-dbg, libdrm-amdgpu-dbg, libdrm-dbg, libelf-dbg, libgallium-dbg, libgbm-dbg, libgcc-dbg, libstdc++-dbg, libx11-dbg, libx11-xcb-dbg, libxcb-dbg, libxcb-dri3-dbg, libxcb-glx-dbg, libxcb-present-dbg, libxcb-randr-dbg, libxcb-shm-dbg, libxcb-sync-dbg, libxcb-xfixes-dbg, libxext-dbg, libxfixes-dbg, libxshmfence-dbg, libxxf86vm-dbg, libzstd-dbg, llvm-dbg, wayland-dbg, zlib-dbg
+Conflicts: mesa-dri-dbg
+Replaces: mesa-dri-dbg
+Filename: ./mesa-dbg_26.2.1-r0.0_amd64.deb
+Size: 1255064
+MD5sum: d94acf95766d387227a5d3234e4717c8
+SHA1: ff3be2600c9c9f98663781eb4ecad163afcfd699
+SHA256: 71546c1e2d359479ee7bca769141db5ff66f3b625c2af29b7078af93b4620be7
+SHA512: 06f81538185f91542cdedfc63f51fa36dfe1b5859a5bc2662682314e085792fb3b63fbe80f785e9abe2545f28edfb84655d8cbe098acb609bfbd52231ebf6069
+Homepage: http://mesa3d.org
+Description: A free implementation of the OpenGL API - Debugging files
+ Mesa is an open-source implementation of the OpenGL specification - a
+ system for rendering interactive 3D graphics.  A variety of device
+ drivers allows Mesa to be used in many different environments ranging
+ from software emulation to complete hardware acceleration for modern
+ GPUs. Mesa is used as part of the overall Direct Rendering Infrastructure
+ and X.org environment.  This package contains ELF symbols and related
+ sources for debugging purposes.
+OE: mesa
+PackageArch: zen5
+
+Package: mesa-dbg
+Architecture: amd64
 Version: 2:26.2.1-r0
 Priority: optional
 Section: devel
@@ -71108,6 +71458,35 @@ PackageArch: zen5
 
 Package: mesa-dev
 Architecture: amd64
+Version: 2:26.2.1-r0.0
+Priority: optional
+Section: devel
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+Provides: mesa-dri-dev
+Depends: libdrm-dev
+Recommends: elfutils-dev, expat-dev, libdrm-dev, libva-initial-dev, libxdamage-dev, libxext-dev, libxfixes-dev, libxshmfence-dev, libxxf86vm-dev, llvm-dev, vulkan-headers-dev, vulkan-loader-dev, wayland-dev, wayland-protocols-dev, xorgproto-dev, xrandr-dev, zlib-dev
+Conflicts: mesa-dri-dev
+Replaces: mesa-dri-dev
+Filename: ./mesa-dev_26.2.1-r0.0_amd64.deb
+Size: 19464
+MD5sum: 50fc86f7a14abe0c4d7c04ec122e2dd1
+SHA1: 13a1cc8f03c47ba4e22e63867b8cd2444bd6fac7
+SHA256: 22a47ecb2b5b79ae9e4c8ccc5765da5858c83e4775df904ef2a90a8928e4d5f9
+SHA512: a86eee3054c12453cbc5aed6f2c28a2daa41b64c060253cd546fa2673346b0c7c04aad9795442f7f0c9e814dc36157d4da25f3665c711f8e3c54b65d6da80869
+Homepage: http://mesa3d.org
+Description: A free implementation of the OpenGL API - Development files
+ Mesa is an open-source implementation of the OpenGL specification - a
+ system for rendering interactive 3D graphics.  A variety of device
+ drivers allows Mesa to be used in many different environments ranging
+ from software emulation to complete hardware acceleration for modern
+ GPUs. Mesa is used as part of the overall Direct Rendering Infrastructure
+ and X.org environment.  This package contains symbolic links, header
+ files, and related items necessary for software development.
+OE: mesa
+PackageArch: zen5
+
+Package: mesa-dev
+Architecture: amd64
 Version: 2:26.2.1-r0
 Priority: optional
 Section: devel
@@ -71132,6 +71511,33 @@ Description: A free implementation of the OpenGL API - Development files
  GPUs. Mesa is used as part of the overall Direct Rendering Infrastructure
  and X.org environment.  This package contains symbolic links, header
  files, and related items necessary for software development.
+OE: mesa
+PackageArch: zen5
+
+Package: mesa-megadriver
+Architecture: amd64
+Version: 2:26.2.1-r0.0
+Priority: optional
+Section: x11
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+Provides: mesa, mesa-driver-libdril, mesa-driver-nouveau, mesa-driver-r300, mesa-driver-r600, mesa-driver-radeonsi, mesa-driver-virtio-gpu, mesa-driver-vmwgfx
+Depends: libc6 (>= 2.43+git0+ce1013a197), libgallium, libgbm1 (>= 26.2.1)
+Conflicts: mesa, mesa-driver-libdril, mesa-driver-nouveau, mesa-driver-r300, mesa-driver-r600, mesa-driver-radeonsi, mesa-driver-virtio-gpu, mesa-driver-vmwgfx
+Replaces: mesa, mesa-driver-libdril, mesa-driver-nouveau, mesa-driver-r300, mesa-driver-r600, mesa-driver-radeonsi, mesa-driver-virtio-gpu, mesa-driver-vmwgfx
+Filename: ./mesa-megadriver_26.2.1-r0.0_amd64.deb
+Size: 27948
+MD5sum: 89544f86810111c65b236998509ace0b
+SHA1: 615ba7ae436edc74a7d05f414936acbe48a03993
+SHA256: ffdf73dd1e200fba3098ee216a27db47332a8d3693c715d6b8c13f577b02a107
+SHA512: 684cda86ffe42354ace8511db2ea9fab6c9ad7ebc2bcb9daedf284f3939e08c1d34743a43e57250fd9b4bc3dee5f2b4c679f3d72f92b1fe5cd9b0b1e249a7ee7
+Homepage: http://mesa3d.org
+Description: A free implementation of the OpenGL API
+ Mesa is an open-source implementation of the OpenGL specification - a
+ system for rendering interactive 3D graphics.  A variety of device
+ drivers allows Mesa to be used in many different environments ranging
+ from software emulation to complete hardware acceleration for modern
+ GPUs. Mesa is used as part of the overall Direct Rendering Infrastructure
+ and X.org environment.
 OE: mesa
 PackageArch: zen5
 
@@ -71164,6 +71570,29 @@ PackageArch: zen5
 
 Package: mesa-tools
 Architecture: amd64
+Version: 2:26.2.1-r0.0
+Priority: optional
+Section: x11
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+Filename: ./mesa-tools_26.2.1-r0.0_amd64.deb
+Size: 996
+MD5sum: 5f87dc6c3fe614d859d0bb85af6590ab
+SHA1: a5b62bfc61e562f0d15826038a6a082874f047ef
+SHA256: cd3162fe674560d17f3bd19c6d33de325f6f8263bec81ecdb7bc0e0ebfeb524a
+SHA512: 0ac7bc53bca14822e1b3cf00abf366c4dacaeb89b79c6730b4f8b04e0e360d110ba8c6aee20d3f6501a20b7d0f9a717248be6b62a323c6bf04afa4263c1a6146
+Homepage: http://mesa3d.org
+Description: A free implementation of the OpenGL API
+ Mesa is an open-source implementation of the OpenGL specification - a
+ system for rendering interactive 3D graphics.  A variety of device
+ drivers allows Mesa to be used in many different environments ranging
+ from software emulation to complete hardware acceleration for modern
+ GPUs. Mesa is used as part of the overall Direct Rendering Infrastructure
+ and X.org environment.
+OE: mesa
+PackageArch: zen5
+
+Package: mesa-tools
+Architecture: amd64
 Version: 2:26.2.1-r0
 Priority: optional
 Section: x11
@@ -71174,6 +71603,31 @@ MD5sum: 150af7b68d559278e3f1039884c7340c
 SHA1: e2b64508032839ffb384f82a9bf2089cff39c36d
 SHA256: a5f1e3c5ec103bd15abfd39a0b6b0c4e0122a80918aac8ed0264a54f8e4b06b5
 SHA512: 36cfe91c02d8e08799749352b550843e374edc7c7fee1890fe20f0f8783d90a10e48a0094902b5487b7bff99cc32cd9ea2a39be4ec979b88bc4958a3944c6cd7
+Homepage: http://mesa3d.org
+Description: A free implementation of the OpenGL API
+ Mesa is an open-source implementation of the OpenGL specification - a
+ system for rendering interactive 3D graphics.  A variety of device
+ drivers allows Mesa to be used in many different environments ranging
+ from software emulation to complete hardware acceleration for modern
+ GPUs. Mesa is used as part of the overall Direct Rendering Infrastructure
+ and X.org environment.
+OE: mesa
+PackageArch: zen5
+
+Package: mesa-vulkan-drivers
+Architecture: amd64
+Version: 2:26.2.1-r0.0
+Priority: optional
+Section: x11
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+Provides: virtual-vulkan-icd
+Depends: libc6 (>= 2.43+git0+ce1013a197), libdrm-amdgpu1 (>= 2.4.133), libdrm2 (>= 2.4.133), libelf1 (>= 0.194), libexpat1 (>= 2.7.5), libgcc1 (>= 15.2.0), libstdc++6 (>= 15.2.0), libx11-xcb1 (>= 1.8.9), libxcb-dri3-0 (>= 1.17.0), libxcb-present0 (>= 1.17.0), libxcb-randr0 (>= 1.17.0), libxcb-shm0 (>= 1.17.0), libxcb-sync1 (>= 1.17.0), libxcb-xfixes0 (>= 1.17.0), libxcb1 (>= 1.17.0), libxshmfence1 (>= 1.3.2), libz1 (>= 1.3.2), libzstd1 (>= 1.5.7), llvm (>= 22.1.3), wayland (>= 1.24.0)
+Filename: ./mesa-vulkan-drivers_26.2.1-r0.0_amd64.deb
+Size: 12996820
+MD5sum: 478077187ab836776196380f0b42f34d
+SHA1: 64ff74bf12ab75a2b505fef5d093a3bbad2c09c7
+SHA256: ddddc15995f87b3301f150547f05682f2d80ac4b582f6fbe5a860ecf3cb8ee0c
+SHA512: 6f47a95daf3f4cc1f68cc23d8396ca68b7d4e4956fdf664428d236acd9d24ba87692f4d8d7154da12446a2c543790fc372b89f13ce16efa5d5464186b4ba4a3c
 Homepage: http://mesa3d.org
 Description: A free implementation of the OpenGL API
  Mesa is an open-source implementation of the OpenGL specification - a
