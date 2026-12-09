@@ -1,0 +1,2997 @@
+Package: amd-hello-mod-dbg
+Architecture: amd64
+Version: 0.1-r0
+Priority: optional
+Section: devel
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+Filename: ./amd-hello-mod-dbg_0.1-r0_amd64.deb
+Size: 972
+MD5sum: b460dbd9f7651ba0c6759f6e31faecce
+SHA1: a3501debf62b48a86a4b58e3e93c470be7cd640c
+SHA256: 5c56b97cddd5adfe3bbc811d156a206fe2702330588ebdbf821d1a4e56f473ab
+SHA512: b1a3c46a77b49484ec7207d94b61269c8a4dbfecfc8b0e5b69998c5ba8ce3250eb3f77b241308e4897274e4536ae8151b7d4ad5d88b1240ae41dbd5887085c1a
+Description: AMD sample out-of-tree kernel module (build-time .ko reference) - Debugging files
+ Minimal out-of-tree kernel module cross-compiled by the Yocto server
+ through module.bbclass and shipped as a prebuilt kernel-module-* package.
+ Reference for out-of-tree driver integration; the DKMS variant builds the
+ same source on the target instead.  This package contains ELF symbols and
+ related sources for debugging purposes.
+OE: amd-hello-mod
+PackageArch: x100
+
+Package: amd-hello-mod-dev
+Architecture: amd64
+Version: 0.1-r0
+Priority: optional
+Section: devel
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+Recommends: amd-hello-mod (= 0.1-r0), kernel-6.18.46-amd-standard-dev, kernel-module-amd-hello-6.18.46-amd-standard-dev
+Filename: ./amd-hello-mod-dev_0.1-r0_amd64.deb
+Size: 1112
+MD5sum: 2af0f42e0b013d5198373474e990d4ea
+SHA1: 671ee3a84b902c2e66c16730a8c30f7e941fe839
+SHA256: d1def652d7fa8131dc2e47d4df2b9b88f86fe36db7b92ae9f1615870507070da
+SHA512: 030f922abc1bbaa8e0d7d601c370c39a282996329e89b6d1babfac088dcf1be75eca3c8ceec48492200631ba59eee0e7359619ef8fdfc8aeaa45e6f5989bcbbf
+Description: AMD sample out-of-tree kernel module (build-time .ko reference) - Development files
+ Minimal out-of-tree kernel module cross-compiled by the Yocto server
+ through module.bbclass and shipped as a prebuilt kernel-module-* package.
+ Reference for out-of-tree driver integration; the DKMS variant builds the
+ same source on the target instead.  This package contains symbolic links,
+ header files, and related items necessary for software development.
+OE: amd-hello-mod
+PackageArch: x100
+
+Package: amd-hello-mod
+Architecture: amd64
+Version: 0.1-r0
+Priority: optional
+Section: base
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+Provides: kernel-module-amd-hello
+Depends: kernel-module-amd-hello-6.18.46-amd-standard
+Filename: ./amd-hello-mod_0.1-r0_amd64.deb
+Size: 944
+MD5sum: f0aa969caa9f719f672fa22b3d5ee798
+SHA1: d8b5c35cbc26d866ffae7a55a68c7b62839acb34
+SHA256: f7b846c57410a0c7ae97af7da86be0664d03982136563584b6dd9d71d81c31f0
+SHA512: e4fc33be2056510404c0c50764d1f494ff31a70237c05cbf5e1ffa9d4c8f2defa19cf03f71fe2538f750c31e55a4e0d8a3258e71eff23aa9821d1d9a0a546793
+Description: AMD sample out-of-tree kernel module (build-time .ko reference)
+ Minimal out-of-tree kernel module cross-compiled by the Yocto server
+ through module.bbclass and shipped as a prebuilt kernel-module-* package.
+ Reference for out-of-tree driver integration; the DKMS variant builds the
+ same source on the target instead.
+OE: amd-hello-mod
+PackageArch: x100
+
+Package: amdgpu-firmware-dbg
+Architecture: amd64
+Version: 1.0-r0
+Priority: optional
+Section: devel
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+Filename: ./amdgpu-firmware-dbg_1.0-r0_amd64.deb
+Size: 840
+MD5sum: b37d82c08a851d60f00a1f647e22f8d0
+SHA1: 90377912aaac1ff567bcddfc1e6137e04272e7d5
+SHA256: 645d354b4b2453567feffdb3fb16265026312c8ba45ab6846b7c9309f20ef9d4
+SHA512: 5a45421c20c74afafeeba9002fd315861996ac936c4b5df26ce85f655010875c9011f3605f0add03361a36fba8fa290e957d4241b7f3e4faf3db3fe6ea1c2665
+Description: amdgpu-firmware version 1.0-r0 - Debugging files
+ These binaries provide kernel support for newer AMD GPUs  This package
+ contains ELF symbols and related sources for debugging purposes.
+OE: amdgpu-firmware
+PackageArch: x100
+
+Package: amdgpu-firmware-dev
+Architecture: amd64
+Version: 1.0-r0
+Priority: optional
+Section: devel
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+Recommends: amdgpu-firmware (= 1.0-r0)
+Filename: ./amdgpu-firmware-dev_1.0-r0_amd64.deb
+Size: 868
+MD5sum: 332620ffe6bdbbcfdffb6d7560c415db
+SHA1: 79a090f4557ba26b3a72d52e2fc9983abfd4fa24
+SHA256: 62c363344ff35605891b468100f34ce5e3b5f03adfa6433a6ac40ce5dce90b32
+SHA512: c967d10e32e40a70540c5309c618548a52ff3d7025e732a3e5914d38498a37a975dde8db62e76c1fc9f12b87025f8f21fa58c070a4229a9bd181864f3c3aa6ea
+Description: amdgpu-firmware version 1.0-r0 - Development files
+ These binaries provide kernel support for newer AMD GPUs  This package
+ contains symbolic links, header files, and related items necessary for
+ software development.
+OE: amdgpu-firmware
+PackageArch: x100
+
+Package: amdgpu-firmware
+Architecture: amd64
+Version: 1.0-r0
+Priority: optional
+Section: base
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+Provides: linux-firmware-amdgpu
+Conflicts: linux-firmware-amdgpu
+Replaces: linux-firmware-amdgpu
+Filename: ./amdgpu-firmware_1.0-r0_amd64.deb
+Size: 3327636
+MD5sum: 69e0eb0fb9efac0e362c7275f0f05f23
+SHA1: 59e0d2ad418ca23c1af282392edfdd71acff50e5
+SHA256: 615149710c398d5d78eb4f367c594a949590c3065607d883940f7d8fc48f0a4f
+SHA512: c0e6c0e96a3704931f8ef8051779f146d9411c33b27ca3ded18d8b5c87443dd232a3d0899ba48f7a0a420307a01f9377fccf3a4d65b83b00b40447076c528292
+Description: amdgpu-firmware version 1.0-r0
+ These binaries provide kernel support for newer AMD GPUs
+OE: amdgpu-firmware
+PackageArch: x100
+
+Package: base-files-dbg
+Architecture: amd64
+Version: 3.0.14-r0
+Priority: optional
+Section: devel
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+Filename: ./base-files-dbg_3.0.14-r0_amd64.deb
+Size: 880
+MD5sum: d0fce114399c48e0a1795fb4b006800d
+SHA1: 47680270ce76321aa686ad3c5f7002248bea2493
+SHA256: 5b9301057ec6831d2df6506afd97bbe1158f69e2ac5ad4c4a9b11feee200491a
+SHA512: 728aaa94df23f29aefc85bd015af48712090a3d8dd41804facbaf0598ea30bed19f69ac6eaff691e62d1fac484e55d9c747a583afd699eb0c35c92357a769219
+Description: Miscellaneous files for the base system - Debugging files
+ The base-files package creates the basic system directory structure and
+ provides a small set of key configuration files for the system.  This
+ package contains ELF symbols and related sources for debugging purposes.
+OE: base-files
+PackageArch: x100
+
+Package: base-files-dev
+Architecture: amd64
+Version: 3.0.14-r0
+Priority: optional
+Section: devel
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+Recommends: base-files (= 3.0.14-r0)
+Filename: ./base-files-dev_3.0.14-r0_amd64.deb
+Size: 912
+MD5sum: 2537204877dceaf7cbe4c3d5fdcc4c27
+SHA1: 8bebdd3bb3c5d97f6051d186633ebb533901bfc8
+SHA256: b8bb124229e1ec3a6d5e47a43f41d056b5fbe120c931e2d799803e43eac3938c
+SHA512: 7ddee5a92881babeae839cffb91945ef83cdd2c7ee170feadc6e1a9d0a3bf388aeaf5660dc1ea6bb9784fd0623ec0cf521592a7b786fc08f242239d7cad74aec
+Description: Miscellaneous files for the base system - Development files
+ The base-files package creates the basic system directory structure and
+ provides a small set of key configuration files for the system.  This
+ package contains symbolic links, header files, and related items
+ necessary for software development.
+OE: base-files
+PackageArch: x100
+
+Package: base-files
+Architecture: amd64
+Version: 3.0.14-r0
+Priority: optional
+Section: base
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+Filename: ./base-files_3.0.14-r0_amd64.deb
+Size: 3592
+MD5sum: a687e65857e85e1ec66b22d8d5c2f9e9
+SHA1: bafc2edb0864d2f44ac4658ff1a3a9b4bbe2b1e7
+SHA256: a3b36275419686ab44c35f4da1d9f3fb6cbda9e691bf401fab7ebb52544ade95
+SHA512: 4e91a700bbee0c7775dee923648f63f11201da7ec4222001745905c484adfb6c6772c5a85c311f7df5df3d716b4f3cfbacacf4f856f0d7d768bd6fe2c13e6239
+Description: Miscellaneous files for the base system
+ The base-files package creates the basic system directory structure and
+ provides a small set of key configuration files for the system.
+OE: base-files
+PackageArch: x100
+
+Package: bpftool-bash-completion
+Architecture: amd64
+Version: 6.18.46-r0
+Priority: optional
+Section: base
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+Depends: bash-completion
+Filename: ./bpftool-bash-completion_6.18.46-r0_amd64.deb
+Size: 6116
+MD5sum: 7c3e578a10ad7482c0a5b54eee8a38fe
+SHA1: 391546f27ea1bc34c277c146f611167a1a0c4821
+SHA256: ddba997064710e8b9714815edcacfc2db1dca455f9aa3d7b333413e72a06c7e7
+SHA512: 9be9187375c6208621b5b101a6b15e67f6a652bf9b63cee1d2a16b41be72b445d7a21161c4b6810bbd13e02a1b7e3f37f29d47f4bf7bd4cfe01cf60ed0c923c9
+Description: Inspect and manipulate eBPF programs and maps
+ bpftool is a kernel tool for inspection and simple manipulation of eBPF
+ programs and maps.
+OE: bpftool
+PackageArch: x100
+
+Package: bpftool-dbg
+Architecture: amd64
+Version: 6.18.46-r0
+Priority: optional
+Section: devel
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+Recommends: glibc-dbg, libbfd-dbg, libcap-dbg, libcrypto-dbg, libelf-dbg, libopcodes-dbg, zlib-dbg
+Filename: ./bpftool-dbg_6.18.46-r0_amd64.deb
+Size: 799044
+MD5sum: 46c02322408b01e469967f1ba7ab4c3f
+SHA1: 7f7f7160e1a40540bdf470c3f754b3298b92f868
+SHA256: 533fc5f42c1b0014cc6de9c921e82e6551a0900b2e5029fc41d8a6da5c14849d
+SHA512: 5f29b799fc7fd68c5a6a27e4cf60346c97ee0ebff07d1790f0c2581e054cbc99ca8772c131047d9a701d8bfe058f422b2e1aab4d1b52133b56b1c3547b0afc27
+Description: Inspect and manipulate eBPF programs and maps - Debugging files
+ bpftool is a kernel tool for inspection and simple manipulation of eBPF
+ programs and maps.  This package contains ELF symbols and related sources
+ for debugging purposes.
+OE: bpftool
+PackageArch: x100
+
+Package: bpftool-dev
+Architecture: amd64
+Version: 6.18.46-r0
+Priority: optional
+Section: devel
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+Recommends: bash-completion-dev, binutils-dev, bpftool (= 6.18.46-r0), elfutils-dev, glibc-dev, libbfd-dev, libcap-dev, libcrypto-dev, libelf-dev, libopcodes-dev, openssl-dev, zlib-dev
+Filename: ./bpftool-dev_6.18.46-r0_amd64.deb
+Size: 956
+MD5sum: b0bab63a1e1548a3046c378b6036fb7c
+SHA1: 8ab58b7362548e2dac4fb3a15b3394855b632bca
+SHA256: 5fe630b4a9f336a945af8a7879031985de279039dc6d3bb0bae0f36dbe55ba52
+SHA512: 043fd8f11e6a8a71dc0e9f502880cf9360d1ad5d8adc02524d52d90dfd96f0992c2c26bfb3c63f3d7d9dd3197b1af6749ea533de9eec7a0ada14966090bf8731
+Description: Inspect and manipulate eBPF programs and maps - Development files
+ bpftool is a kernel tool for inspection and simple manipulation of eBPF
+ programs and maps.  This package contains symbolic links, header files,
+ and related items necessary for software development.
+OE: bpftool
+PackageArch: x100
+
+Package: bpftool
+Architecture: amd64
+Version: 6.18.46-r0
+Priority: optional
+Section: base
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+Depends: libbfd (>= 2.46), libc6 (>= 2.43+git0+ce1013a197), libcap (>= 2.77), libcrypto3 (>= 3.5.6), libelf1 (>= 0.194), libopcodes (>= 2.46), libz1 (>= 1.3.2)
+Filename: ./bpftool_6.18.46-r0_amd64.deb
+Size: 255112
+MD5sum: 68a100cd060496ca7d6ba3855367e88c
+SHA1: 3b7f46bd67c0cb006941f12224e0b5e9a4b32e6b
+SHA256: e15dd2c3d7ea80623199261df546423cb0254fec94780da487907822a00b63c5
+SHA512: 248ab980e0eedfaa8fc3e31cf2beee9c4eb7bbc55ad63e16a6a2ba2b63bfa5d7d3d77b9884f1f3de5aea8d0547e4319a4f8cde676a650c5aa3cd713a5cec85a4
+Description: Inspect and manipulate eBPF programs and maps
+ bpftool is a kernel tool for inspection and simple manipulation of eBPF
+ programs and maps.
+OE: bpftool
+PackageArch: x100
+
+Package: cpupower-dbg
+Architecture: amd64
+Version: 6.18.46-r0
+Priority: optional
+Section: devel
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+Recommends: glibc-dbg, libpci-dbg
+Filename: ./cpupower-dbg_6.18.46-r0_amd64.deb
+Size: 105352
+MD5sum: 84b9a76c05e74455362300bbe6c26a0c
+SHA1: 80179b0ab4d2ab64199452d42eca49b9e140f8cd
+SHA256: 57a8ec08af826b7ab2cd325e3923b7ced5363f374333277355656772ce577fd7
+SHA512: 508504c077e2e673436fe1e9be740b5da64685d1b5c6be14db60fc075a93debe7e2221ba24b4f7ea187a25222efb0999160fb3fde3be649b90d08d1f7467d129
+Description: CPU power management tool - Debugging files
+ cpupower is a tool to examine and tune CPU power saving related features
+ This package contains ELF symbols and related sources for debugging
+ purposes.
+OE: cpupower
+PackageArch: x100
+
+Package: cpupower-dev
+Architecture: amd64
+Version: 6.18.46-r0
+Priority: optional
+Section: devel
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+Depends: cpupower
+Recommends: bash-completion-dev, bash-dev, cpupower (= 6.18.46-r0), glibc-dev, libpci-dev, libtraceevent-dev, libtracefs-dev, pciutils-dev
+Filename: ./cpupower-dev_6.18.46-r0_amd64.deb
+Size: 3800
+MD5sum: ff5d0186d41b9a4bda18757d103e4a0a
+SHA1: 0b95d3938330b3d643587ba793c30bb7e1ed4898
+SHA256: 0332aec0c0f542119ce2a043aa88a0e0bdb3d7dc5f9dc99d413fab39eb2f6a35
+SHA512: 3ac4849503a0fd870c4bd561d601e2719d0c75149bb56d844a5738aaa8bafd08410a37bffc0a20bac9cae78f2a2206cdfca601d6e3bcd83eb58a298899fef422
+Description: CPU power management tool - Development files
+ cpupower is a tool to examine and tune CPU power saving related features
+ This package contains symbolic links, header files, and related items
+ necessary for software development.
+OE: cpupower
+PackageArch: x100
+
+Package: cpupower
+Architecture: amd64
+Version: 6.18.46-r0
+Priority: optional
+Section: base
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+Depends: bash, libc6 (>= 2.43+git0+ce1013a197), libpci3 (>= 3.14.0)
+Filename: ./cpupower_6.18.46-r0_amd64.deb
+Size: 38100
+MD5sum: af33dc7ad0beb9f51f11db3dd1166580
+SHA1: 46e985af038469ad8d978e8bddc76d50d953ca05
+SHA256: f87c7d97baabb3df489c237cd43735c60d81325ba0dc0c9a59e1d8ddb050d5c5
+SHA512: 15b8dbf607adbea65aa2dbb600b12d5a9a9689acb3a8b7ef2ce189fc1dc8a6b0587e7f6edb7cf513d82111092b2992f72b04b90910cd1a4988f8a455a07fff5a
+Description: CPU power management tool
+ cpupower is a tool to examine and tune CPU power saving related features
+OE: cpupower
+PackageArch: x100
+
+Package: grub-bootconf-dbg
+Architecture: amd64
+Version: 1.00-r0
+Priority: optional
+Section: devel
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+Filename: ./grub-bootconf-dbg_1.00-r0_amd64.deb
+Size: 908
+MD5sum: acff84b68a6756a8332b91383b8b515a
+SHA1: e947652e5a2deddeadf4f330c47c884af5804f53
+SHA256: 373528438d670f3070f5325ef5651f6748c3d3fe156ee1fc041097a066614de3
+SHA512: 5fcbedcec08ca028513f26ed213bdc1ae316060c25af3afb8efc5dfd5b4d46fa70eddddc966b27595c64a0bd937986ee2bc1b0991d9cae71c7f61f841f049561
+Homepage: https://www.gnu.org/software/grub/manual/grub/grub.html#Configuration
+Description: Basic grub.cfg for use in EFI systems - Debugging files
+ Grub might require different configuration file for different machines.
+ This package contains ELF symbols and related sources for debugging
+ purposes.
+OE: grub-bootconf
+PackageArch: x100
+
+Package: grub-bootconf-dev
+Architecture: amd64
+Version: 1.00-r0
+Priority: optional
+Section: devel
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+Recommends: grub-bootconf (= 1.00-r0)
+Filename: ./grub-bootconf-dev_1.00-r0_amd64.deb
+Size: 936
+MD5sum: f69681747499259f3ac15e88c55c5032
+SHA1: 1c8be6931bffd9e0201da3a43a2ed2ff590bbda8
+SHA256: eac4ae1a3fecf91f6436f980080ce0df53dcc68f3b438ebebcd2649c570684f3
+SHA512: 26b777941133213a4eda945f3c78eb97837cc4b3795b6ead1eba5d887d9280f286d1e6fdcf13d4c18dbfc706caac996180e7537d0f77c694700e73f09f7f9f0b
+Homepage: https://www.gnu.org/software/grub/manual/grub/grub.html#Configuration
+Description: Basic grub.cfg for use in EFI systems - Development files
+ Grub might require different configuration file for different machines.
+ This package contains symbolic links, header files, and related items
+ necessary for software development.
+OE: grub-bootconf
+PackageArch: x100
+
+Package: grub-bootconf
+Architecture: amd64
+Version: 1.00-r0
+Priority: optional
+Section: base
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+Provides: virtual-grub-bootconf
+Filename: ./grub-bootconf_1.00-r0_amd64.deb
+Size: 1308
+MD5sum: 4842f277403bcb0cb2a82f56d1948286
+SHA1: 183bf4b61b8bd91a29b6a66ffee4d32c18886f80
+SHA256: 5bd48b64f0f0a52295e989c91dc67869e9a49aa44a50b8cdffe3ca0ddb20dd91
+SHA512: 384883397e6a24a4293c8c83408f976eeb9535cff63841c342e0d689fd4c2b8ddfc616459eb0f9eb04816ecf4b98c47fd3812bdbb3df8c5fa45adc04732ae714
+Homepage: https://www.gnu.org/software/grub/manual/grub/grub.html#Configuration
+Description: Basic grub.cfg for use in EFI systems
+ Grub might require different configuration file for different machines.
+OE: grub-bootconf
+PackageArch: x100
+
+Package: kernel-6.18.46-amd-standard
+Architecture: amd64
+Version: 6.18.46-r1.0
+Priority: optional
+Section: kernel
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+Provides: kernel-6.18.46-amd-standard, kernel-base
+Recommends: kernel-image-6.18.46-amd-standard (= 6.18.46-r1.0)
+Filename: ./kernel-6.18.46-amd-standard_6.18.46-r1.0_amd64.deb
+Size: 960
+MD5sum: b9f0d5c348bb83cd3a0a02a8916117eb
+SHA1: 74608619602d7bc14a86dc88e0cdced59ea9e243
+SHA256: 2ca8a6f744a4cd28cf75c3bea3cb95f0b29290bf2a6a02a9e6bd35f3020637ea
+SHA512: 5613d7882020792e7219c0880c1ff977bfbd1f2866fb0be452bca4ad344eb1802cebd93f8f821a9611ebdf0bb3713d3a2769effd4c81f24fe7927a1791ec0193
+Homepage: https://www.yoctoproject.org/
+Description: Linux kernel
+ AMD common kernel recipe for Linux 6.18.y
+OE: linux-amd
+PackageArch: x100
+
+Package: kernel-devsrc-dbg
+Architecture: amd64
+Version: 6.18.46-r0
+Priority: optional
+Section: devel
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+Filename: ./kernel-devsrc-dbg_6.18.46-r0_amd64.deb
+Size: 908
+MD5sum: f540cf9f2b2c5932cf02c20c15171d0e
+SHA1: 2581c321bb961728ceb8f2ca9d1fc4e62592c098
+SHA256: 4fd81fe1cbc47e270ddf030c4b9d7ed146b2e6a79d781e6325e86d26b9d62f5f
+SHA512: 5e1e05669ab0814a60c7c99f6b61da404aaaa3e05ca4a2d2ba2ff0219f46f5978479ae669e75f083a8cafc0edf7a85e9358a43974ed783fd2f344d1ee145a879
+Description: Linux kernel Development Source - Debugging files
+ Development source linux kernel. When built, this recipe packages the
+ source of the preferred virtual/kernel provider and makes it available
+ for full kernel development or external module builds  This package
+ contains ELF symbols and related sources for debugging purposes.
+OE: kernel-devsrc
+PackageArch: x100
+
+Package: kernel-devsrc-dev
+Architecture: amd64
+Version: 6.18.46-r0
+Priority: optional
+Section: devel
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+Recommends: bc-dev, bison-dev, elfutils-dev, flex-dev, gawk-dev, gcc-plugins-dev, glibc-utils-dev, kernel-devsrc (= 6.18.46-r0), libmpc-dev, openssl-dev, python3-core-dev, util-linux-dev
+Filename: ./kernel-devsrc-dev_6.18.46-r0_amd64.deb
+Size: 1008
+MD5sum: bd9915014b0d261c7568240f7b827377
+SHA1: c4efefa9921423a39a7b173ec63f8197bfd84c45
+SHA256: 81e599ee3aba22eb86b34af68bf883ca7db21f2f0f2612339f604caf424b9090
+SHA512: bf1193b8315fbc8fe08c6e6bba15c6f25bb13b7c4430220c453f0d3c8662d06a72c7a25aafdf848c2af362ec06926a169fe900f334084615f6de144dec07b831
+Description: Linux kernel Development Source - Development files
+ Development source linux kernel. When built, this recipe packages the
+ source of the preferred virtual/kernel provider and makes it available
+ for full kernel development or external module builds  This package
+ contains symbolic links, header files, and related items necessary for
+ software development.
+OE: kernel-devsrc
+PackageArch: x100
+
+Package: kernel-devsrc
+Architecture: amd64
+Version: 6.18.46-r0
+Priority: optional
+Section: kernel
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+Depends: bc, bison, elfutils-dev, flex, gawk, gcc-plugins, glibc-utils, libmpc-dev, openssl-dev, python3-core, util-linux
+Filename: ./kernel-devsrc_6.18.46-r0_amd64.deb
+Size: 13242800
+MD5sum: 8480f5e0a52596de2320a3f3ce812fa4
+SHA1: 2ec0a07debaa4dcdbade118194d940f380b3e1de
+SHA256: b5f2e27ab2d757b9580439d0808f1b69b62a72ea5588ac68e3510376c46d2647
+SHA512: 1ae1015a6b746a22d9f5ff277de5d905b0a62b0a70b29b088ad9764f0f2594da0e69fd7071cd2b96285e07bd3ca1d035a63b33ba60f145ab61b9df7167700b0d
+Description: Linux kernel Development Source
+ Development source linux kernel. When built, this recipe packages the
+ source of the preferred virtual/kernel provider and makes it available
+ for full kernel development or external module builds
+OE: kernel-devsrc
+PackageArch: x100
+
+Package: kernel-image-6.18.46-amd-standard
+Architecture: amd64
+Version: 6.18.46-r1.0
+Priority: optional
+Section: kernel
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+Provides: kernel-image
+Depends: kernel-image-bzimage-6.18.46-amd-standard (= 6.18.46-r1.0)
+Filename: ./kernel-image-6.18.46-amd-standard_6.18.46-r1.0_amd64.deb
+Size: 828
+MD5sum: f5ee2cc7731a81ec448d6f0645f086f5
+SHA1: 82c32f3710b123e61d105d54713e18a9dda56df7
+SHA256: 8295842e19bf36eb51c042da6ee8629b80f01b24f2bdde7f7880a0efe39f5bd3
+SHA512: 1fe6760e4ebf81232c962f883cce5caacb243f657d1df930f7e5ee6abf4bba8255d74d523f39b42be338be87aff268676c7d4adb571537634c513728530affe7
+Homepage: https://www.yoctoproject.org/
+Description: Linux kernel
+ AMD common kernel recipe for Linux 6.18.y
+OE: linux-amd
+PackageArch: x100
+
+Package: kernel-image-bzimage-6.18.46-amd-standard
+Architecture: amd64
+Version: 6.18.46-r1.0
+Priority: optional
+Section: kernel
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+Provides: kernel-image-bzimage
+Filename: ./kernel-image-bzimage-6.18.46-amd-standard_6.18.46-r1.0_amd64.deb
+Size: 1096
+MD5sum: 7c46c89ee7fc2c4dd235324342e8850e
+SHA1: d3b9fd1a38d40529cf87c24a5aa0985860242fbf
+SHA256: 03828d02d66c2dfce7c17a9362a09eb9cd6bc4728edadf47aed1df447c561457
+SHA512: 142ef7336bc8af654a04bf70bec2e4555951ca1e95c267a6545f654c5a2bd881c62ebfbb1c1f7735ea8692391ce211dacfa590eaed5e6b1126fabdbb133ba3b9
+Homepage: https://www.yoctoproject.org/
+Description: Linux kernel
+ AMD common kernel recipe for Linux 6.18.y
+OE: linux-amd
+PackageArch: x100
+
+Package: kernel-module-amd-hello-6.18.46-amd-standard
+Architecture: amd64
+Version: 0.1-r0
+Priority: optional
+Section: base
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+Provides: kernel-module-amd-hello
+Depends: kernel-6.18.46-amd-standard
+Filename: ./kernel-module-amd-hello-6.18.46-amd-standard_0.1-r0_amd64.deb
+Size: 4328
+MD5sum: f3ae5f2c3f04ab1c05b600836c0e599c
+SHA1: c2ac19e113d00965560bd7a61c1a1e10eefd580b
+SHA256: f91979d9ce51e9d3be26505a9745dfe3a64416e4a42813f718c1c585c7cc5f59
+SHA512: 55750861032f6008940bb01f8a3fc207e4a56ca3e08aadad09fced67e57e9bbb39b9f6aaa5e9d9dee45ae4d10d0862a993ea0a57d302bba730d8bdc66a026a5f
+Description: amd-hello kernel module
+ amd-hello kernel module; AMD OOT DKMS sample: procfs + params + timer +
+ atomics
+OE: amd-hello-mod
+PackageArch: x100
+
+Package: kernel-modules
+Architecture: amd64
+Version: 6.18.46-r1.0
+Priority: optional
+Section: kernel
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+Filename: ./kernel-modules_6.18.46-r1.0_amd64.deb
+Size: 66082016
+MD5sum: ac01604984aa210f6a347602132104c4
+SHA1: 43b2b17053873c3d8aedb1919b536c80f56b9797
+SHA256: 6adb8e1c241b492abe7f625a35828261614cec3c3f7990fd9a47cdc00bd1f08e
+SHA512: dafec8bbed64d48446a8bbb497dfc74eaa7e66ee81715e1cab3d8e7956d57dbcb6b17428f8e466fd0013569d539bea1d744d0b6b0cff7d3300b960a928a4bb94
+Homepage: https://www.yoctoproject.org/
+Description: Linux kernel
+ Kernel modules meta package
+OE: linux-amd
+PackageArch: x100
+
+Package: kernel-rt-6.18.46-amd-rt
+Architecture: amd64
+Version: 6.18.46-r0
+Priority: optional
+Section: kernel
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+Provides: kernel-rt-6.18.46-amd-rt, kernel-rt-base
+Recommends: kernel-rt-image-6.18.46-amd-rt (= 6.18.46-r0)
+Filename: ./kernel-rt-6.18.46-amd-rt_6.18.46-r0_amd64.deb
+Size: 1080
+MD5sum: bef23b4e4f003b07f43620deecfbf131
+SHA1: b1b3185a799e67cc9f94882968af56d37e6f6cac
+SHA256: 8aacf86698c10b71217f5c5bb2f90d88749a9c3137825ecb58d0f77e44cfd16f
+SHA512: 8c260d345da4d01f3bb464debea96790cdda7c30a6bb6aef9e90dbd648a3c4190f06706c3c6781388e63cc695d4688aaae11f820ee3d3baa78f07d6eec80bc6c
+Homepage: https://www.yoctoproject.org/
+Description: Linux kernel
+ AMD real-time (PREEMPT_RT) kernel for Linux 6.18.y. Co-installable
+ secondary kernel (packaged as kernel-rt-*) so a board running the
+ standard linux-amd kernel can switch to RT at runtime from the apt feed
+ and select it in GRUB.
+OE: linux-amd-rt
+PackageArch: x100
+
+Package: kernel-rt-image-6.18.46-amd-rt
+Architecture: amd64
+Version: 6.18.46-r0
+Priority: optional
+Section: kernel
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+Provides: kernel-rt-image
+Depends: kernel-rt-image-bzimage-6.18.46-amd-rt (= 6.18.46-r0)
+Filename: ./kernel-rt-image-6.18.46-amd-rt_6.18.46-r0_amd64.deb
+Size: 948
+MD5sum: d6f9b97810e8bddc1bda3a819ca6e9ab
+SHA1: 24226bd44a43b4c3a94921f78289dc8bb10c11db
+SHA256: ffbd41568c25f00e171de2477cf2f1ae7db6de98bb9edf0d0e0f1ed34131a3d8
+SHA512: 8f813352c46ce4dc0507b44af7ed3de0c5a7ff0fb5c317a7bf2d8065a19debc0b0a3df29555a3c364a183c3475e9975c54aed5557b5192fbdec8b3c3f96b8c8c
+Homepage: https://www.yoctoproject.org/
+Description: Linux kernel
+ AMD real-time (PREEMPT_RT) kernel for Linux 6.18.y. Co-installable
+ secondary kernel (packaged as kernel-rt-*) so a board running the
+ standard linux-amd kernel can switch to RT at runtime from the apt feed
+ and select it in GRUB.
+OE: linux-amd-rt
+PackageArch: x100
+
+Package: kernel-rt-image-bzimage-6.18.46-amd-rt
+Architecture: amd64
+Version: 6.18.46-r0
+Priority: optional
+Section: kernel
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+Provides: kernel-rt-image-bzimage
+Filename: ./kernel-rt-image-bzimage-6.18.46-amd-rt_6.18.46-r0_amd64.deb
+Size: 1204
+MD5sum: 5e3eeca87c4b4b9d1d89b900e4182d53
+SHA1: d615edc841dcb05e8331ae5e6192a2857e1c30b9
+SHA256: 36be492a0740c3da729c6b7ad05818cea62acff2eddd61e667c11e3825ae17d9
+SHA512: 756878e6f4060b51ecd0c0b0b95f421d88bbc64c124de01b2156751b7b5c4a23fa3ee2c47512b5feda5402629e77b89a27c7658a379423d2b9240cc5666ddd56
+Homepage: https://www.yoctoproject.org/
+Description: Linux kernel
+ AMD real-time (PREEMPT_RT) kernel for Linux 6.18.y. Co-installable
+ secondary kernel (packaged as kernel-rt-*) so a board running the
+ standard linux-amd kernel can switch to RT at runtime from the apt feed
+ and select it in GRUB.
+OE: linux-amd-rt
+PackageArch: x100
+
+Package: kernel-rt-modules
+Architecture: amd64
+Version: 6.18.46-r0
+Priority: optional
+Section: kernel
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+Filename: ./kernel-rt-modules_6.18.46-r0_amd64.deb
+Size: 79606128
+MD5sum: f78cee6ac927d7e03276c52e4ebbf46c
+SHA1: 67824eb5674229dcf31e039fa9e44a75838c9838
+SHA256: e26c1af6273e75bbf9856afd8a61fe4b2aeaa7ae7a571da54fb9139d41264c78
+SHA512: bdac76581833f8c683c37218d2259de853f1b46e690865f37ce771d144ffd4463daa5e909c2e00e3fb5d751d9dd0257c77756a45186fe48b99199d192d667760
+Homepage: https://www.yoctoproject.org/
+Description: Linux kernel
+ Kernel modules meta package
+OE: linux-amd-rt
+PackageArch: x100
+
+Package: kernel-rt
+Architecture: amd64
+Version: 6.18.46-r0
+Priority: optional
+Section: kernel
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+Depends: kernel-rt-6.18.46-amd-rt (= 6.18.46-r0)
+Filename: ./kernel-rt_6.18.46-r0_amd64.deb
+Size: 932
+MD5sum: 884a4e7e3f0c712ef2fdbd02036bd126
+SHA1: 7458f1e2f0136db9ef8433fa64c05258b11e403d
+SHA256: ba4eb4c9a26d2141dbea2054f36a58a2e6f063e177ace15bd3d2ac844acbc0e4
+SHA512: 88d9ab993bc41c994529cc647e572bb55a2cae7709438aadf81c01928e0d8e0f2a4a312b788b212839569559b2542771b870e5b0c73bf8d78f9f0934d48fdbd5
+Homepage: https://www.yoctoproject.org/
+Description: Linux kernel
+ AMD real-time (PREEMPT_RT) kernel for Linux 6.18.y. Co-installable
+ secondary kernel (packaged as kernel-rt-*) so a board running the
+ standard linux-amd kernel can switch to RT at runtime from the apt feed
+ and select it in GRUB.
+OE: linux-amd-rt
+PackageArch: x100
+
+Package: kernel
+Architecture: amd64
+Version: 6.18.46-r1.0
+Priority: optional
+Section: kernel
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+Depends: kernel-6.18.46-amd-standard (= 6.18.46-r1.0)
+Filename: ./kernel_6.18.46-r1.0_amd64.deb
+Size: 808
+MD5sum: 8a52c8d9e86adec0067c66b9bec087e4
+SHA1: de883383be24f9015a1c97f47e652c763dc405bd
+SHA256: 7e3d6718de00260aefe7e1f60b512fc0c4f016715bc97927bfd54f8380334d7a
+SHA512: a0eabff6cb6b49457fb4db98bfc604a4de61df420f57a095488d68b1c8115179722f07534d3a63a0995a8a5516ae0a7e5af5726eb739f0f2dd9b3530ab11808e
+Homepage: https://www.yoctoproject.org/
+Description: Linux kernel
+ AMD common kernel recipe for Linux 6.18.y
+OE: linux-amd
+PackageArch: x100
+
+Package: keymaps-dbg
+Architecture: amd64
+Version: 1.0-r0
+Priority: optional
+Section: devel
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+Filename: ./keymaps-dbg_1.0-r0_amd64.deb
+Size: 852
+MD5sum: 7962f64d2c34d1ad77f7e493216647c6
+SHA1: 42a004aa83469a723ff4c4b92f91d89b86487a85
+SHA256: b60a79c400d12dbb9d5e49689379a52cf182373ff4556457d650fd018493c608
+SHA512: 10077fe5adecd4b812d29c9c08f6de9cb1d8f4f8f92b16d13ee584523e39763ce58e94ac560dbf890da4722a81afc4fc8f6c24635b80777dd7c9a7e42580b2ab
+Homepage: https://www.yoctoproject.org/
+Description: Keyboard maps - Debugging files
+ Keymaps and initscript to set the keymap on bootup.  This package
+ contains ELF symbols and related sources for debugging purposes.
+OE: keymaps
+PackageArch: x100
+
+Package: keymaps-dev
+Architecture: amd64
+Version: 1.0-r0
+Priority: optional
+Section: devel
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+Recommends: kbd-dev, keymaps (= 1.0-r0)
+Filename: ./keymaps-dev_1.0-r0_amd64.deb
+Size: 888
+MD5sum: 426112f99ccae1c5ee763592599b9e10
+SHA1: 9154abb1677046d5e002e3462bb4260e3046b11b
+SHA256: b91ba142bd000cf022f1b8fe572d561f25c78b3bd5a7887f6b278940cd22850b
+SHA512: 93205496158320cb0acd882853666533f6ff31511c15ad03180660bc01df45ce1bd7c344f81ec429022b988f092af3de3dc898a1eada4b42696e49bedb94e971
+Homepage: https://www.yoctoproject.org/
+Description: Keyboard maps - Development files
+ Keymaps and initscript to set the keymap on bootup.  This package
+ contains symbolic links, header files, and related items necessary for
+ software development.
+OE: keymaps
+PackageArch: x100
+
+Package: keymaps
+Architecture: amd64
+Version: 1.0-r0
+Priority: optional
+Section: base
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+Depends: kbd
+Filename: ./keymaps_1.0-r0_amd64.deb
+Size: 908
+MD5sum: 9cbe0a00c51f95b740540badae7c6787
+SHA1: 9f2ce84ae8d1b92b80cf82fbc0e57b7348d6ff7d
+SHA256: e99d52639c6ebb7d513974e9ea60ceb3495effaa9d95e160d551d26728180322
+SHA512: a0ef13856a5cd75f5941617655e8758bfeb9a41c30b8f6884a5ede9b38373ca5075426218cb3ad97f3d565d1f6dcefe1e6e8cab8f937e817fa7c90f48bc8ae27
+Homepage: https://www.yoctoproject.org/
+Description: Keyboard maps
+ Keymaps and initscript to set the keymap on bootup.
+OE: keymaps
+PackageArch: x100
+
+Package: libbpf-dbg
+Architecture: amd64
+Version: 1.7.0-r0
+Priority: optional
+Section: devel
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+Recommends: elfutils-dbg, glibc-dbg, libelf-dbg, zlib-dbg
+Filename: ./libbpf-dbg_1.7.0-r0_amd64.deb
+Size: 542388
+MD5sum: 26665a84feb47671c467a0afb59174e3
+SHA1: b27318546c653bd63b46e1d45c6e7861e288f74a
+SHA256: 782900dfd312ee818b296a0c157e149c1c76baee9ce4a295b33170d476f080b0
+SHA512: 306be58e9adf635ca1b0844b0e04c4bd299a62e6e3be020c689d98747f1fa7f91a40a65faa6f53487c38d7ec2660f3aaf9826707bb3f21558ec5dbbe2993640b
+Homepage: https://github.com/libbpf/libbpf
+Description: Library for BPF handling - Debugging files
+ Library for BPF handling  This package contains ELF symbols and related
+ sources for debugging purposes.
+OE: libbpf
+PackageArch: x100
+
+Package: libbpf-dev
+Architecture: amd64
+Version: 1.7.0-r0
+Priority: optional
+Section: devel
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+Depends: elfutils-dev, libbpf, zlib-dev
+Recommends: elfutils-dev, glibc-dev, libbpf1 (= 1.7.0-r0), libelf-dev, zlib-dev
+Filename: ./libbpf-dev_1.7.0-r0_amd64.deb
+Size: 83152
+MD5sum: 2c0c0673d8f9f19dcbb3280ad861d364
+SHA1: f329d9a86bdbb9bdbc102a9538275f4a519c66bf
+SHA256: 739637b4f75f7b0ce6dd553be3687a205aafdabd22876f2267ca32529dcc76f0
+SHA512: de1408a0e0b28626bc3232b2b321e14b67d5ca1a7cd6a7352031bf73eda7b693e3d9306268e5675fc004b047f8db264eef634f5104ccd4ce9f23f2e73ff89f45
+Homepage: https://github.com/libbpf/libbpf
+Description: Library for BPF handling - Development files
+ Library for BPF handling  This package contains symbolic links, header
+ files, and related items necessary for software development.
+OE: libbpf
+PackageArch: x100
+
+Package: libbpf1
+Architecture: amd64
+Version: 1.7.0-r0
+Priority: optional
+Section: libs
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+Provides: libbpf
+Depends: libc6 (>= 2.43+git0+ce1013a197), libelf1 (>= 0.194), libz1 (>= 1.3.2)
+Filename: ./libbpf1_1.7.0-r0_amd64.deb
+Size: 175844
+MD5sum: 837b3a9f5dfdf3c614ebc9e2e9412253
+SHA1: 9f431ce769ea4a4145274874d5e18457c474e706
+SHA256: adecd56e036c32f2be2946715033ea53897dd3998b8ac51a380e607fbfcdc04e
+SHA512: 0a773e7ec1e29cfab3914229118e30fdff0dc998d31e6374ca5c09adb0ba21df268a80cfe9ecfcdad80119033868964a1ab4e18e4711676338bf8780ecb14043
+Homepage: https://github.com/libbpf/libbpf
+Description: Library for BPF handling
+ Library for BPF handling
+OE: libbpf
+PackageArch: x100
+
+Package: make-mod-scripts-dbg
+Architecture: amd64
+Version: 1.0-r0
+Priority: optional
+Section: devel
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+Filename: ./make-mod-scripts-dbg_1.0-r0_amd64.deb
+Size: 852
+MD5sum: c2e50927faed28edd1c758deba498237
+SHA1: 87e14761d01ebda6c3c93c26e54fe30b39a27be6
+SHA256: 097b4d202b64a3e53da3550f5bebc144aa8102a0aa8a16ec00beec4551f4b34d
+SHA512: 938b9dd2eca308699b6d446e08d04477d449437cd2790835800bc745aa476a03042970c6bf08ce8cb4529197ce1574ce6dab36ba08df2fba6ef498c57bfb445c
+Homepage: https://www.yoctoproject.org/
+Description: Build tools needed by external modules - Debugging files
+ Build tools needed by external modules.  This package contains ELF
+ symbols and related sources for debugging purposes.
+OE: make-mod-scripts
+PackageArch: x100
+
+Package: make-mod-scripts-dev
+Architecture: amd64
+Version: 1.0-r0
+Priority: optional
+Section: devel
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+Filename: ./make-mod-scripts-dev_1.0-r0_amd64.deb
+Size: 864
+MD5sum: 9c55f59095457efe0c66eab8032593be
+SHA1: 20e760215b1eb7b9bd8b29c6fad5e85737dd392a
+SHA256: 7bd79c7da19ee8ddafb1e77a89ddf9f21187f2fb15c288bacdb3b388f72d6580
+SHA512: 56e3f467d149f0cd732578b1c630e7bc9e835e9fade298a4051a1758a9373bbbfb9dadca578f6527f5deb6b58572bd9910dfea2fbfff015a48a4cd5cd0edaa10
+Homepage: https://www.yoctoproject.org/
+Description: Build tools needed by external modules - Development files
+ Build tools needed by external modules.  This package contains symbolic
+ links, header files, and related items necessary for software
+ development.
+OE: make-mod-scripts
+PackageArch: x100
+
+Package: opkg-arch-config-dbg
+Architecture: amd64
+Version: 1.0-r0
+Priority: optional
+Section: devel
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+Filename: ./opkg-arch-config-dbg_1.0-r0_amd64.deb
+Size: 852
+MD5sum: 7bebec5afd4763570f9ded6bc4574242
+SHA1: e09af0e11b18f616b5768e5068dcb1d336654cb7
+SHA256: cc127bb72d6be3a235c8c2105521b7654a830a36565bf60653ead72d68060527
+SHA512: c5e7e8a6d07971ec7b74c0a4bf4fdff8b617adbe5c745d4e00416397fdb28f69baf132f4941535d4c22a6bd5ab94706b57a82579b5631b88962662b9b11f08c2
+Homepage: https://git.yoctoproject.org/opkg/
+Description: Architecture-dependent configuration for opkg - Debugging files
+ Architecture-dependent configuration for opkg.  This package contains ELF
+ symbols and related sources for debugging purposes.
+OE: opkg-arch-config
+PackageArch: x100
+
+Package: opkg-arch-config-dev
+Architecture: amd64
+Version: 1.0-r0
+Priority: optional
+Section: devel
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+Recommends: opkg-arch-config (= 1.0-r0)
+Filename: ./opkg-arch-config-dev_1.0-r0_amd64.deb
+Size: 880
+MD5sum: c0979d6cc2de337a8828016daee37ee3
+SHA1: d1db9689763902298d47e61cb79bdec40f46927b
+SHA256: 6370b161b8535cd347c97bc11f4ef44cb35f31bd06cd7c01a8254e2c2e66e868
+SHA512: 8751ae675a0169aae8283cb1c02f04fbf6d5cdb04da5abc163c442d55e622bd0d2c460fbf2d3bd4ea67f675f43dd0a95295f137e78876122d0021c9d8368e28d
+Homepage: https://git.yoctoproject.org/opkg/
+Description: Architecture-dependent configuration for opkg - Development files
+ Architecture-dependent configuration for opkg.  This package contains
+ symbolic links, header files, and related items necessary for software
+ development.
+OE: opkg-arch-config
+PackageArch: x100
+
+Package: opkg-arch-config
+Architecture: amd64
+Version: 1.0-r0
+Priority: optional
+Section: base
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+Provides: opkg-config-base
+Conflicts: opkg-config-base
+Replaces: opkg-config-base
+Filename: ./opkg-arch-config_1.0-r0_amd64.deb
+Size: 944
+MD5sum: bb4fd2e05c401da77357fe221cdcb443
+SHA1: 4be67535f428f2ed9f3ea646bd2022f2a7f7a32e
+SHA256: 8abbdea383b4e5138ec5737fd51736b347988a6a9d039a140ac6f79fbd865317
+SHA512: 644a622ea362a00e4b31ea100a08b6e636dd8afd70207e3f7dde6256a625c69a45c2593fd5ae4fc9b5309c4496ff4a6352f4e008ac39d72428b1b897e7e8e0e0
+Homepage: https://git.yoctoproject.org/opkg/
+Description: Architecture-dependent configuration for opkg
+ Architecture-dependent configuration for opkg.
+OE: opkg-arch-config
+PackageArch: x100
+
+Package: packagegroup-amd-base-dbg
+Architecture: amd64
+Version: 1.0-r0
+Priority: optional
+Section: devel
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+Recommends: amdgpu-firmware-dbg, apt-dbg, blacklist-dbg, dosfstools-dbg, dpkg-dbg, e2fsprogs-dbg, e2fsprogs-resize2fs-dbg, ethtool-dbg, f2fs-tools-dbg, gptfdisk-dbg, iproute2-dbg, kernel-modules-dbg, lib64-setup-dbg, libxcrypt-compat-dbg, net-tools-dbg, nvme-cli-dbg, openssh-dbg, openssh-sftp-server-dbg, parted-dbg, setup-partitions-dbg, util-linux-dbg, utility-scripts-dbg
+Filename: ./packagegroup-amd-base-dbg_1.0-r0_amd64.deb
+Size: 1152
+MD5sum: 495d73aab65b4b7bfbc606e20ec620e4
+SHA1: e3499ce33ab8f428a57ebe00a891132ba426f901
+SHA256: 8501d100c0edb751db344cbf14f69c8d27756a3aace44e37c5a31a8ca69214ad
+SHA512: a28d7b351f662266e5e9e78f98c904ed71f13c93625ebb0fdb490373b9ebb71873e45ae57737bfdd19b83759730b54552d7fdfd70a91506026484dfc88e4dda4
+Description: Minimal runtime set required to boot an AMD board - Debugging files
+ Everything the base image needs to boot, mount its rootfs, bring up
+ networking and pull the remaining packagegroups from the apt feed.
+ Anything that is not needed to reach a login prompt belongs in
+ packagegroup-amd-graphics, packagegroup-amd-dev or packagegroup-amd-dbg
+ instead.  This package contains ELF symbols and related sources for
+ debugging purposes.
+OE: packagegroup-amd-base
+PackageArch: x100
+
+Package: packagegroup-amd-base-dev
+Architecture: amd64
+Version: 1.0-r0
+Priority: optional
+Section: devel
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+Recommends: amdgpu-firmware-dev, apt-dev, blacklist-dev, dosfstools-dev, dpkg-dev, e2fsprogs-dev, e2fsprogs-resize2fs-dev, ethtool-dev, f2fs-tools-dev, gptfdisk-dev, iproute2-dev, kernel-modules-dev, lib64-setup-dev, libxcrypt-compat-dev, net-tools-dev, nvme-cli-dev, openssh-dev, openssh-sftp-server-dev, packagegroup-amd-base (= 1.0-r0), parted-dev, setup-partitions-dev, util-linux-dev, utility-scripts-dev
+Filename: ./packagegroup-amd-base-dev_1.0-r0_amd64.deb
+Size: 1176
+MD5sum: 77248b27d904a2532c390882b6fe971c
+SHA1: c97333203bf37260309170b56b3c687cf8cd585b
+SHA256: 77e941929e4ad6d03daa670f0f7beb4a249fd15cc1f9003e80ad4d195ea95c64
+SHA512: dd361a1e956820d4e954565c6c25aeb1a216d3b1ecd248299b2c7601c7ef3a310b0ea2df68d1c5ae328dc3c9d125834ec62792f79ad446b15404faf6a83de1d2
+Description: Minimal runtime set required to boot an AMD board - Development files
+ Everything the base image needs to boot, mount its rootfs, bring up
+ networking and pull the remaining packagegroups from the apt feed.
+ Anything that is not needed to reach a login prompt belongs in
+ packagegroup-amd-graphics, packagegroup-amd-dev or packagegroup-amd-dbg
+ instead.  This package contains symbolic links, header files, and related
+ items necessary for software development.
+OE: packagegroup-amd-base
+PackageArch: x100
+
+Package: packagegroup-amd-base
+Architecture: amd64
+Version: 1.0-r0
+Priority: optional
+Section: base
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+Depends: amdgpu-firmware, apt, blacklist, dosfstools, dpkg, e2fsprogs, e2fsprogs-resize2fs, ethtool, f2fs-tools, gptfdisk, iproute2, kernel-modules, lib64-setup, libxcrypt-compat, net-tools, nvme-cli, openssh, openssh-sftp-server, parted, setup-partitions, util-linux, utility-scripts
+Recommends: ca-certificates
+Filename: ./packagegroup-amd-base_1.0-r0_amd64.deb
+Size: 1100
+MD5sum: 66ce37c79e560ca230a347a3df4203b7
+SHA1: dc3491774e8750214d981d0e39c22065edb93517
+SHA256: 48ea24ef1a2d3c2fc791e767cbee031ad3db3e8e67e40799f2538a36a3fb0b21
+SHA512: ee73d2746798b89cb1a2c0d1290eb47742056475d01f3051d38a288b1d4cd4e3a0fa52be2accee52072e8ac92534673d79935c528529f872f24128822966c3e0
+Description: Minimal runtime set required to boot an AMD board
+ Everything the base image needs to boot, mount its rootfs, bring up
+ networking and pull the remaining packagegroups from the apt feed.
+ Anything that is not needed to reach a login prompt belongs in
+ packagegroup-amd-graphics, packagegroup-amd-dev or packagegroup-amd-dbg
+ instead.
+OE: packagegroup-amd-base
+PackageArch: x100
+
+Package: packagegroup-amd-common-dbg
+Architecture: amd64
+Version: 1.0-r0
+Priority: optional
+Section: devel
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+Recommends: libgfortran-dbg, llvm-bin-dbg, llvm-dbg, ncurses-dbg, packagegroup-amd-base-dbg, packagegroup-amd-dbg, packagegroup-amd-gpu-hang-dbg, packagegroup-amd-graphics-dbg, packagegroup-amd-gstreamer-dbg, packagegroup-amd-qt-dbg, packagegroup-amd-secure-vaapi-dbg, packagegroup-amd-uprof-dbg, packagegroup-amd-utils-dbg, packagegroup-core-weston-dbg, qtwayland-plugins-dbg
+Filename: ./packagegroup-amd-common-dbg_1.0-r0_amd64.deb
+Size: 1068
+MD5sum: 185e35541c8f94e5a8efa5fea5b214bd
+SHA1: 54ad1a2292835adc1fcd15c94e9d144286596ab6
+SHA256: 13c80c70bf74d0275ee24c3049645526512a3a89da7f939e69e120d2fb3ac6ad
+SHA512: d8edac79ecfe3937b8d815bf8d813025c9b8cb19b792bad91130feadae1393e1abaa1c5c78e032febc48673b2ebf221f319177061a8d06c38e38469b8d6e4fa5
+Description: GPK common userspace shared by RT and non-RT deployments - Debugging files
+ Common GPK userspace installed from the package feed. This group includes
+ the AMD base and Weston, graphics, multimedia, utilities, development,
+ debug and Qt stacks. Installed directly in core-image-amd-base.  This
+ package contains ELF symbols and related sources for debugging purposes.
+OE: packagegroup-amd-common
+PackageArch: x100
+
+Package: packagegroup-amd-common-dev
+Architecture: amd64
+Version: 1.0-r0
+Priority: optional
+Section: devel
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+Recommends: libgfortran-dev, llvm-bin-dev, llvm-dev, ncurses-dev, packagegroup-amd-base-dev, packagegroup-amd-common (= 1.0-r0), packagegroup-amd-dev, packagegroup-amd-gpu-hang-dev, packagegroup-amd-graphics-dev, packagegroup-amd-gstreamer-dev, packagegroup-amd-qt-dev, packagegroup-amd-secure-vaapi-dev, packagegroup-amd-uprof-dev, packagegroup-amd-utils-dev, packagegroup-core-weston-dev, qtwayland-plugins-dev
+Filename: ./packagegroup-amd-common-dev_1.0-r0_amd64.deb
+Size: 1092
+MD5sum: 8dcd2ffce15a11474b7afd2e70169ef4
+SHA1: 54923d4397a3ad45d0c2856bf12d96256bdec644
+SHA256: 55c1e5cf038acb0fe25ab124426b36611a565d6322b5fedfcfcfa7b7f1df02ae
+SHA512: 0f8659b470789a9497aa7cae9dc02ad14debc44c6a94ff95ef35cf9c3d7c5a471c9e902d05a80d3323caf50e3bfcf198356cfd4f705daf1802ea0e7a7372213f
+Description: GPK common userspace shared by RT and non-RT deployments - Development files
+ Common GPK userspace installed from the package feed. This group includes
+ the AMD base and Weston, graphics, multimedia, utilities, development,
+ debug and Qt stacks. Installed directly in core-image-amd-base.  This
+ package contains symbolic links, header files, and related items
+ necessary for software development.
+OE: packagegroup-amd-common
+PackageArch: x100
+
+Package: packagegroup-amd-common
+Architecture: amd64
+Version: 1.0-r0
+Priority: optional
+Section: base
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+Depends: libgfortran, llvm-bin, llvm-dev, ncurses, packagegroup-amd-base, packagegroup-amd-dbg, packagegroup-amd-dev, packagegroup-amd-gpu-hang, packagegroup-amd-graphics, packagegroup-amd-gstreamer, packagegroup-amd-qt, packagegroup-amd-secure-vaapi, packagegroup-amd-uprof, packagegroup-amd-utils, packagegroup-core-weston, qtwayland-plugins
+Filename: ./packagegroup-amd-common_1.0-r0_amd64.deb
+Size: 1008
+MD5sum: dce1dbd62c3d6368b7846e1895da6fd2
+SHA1: bc10f4ea37e5256c6e0f3fcc88a523110ae110a2
+SHA256: 4927de2322e75167faa95370bc18f6435302ca87c69714b0bcd1ebdaeecdba7a
+SHA512: 49a919746746cf1420906283994f6a1696fb3cb14f755068e95adcb41218333823bfa481ce2cafe61fd6f4093bacab56096904f8855a002636c1c873133f996f
+Description: GPK common userspace shared by RT and non-RT deployments
+ Common GPK userspace installed from the package feed. This group includes
+ the AMD base and Weston, graphics, multimedia, utilities, development,
+ debug and Qt stacks. Installed directly in core-image-amd-base.
+OE: packagegroup-amd-common
+PackageArch: x100
+
+Package: packagegroup-amd-graphics-dbg
+Architecture: amd64
+Version: 1.0-r0
+Priority: optional
+Section: devel
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+Recommends: acp-services-dbg, brotli-dbg, cpupower-dbg, cups-dbg, double-conversion-dbg, fontconfig-dbg, freetype-dbg, graphviz-dbg, harfbuzz-dbg, icu-dbg, libbpf-dbg, libbsd-dbg, libegl-mesa-dbg, liberation-fonts-dbg, libgbm-dbg, libgl-mesa-dbg, libgles1-mesa-dbg, libgles2-mesa-dbg, libkcapi-dbg, libpcre2-dbg, libsdl2-dbg, libv4l-dbg, libxcb-dbg, libxfont-dbg, libxinerama-dbg, lvm2-dbg, md4c-dbg, media-ctl-dbg, mesa-dbg, mesa-megadriver-dbg, mesa-tools-dbg, mesa-vulkan-drivers-dbg, multipath-tools-dbg, netplan-dbg, nlohmann-json-dbg, nspr-dbg, nss-dbg, opencv-dbg, python3-fcntl-dbg, python3-json-dbg, python3-pip-dbg, read-edid-dbg, seatd-dbg, syslog-ng-dbg, tbb-dbg, ttf-dejavu-common-dbg, ttf-dejavu-sans-dbg, ttf-dejavu-sans-mono-dbg, ttf-dejavu-serif-dbg, umr-dbg, wayland-dbg, wayland-utils-dbg, weston-dbg, weston-headlessboot-hotplug-dbg, xhost-dbg, xlsfonts-dbg, xwayland-dbg
+Filename: ./packagegroup-amd-graphics-dbg_1.0-r0_amd64.deb
+Size: 1316
+MD5sum: bde96813ab9ff9f6058cb7273d92093e
+SHA1: ab6e85891d25ffce1ba9314501f7b42415b910ce
+SHA256: 902b737d5275a168ad328c2b8e792976316b6246277ca2e7cedbae5a80283e9f
+SHA512: bb42912515f8c9b9d007f14aa3df0bf7d13454aadc2e2e70436cccaa61d12733ccc7ecbbca407b2f3a1a3ae3c16bedfa70aadbf2a4a0621d2e1ce5ae642fca83
+Description: AMD graphics, multimedia and board userspace - Debugging files
+ The graphics/multimedia stack and board-support userspace that used to be
+ appended to IMAGE_INSTALL from local.conf. Pulled in by core-image-
+ weston-amd; the base image does not install it, but it can be added at
+ runtime with 'apt install packagegroup-amd-graphics'.  This package
+ contains ELF symbols and related sources for debugging purposes.
+OE: packagegroup-amd-graphics
+PackageArch: x100
+
+Package: packagegroup-amd-graphics-dev
+Architecture: amd64
+Version: 1.0-r0
+Priority: optional
+Section: devel
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+Recommends: acp-services-dev, brotli-dev, cpupower-dev, cups-dev, double-conversion-dev, fontconfig-dev, freetype-dev, graphviz-dev, harfbuzz-dev, icu-dev, libbpf-dev, libbsd-dev, libegl-mesa-dev, liberation-fonts-dev, libgbm-dev, libgl-mesa-dev, libgles1-mesa-dev, libgles2-mesa-dev, libkcapi-dev, libpcre2-dev, libsdl2-dev, libv4l-dev, libxcb-dev, libxfont-dev, libxinerama-dev, lvm2-dev, md4c-dev, media-ctl-dev, mesa-dev, mesa-megadriver-dev, mesa-tools-dev, mesa-vulkan-drivers-dev, multipath-tools-dev, netplan-dev, nlohmann-json-dev, nspr-dev, nss-dev, opencv-dev, packagegroup-amd-graphics (= 1.0-r0), python3-fcntl-dev, python3-json-dev, python3-pip-dev, read-edid-dev, seatd-dev, syslog-ng-dev, tbb-dev, ttf-dejavu-common-dev, ttf-dejavu-sans-dev, ttf-dejavu-sans-mono-dev, ttf-dejavu-serif-dev, umr-dev, wayland-dev, wayland-utils-dev, weston-dev, weston-headlessboot-hotplug-dev, xhost-dev, xlsfonts-dev, xwayland-dev
+Filename: ./packagegroup-amd-graphics-dev_1.0-r0_amd64.deb
+Size: 1344
+MD5sum: 8af1087cdbaf15f43d7db58a57479c18
+SHA1: c57f2bb84517f44be7c5e555aca50b7b13f1a456
+SHA256: d5049a7e05260deec770d1786681a6906749e963c3bd77441895b78be3a01d1d
+SHA512: 7949a45431eb80715eab6112acd46c8a20b3bff099f63f70f1d09e246752115edff29271d55b95af32991b722fd2771771039c7b64b58807881fa26c3609a6a7
+Description: AMD graphics, multimedia and board userspace - Development files
+ The graphics/multimedia stack and board-support userspace that used to be
+ appended to IMAGE_INSTALL from local.conf. Pulled in by core-image-
+ weston-amd; the base image does not install it, but it can be added at
+ runtime with 'apt install packagegroup-amd-graphics'.  This package
+ contains symbolic links, header files, and related items necessary for
+ software development.
+OE: packagegroup-amd-graphics
+PackageArch: x100
+
+Package: packagegroup-amd-graphics
+Architecture: amd64
+Version: 1.0-r0
+Priority: optional
+Section: base
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+Depends: acp-services, brotli, cpupower, cups, double-conversion, fontconfig, freetype, graphviz, harfbuzz, icu, libbpf, libbsd, libegl-mesa, liberation-fonts, libgbm, libgl-mesa, libgles1-mesa, libgles2-mesa, libkcapi, libpcre2, libsdl2, libv4l, libxcb, libxfont, libxinerama, lvm2, md4c, media-ctl, mesa, mesa-megadriver, mesa-tools, mesa-vulkan-drivers, multipath-tools, netplan, nlohmann-json, nspr, nss, opencv, python3-fcntl, python3-json, python3-pip, read-edid, seatd, syslog-ng, tbb, ttf-dejavu-common, ttf-dejavu-sans, ttf-dejavu-sans-mono, ttf-dejavu-serif, umr, wayland, wayland-utils, weston, weston-headlessboot-hotplug, xhost, xlsfonts, xwayland
+Filename: ./packagegroup-amd-graphics_1.0-r0_amd64.deb
+Size: 1244
+MD5sum: 019407f3a47e8abb4ef19af555e00e31
+SHA1: 2f9b79c7e750805168553d1ce52d6e2cea2c1a25
+SHA256: e146aa8aef69bf8c947d14523d23dd03dcac60b3940c70dbdf63f7de2a7e10e7
+SHA512: 9b514eea177d6d0c836976a5836c8356e6220f05791bfa057866d384ffd7267d32ddfac55394bc0c1d2a35aa62e9d34929360c54b3c6e63c6ae81f6b95471f9f
+Description: AMD graphics, multimedia and board userspace
+ The graphics/multimedia stack and board-support userspace that used to be
+ appended to IMAGE_INSTALL from local.conf. Pulled in by core-image-
+ weston-amd; the base image does not install it, but it can be added at
+ runtime with 'apt install packagegroup-amd-graphics'.
+OE: packagegroup-amd-graphics
+PackageArch: x100
+
+Package: packagegroup-amd-kernel-dev-dbg
+Architecture: amd64
+Version: 1.0-r0
+Priority: optional
+Section: devel
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+Recommends: bc-dbg, bison-dbg, dkms-dbg, elfutils-dbg, flex-dbg, gzip-dbg, kernel-devsrc-dbg, kmod-dbg, make-dbg, openssl-dbg, packagegroup-core-buildessential-dbg
+Filename: ./packagegroup-amd-kernel-dev-dbg_1.0-r0_amd64.deb
+Size: 1140
+MD5sum: a0c81ac88faffe4591bfc86733ae2d5e
+SHA1: 303c16f89dc1e08d7307d8ef8e2cf635373d6516
+SHA256: c92f166e6be62234a922498d204455a90f04ddc4da0a191fa383c5e7bec44f37
+SHA512: d81c553c7ef13b9529bc8aad0f93341c78663acfe8e7b21fec50556375efca64e05188eaea1ff22bed5a6a9c2bf2575e21a38a6b671e8f3378a0d554d04450d3
+Description: On-target kernel-module build environment, installed from the apt feed - Debugging files
+ Everything needed to compile out-of-tree kernel modules ON a running
+ target: the configured kernel source (kernel-devsrc), the native build-
+ essential toolchain and the module tools (kmod). Deliberately kept out of
+ the images; install on a booted board with 'apt update && apt install
+ packagegroup-amd-kernel-dev', then build a module with 'make -C
+ /usr/src/kernel M=<dir>' and load it with insmod/modprobe.  This package
+ contains ELF symbols and related sources for debugging purposes.
+OE: packagegroup-amd-kernel-dev
+PackageArch: x100
+
+Package: packagegroup-amd-kernel-dev-dev
+Architecture: amd64
+Version: 1.0-r0
+Priority: optional
+Section: devel
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+Recommends: bc-dev, bison-dev, dkms-dev, elfutils-dev, flex-dev, gzip-dev, kernel-devsrc-dev, kmod-dev, make-dev, openssl-dev, packagegroup-amd-kernel-dev (= 1.0-r0), packagegroup-core-buildessential-dev
+Filename: ./packagegroup-amd-kernel-dev-dev_1.0-r0_amd64.deb
+Size: 1164
+MD5sum: f8aecabcd496bb19877bf80afbcf0eab
+SHA1: 8a3fafe722cac4b09cd26583a8366d67b663446e
+SHA256: ffa82e5c235ca606a5d6fc5973271a39db91af76c2ce0d2659fdb4eae5dbf484
+SHA512: e1dc0c8ecaba9b7c9c61c5dd3f72be97a645fef0fe940465bb2dd6559d8beb5658dbf2fce2b51afc33caccf74779ea6a1dab18e942dcd632680028bcf3ec9d5e
+Description: On-target kernel-module build environment, installed from the apt feed - Development files
+ Everything needed to compile out-of-tree kernel modules ON a running
+ target: the configured kernel source (kernel-devsrc), the native build-
+ essential toolchain and the module tools (kmod). Deliberately kept out of
+ the images; install on a booted board with 'apt update && apt install
+ packagegroup-amd-kernel-dev', then build a module with 'make -C
+ /usr/src/kernel M=<dir>' and load it with insmod/modprobe.  This package
+ contains symbolic links, header files, and related items necessary for
+ software development.
+OE: packagegroup-amd-kernel-dev
+PackageArch: x100
+
+Package: packagegroup-amd-kernel-dev
+Architecture: amd64
+Version: 1.0-r0
+Priority: optional
+Section: base
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+Depends: bc, bison, dkms, elfutils, flex, gzip, kernel-devsrc, kmod, make, openssl-dev, packagegroup-core-buildessential
+Filename: ./packagegroup-amd-kernel-dev_1.0-r0_amd64.deb
+Size: 1292
+MD5sum: 4de8fd744ca5258cc35cd358ce636633
+SHA1: 686ed0e7c95d13fe44d6d8cee8fca47285253404
+SHA256: a87033853bffc96f4d90b2930096e6219937510fad047e5d5c995379f4be9661
+SHA512: 25525afc58e677cb03a28f5e327bb7c65c863477d3ed6f3727e24736a63cdc66b109225b73ebe14e38f37062a027a0e61446689864e2bbcb84b3ab9fe2a67e7d
+Description: On-target kernel-module build environment, installed from the apt feed
+ Everything needed to compile out-of-tree kernel modules ON a running
+ target: the configured kernel source (kernel-devsrc), the native build-
+ essential toolchain and the module tools (kmod). Deliberately kept out of
+ the images; install on a booted board with 'apt update && apt install
+ packagegroup-amd-kernel-dev', then build a module with 'make -C
+ /usr/src/kernel M=<dir>' and load it with insmod/modprobe.
+OE: packagegroup-amd-kernel-dev
+PackageArch: x100
+
+Package: packagegroup-amd-nonrt-dbg
+Architecture: amd64
+Version: 1.0-r0
+Priority: optional
+Section: devel
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+Recommends: kernel-modules-dbg
+Filename: ./packagegroup-amd-nonrt-dbg_1.0-r0_amd64.deb
+Size: 940
+MD5sum: e3fa95f91d4092f7f1b072fd64cf5d9a
+SHA1: 828df470f2ee813d4be66b54f1950a9cefc3fd4f
+SHA256: 65c219e4d22234d379cd3b06c05b911f22a883d18ee10cec225d9616bdd05284
+SHA512: dcf6f9ea8aab1cea0809959ce4bfdedb74eec096dcd7ecd951ae310aeb5471a7b2b05b1aba106862e110a4d1bf8e50222c6b867c117cc44d63dbb58f0e4fbef3
+Description: GPK common userspace for the standard-kernel system - Debugging files
+ Install the GPK common userspace stack on a system using the standard
+ kernel. The standard kernel is supplied by the lean base image; use the
+ GRUB standard entry to boot it.  This package contains ELF symbols and
+ related sources for debugging purposes.
+OE: packagegroup-amd-nonrt
+PackageArch: x100
+
+Package: packagegroup-amd-nonrt-dev
+Architecture: amd64
+Version: 1.0-r0
+Priority: optional
+Section: devel
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+Recommends: kernel-modules-dev, packagegroup-amd-nonrt (= 1.0-r0)
+Filename: ./packagegroup-amd-nonrt-dev_1.0-r0_amd64.deb
+Size: 964
+MD5sum: ad5e84d89b69e84a96c7245c59da9a26
+SHA1: b311000eef700651da4f863f80ae5c6d75d08550
+SHA256: 034a97bf37ba9c669e2a4cc2592d9ee953be33647fb4177f20b59111439bb248
+SHA512: 7bca071740de9fb52d23b735a474b1526878ede135da1575cb8e86e57592b7b3315dd27b316f1b52a102657a00279f05a620aa6761036aded2fb96a09693f81b
+Description: GPK common userspace for the standard-kernel system - Development files
+ Install the GPK common userspace stack on a system using the standard
+ kernel. The standard kernel is supplied by the lean base image; use the
+ GRUB standard entry to boot it.  This package contains symbolic links,
+ header files, and related items necessary for software development.
+OE: packagegroup-amd-nonrt
+PackageArch: x100
+
+Package: packagegroup-amd-nonrt
+Architecture: amd64
+Version: 1.0-r0
+Priority: optional
+Section: base
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+Depends: kernel-modules
+Filename: ./packagegroup-amd-nonrt_1.0-r0_amd64.deb
+Size: 868
+MD5sum: 9d295cbe1f1ed6e46365481080765e4e
+SHA1: f73235f297c6f527e94277459a0f28902073bd14
+SHA256: a6b3aed5033c4d93d1eb8bdf51ddc5565d464dc64cfcbedf1b0d9d3beb4d3a31
+SHA512: 633eaaa34f298236308794e7f60468f37b84fb25a68595970ae9bcd8985c78ac2f4a96cf973bf3b29ce609556a8a5b28458c470ed1d19546eeb06e00e9d774fa
+Description: GPK common userspace for the standard-kernel system
+ Install the GPK common userspace stack on a system using the standard
+ kernel. The standard kernel is supplied by the lean base image; use the
+ GRUB standard entry to boot it.
+OE: packagegroup-amd-nonrt
+PackageArch: x100
+
+Package: packagegroup-amd-rt-dbg
+Architecture: amd64
+Version: 1.0-r0
+Priority: optional
+Section: devel
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+Recommends: cpupower-dbg, kernel-rt-modules-dbg, rt-tests-dbg, rtla-dbg, stress-ng-dbg
+Filename: ./packagegroup-amd-rt-dbg_1.0-r0_amd64.deb
+Size: 980
+MD5sum: 8dcce58681ab8752ed617bdbbca3572e
+SHA1: b8ac147b95ce88be217fab48bcb6178c94e15cf6
+SHA256: 1be74b66242d4ad8c886f7415c6ec9a8de8e60eba554a691019f5a54b26cceaa
+SHA512: 90d96b7ec79050d33f6c6c711de2980a1b710b40fd09588d93367291765bfd43a946d7aa486d402f56b5af2069d3fa8f85bba731b5a6dd62b439caec7cbd8bfd
+Description: GPK common userspace and PREEMPT_RT kernel/tools - Debugging files
+ Install the common GPK userspace, co-installable RT kernel and RT tools.
+ Reboot after installation and select the PREEMPT_RT entry in GRUB. The
+ standard kernel remains installed as a fallback.  This package contains
+ ELF symbols and related sources for debugging purposes.
+OE: packagegroup-amd-rt
+PackageArch: x100
+
+Package: packagegroup-amd-rt-dev
+Architecture: amd64
+Version: 1.0-r0
+Priority: optional
+Section: devel
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+Recommends: cpupower-dev, kernel-rt-modules-dev, packagegroup-amd-rt (= 1.0-r0), rt-tests-dev, rtla-dev, stress-ng-dev
+Filename: ./packagegroup-amd-rt-dev_1.0-r0_amd64.deb
+Size: 1004
+MD5sum: a30df65610f5ea692ff4e4b8a193f5e1
+SHA1: df568866046b0782da673c82bdf606b4c96344d0
+SHA256: cf77be23dfe5a443f90d954a3ca1d85beb926d54a1b4ee1e6684a05e6e2a05da
+SHA512: ef45fa01d4a30b6da95e1f27d2054ad4690e56bea18ef67446e1b310896fa305f114b7715563b2298a92619fbe0b9e613a0d53afb5eea4e2cb1a775d2657fef8
+Description: GPK common userspace and PREEMPT_RT kernel/tools - Development files
+ Install the common GPK userspace, co-installable RT kernel and RT tools.
+ Reboot after installation and select the PREEMPT_RT entry in GRUB. The
+ standard kernel remains installed as a fallback.  This package contains
+ symbolic links, header files, and related items necessary for software
+ development.
+OE: packagegroup-amd-rt
+PackageArch: x100
+
+Package: packagegroup-amd-rt
+Architecture: amd64
+Version: 1.0-r0
+Priority: optional
+Section: base
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+Depends: cpupower, kernel-rt-modules, rt-tests, rtla, stress-ng
+Filename: ./packagegroup-amd-rt_1.0-r0_amd64.deb
+Size: 908
+MD5sum: 2029c4bb9f9dbfdac74c43f9d2445906
+SHA1: 50e1e4155fd5ba697251bbdf34de3f2b8d98c510
+SHA256: 868c97da15a06ee8d794af5f031b13a852c461df5481b72ca5d72f87e08c6511
+SHA512: a39817f105c2e13e62a428f77d8a9d82d48f655e75a6d11c12a47b8dba2ec4feab51cc674adc6eb8f76449e67684d5848bc15a6b75484647cc4617dceb06d897
+Description: GPK common userspace and PREEMPT_RT kernel/tools
+ Install the common GPK userspace, co-installable RT kernel and RT tools.
+ Reboot after installation and select the PREEMPT_RT entry in GRUB. The
+ standard kernel remains installed as a fallback.
+OE: packagegroup-amd-rt
+PackageArch: x100
+
+Package: packagegroup-amd-secure-vaapi-dbg
+Architecture: amd64
+Version: 1.0-r0
+Priority: optional
+Section: devel
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+Recommends: libcaca-dbg, libjpeg8-dbg, libsndio-dbg, libvdpau-dbg
+Filename: ./packagegroup-amd-secure-vaapi-dbg_1.0-r0_amd64.deb
+Size: 864
+MD5sum: 1d88bc61564e30378ca05e32f9ac68df
+SHA1: d39f0667a6ceeae8f95f87b1e8a86499a087531b
+SHA256: a3594f3d08d15e38a2d2fd6127fa6ccbe70e3df97dc9399b78c79b3f51777a77
+SHA512: 9ee77c917daa15e43bf780a146c7453747fab38a089a8cad6d9fccd697069a27346c7a942ca4c47819168b3decbaecae39ef7402122966576ba0fda418d50100
+Description: All dependency for mpv secure playback - Debugging files
+ All dependency for mpv secure playback.  This package contains ELF
+ symbols and related sources for debugging purposes.
+OE: packagegroup-amd-secure-vaapi
+PackageArch: x100
+
+Package: packagegroup-amd-secure-vaapi-dev
+Architecture: amd64
+Version: 1.0-r0
+Priority: optional
+Section: devel
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+Recommends: libcaca-dev, libjpeg8-dev, libsndio-dev, libvdpau-dev, packagegroup-amd-secure-vaapi (= 1.0-r0)
+Filename: ./packagegroup-amd-secure-vaapi-dev_1.0-r0_amd64.deb
+Size: 888
+MD5sum: 979d61fb30fbfd3d73ae24b761bc604e
+SHA1: 9ca8367bea01d87057f24bbad7b01e8c84e3af35
+SHA256: 73ae78729ef930c41ab760b433549c70701f16c13ba075f19c6c383f90322c72
+SHA512: ed7f2fbd693ba364f55db8705c20cbe380fe5f1ed6ab668f2711fc12472c76bfda5022cba9591395af7e3a7dda5137b293b77c26a7fdde1793c04905a7b34bb9
+Description: All dependency for mpv secure playback - Development files
+ All dependency for mpv secure playback.  This package contains symbolic
+ links, header files, and related items necessary for software
+ development.
+OE: packagegroup-amd-secure-vaapi
+PackageArch: x100
+
+Package: packagegroup-amd-secure-vaapi
+Architecture: amd64
+Version: 1.0-r0
+Priority: optional
+Section: base
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+Depends: libcaca, libjpeg8, libsndio, libvdpau
+Filename: ./packagegroup-amd-secure-vaapi_1.0-r0_amd64.deb
+Size: 792
+MD5sum: 5c618dab05adaf8c95b05cd1f5f1bdf9
+SHA1: 3bf43970dd9550c63d4dc5fdfaffde16c7a71898
+SHA256: ac93b08abd8ef559e4b7894d5afa1d25ed1ef17d429a8f898be4346ca5f61c6d
+SHA512: 8d1478364022efcc7698ba0160e6c1b97ee157d08e86bcede588610f1cd94a491f751ee5ffceb146c21c338d0e3def4cb92fe39dfacca54e66c84114d5272a10
+Description: All dependency for mpv secure playback
+ All dependency for mpv secure playback.
+OE: packagegroup-amd-secure-vaapi
+PackageArch: x100
+
+Package: packagegroup-amd-weston-dbg
+Architecture: amd64
+Version: 1.0-r0
+Priority: optional
+Section: devel
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+Recommends: gtk+3-demo-dbg, matchbox-terminal-dbg, weston-xwayland-dbg
+Filename: ./packagegroup-amd-weston-dbg_1.0-r0_amd64.deb
+Size: 880
+MD5sum: bb2074836bad70ee2a6b8136d0d067d1
+SHA1: 26703389c13d8b872fac8a9774598bb55c6a6722
+SHA256: 89640c0f0ae93b37deeb14ea55192b6f7cf6e3b706bd5d2af9840f7b97004263
+SHA512: 9a67dfbde295c3e17f8b0440560136f51dac0a96607f1a649b7887a23cebb5f026af8709e8ff54c1067e8da8c65989914009584667262dbea40210be7d9bb377
+Description: GPK Weston desktop - Debugging files
+ Install the Weston desktop stack from the package feed.  This package
+ contains ELF symbols and related sources for debugging purposes.
+OE: packagegroup-amd-weston
+PackageArch: x100
+
+Package: packagegroup-amd-weston-dev
+Architecture: amd64
+Version: 1.0-r0
+Priority: optional
+Section: devel
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+Recommends: gtk+3-demo-dev, matchbox-terminal-dev, packagegroup-amd-weston (= 1.0-r0), weston-xwayland-dev
+Filename: ./packagegroup-amd-weston-dev_1.0-r0_amd64.deb
+Size: 908
+MD5sum: d46a6c0341a36c2e633bf7661b2540a2
+SHA1: 4460f41d2982744314820cf1e789ea8f36b0a800
+SHA256: bf40fde4926f6d5cd28ec9d01f82b16b99b1647a09fefebc19938858601ec8e4
+SHA512: 30a7e223764c1aead9a41e49bdc293b90a721012bd821a1baf3cc405ce9ea09da1d8b477a1a9f2c83ec3b566a4b6741d00224ca9b21a86c0fcb4e265b32a355b
+Description: GPK Weston desktop - Development files
+ Install the Weston desktop stack from the package feed.  This package
+ contains symbolic links, header files, and related items necessary for
+ software development.
+OE: packagegroup-amd-weston
+PackageArch: x100
+
+Package: packagegroup-amd-weston
+Architecture: amd64
+Version: 1.0-r0
+Priority: optional
+Section: base
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+Depends: gtk+3-demo, matchbox-terminal, weston-xwayland
+Filename: ./packagegroup-amd-weston_1.0-r0_amd64.deb
+Size: 808
+MD5sum: 3b7ca7a47e091145e9fb714f99cf5a80
+SHA1: c3c40775221798752e6944370bb9703819772433
+SHA256: 15f4b817d11dd8858970c2c1b15473f3a6e3ff9ff8364d69df7635cdffbad81a
+SHA512: 31b111aab3668c092bccc81a80ac3e993f43a530b761720af769b0d9271d18e010464b4bcf5142128c36134bbfe8a0265e9ada8739b469d49985e87466aeb18b
+Description: GPK Weston desktop
+ Install the Weston desktop stack from the package feed.
+OE: packagegroup-amd-weston
+PackageArch: x100
+
+Package: packagegroup-base-3g-dbg
+Architecture: amd64
+Version: 1.0-r0
+Priority: optional
+Section: base
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+Recommends: ofono-dbg
+Filename: ./packagegroup-base-3g-dbg_1.0-r0_amd64.deb
+Size: 792
+MD5sum: a31eeb1bffd82dfdc19636fb9b9b4e88
+SHA1: a4e74c32806338630a90a8d35ef3854ce5b3aca5
+SHA256: 0b2d83cd1eee488bb0c140da798978c9ef2cc412aae0dbe336d546e0a578f197
+SHA512: 3c49896177dd9589b48010ea3d0ae8fb16a5056fc0acddeee317ee2e780473fa8573d0807d5d0dba827fca61ed340d09d5fb3b06d5e4571c8a91b270fbab46ac
+Description: Merge machine and distro options to create a basic machine task/package
+ Merge machine and distro options to create a basic machine task/package.
+OE: packagegroup-base
+PackageArch: x100
+
+Package: packagegroup-base-3g-dev
+Architecture: amd64
+Version: 1.0-r0
+Priority: optional
+Section: base
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+Recommends: ofono-dev
+Filename: ./packagegroup-base-3g-dev_1.0-r0_amd64.deb
+Size: 792
+MD5sum: 2ffe9246981823e20bdc9001a0290357
+SHA1: c3077f49776552b1ae27885bf0974dee659fe5c9
+SHA256: 6c16930e5f32c928b09963399a420ee530966bf191f7bf48bb1cbd31adb390f9
+SHA512: c54bb013c0c767dced911975435b5a5da1dfb9e7dea7e6721c38ab8e8b32f4ee5c23f5b6515e7d6aa6e059f6458ef3284def8c779464ae2d20b01d5b2eab5ca5
+Description: Merge machine and distro options to create a basic machine task/package
+ Merge machine and distro options to create a basic machine task/package.
+OE: packagegroup-base
+PackageArch: x100
+
+Package: packagegroup-base-3g
+Architecture: amd64
+Version: 1.0-r0
+Priority: optional
+Section: base
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+Depends: ofono
+Recommends: kernel-module-cdc-acm, kernel-module-cdc-wdm
+Filename: ./packagegroup-base-3g_1.0-r0_amd64.deb
+Size: 828
+MD5sum: 1cb38be3c13f4f5f751809f2f3e8f441
+SHA1: d5579d4ffcc7652d08c78155ed5050a9e683dd8b
+SHA256: 8567937d0c9d78f1deeb605a721fab50e84cb21415669abc82a0ccfa55d96bc8
+SHA512: 9f3600b541be84408947c0e6bf227bfb562e4b91769061879dad452fa8cd25c335d77d307555c4dd29528d4af5c1e88d83ac4a3daac5cd321acd06d214722952
+Description: Cellular data support
+ Merge machine and distro options to create a basic machine task/package.
+OE: packagegroup-base
+PackageArch: x100
+
+Package: packagegroup-base-acpi-dbg
+Architecture: amd64
+Version: 1.0-r0
+Priority: optional
+Section: base
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+Recommends: acpid-dbg
+Filename: ./packagegroup-base-acpi-dbg_1.0-r0_amd64.deb
+Size: 792
+MD5sum: 6dcbf2e14b7658bd589346df4c61badf
+SHA1: 674147366e9162674c2242c7e21f6115f70da119
+SHA256: 3e62529e8e0483e71f36c39243ad94aea201257fccf81b780970c0077d6657e9
+SHA512: 834fe97d39df87065585529516cc7858ee68ec71915caee1d8549ab66c303debb482254b4fcdb47783c69865b32a0d4d1e3a1e4bd309fa19d9232bc77635f034
+Description: Merge machine and distro options to create a basic machine task/package
+ Merge machine and distro options to create a basic machine task/package.
+OE: packagegroup-base
+PackageArch: x100
+
+Package: packagegroup-base-acpi-dev
+Architecture: amd64
+Version: 1.0-r0
+Priority: optional
+Section: base
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+Recommends: acpid-dev
+Filename: ./packagegroup-base-acpi-dev_1.0-r0_amd64.deb
+Size: 792
+MD5sum: 00f98cd0064043211434b47895b04695
+SHA1: 466f3ffa50aceb628f3b6922c2fa9001b77c313d
+SHA256: 2510222283ad507a7663d9ef808b06bf0ed5976a45a9e9c6e0e525a995a9b984
+SHA512: 67723ab2f12da47c83d38cb442121586059ce86a4f0d5794c68f3f5ba12219a769707c7f563b4e3870e33a5b85df5f9e357ab5ee148f015d164d84488850f0af
+Description: Merge machine and distro options to create a basic machine task/package
+ Merge machine and distro options to create a basic machine task/package.
+OE: packagegroup-base
+PackageArch: x100
+
+Package: packagegroup-base-acpi
+Architecture: amd64
+Version: 1.0-r0
+Priority: optional
+Section: base
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+Depends: acpid
+Filename: ./packagegroup-base-acpi_1.0-r0_amd64.deb
+Size: 792
+MD5sum: 6695fe7fa6460ee393186981fa202195
+SHA1: 47c180a9adee0a831b379ed278448b499bca477e
+SHA256: 94f760b2e28b388010a50532a8a2f0200cf415050bd492eb8f53f2f2094dc161
+SHA512: 6e4a119629c491409034552ba803bb02dd328d0644b5322a48e277fe7de1ff81ded3e2fe4e7ddf59aaf376f5e28ed19674d6d33bc8757659626083b3793d50a9
+Description: ACPI support
+ Merge machine and distro options to create a basic machine task/package.
+OE: packagegroup-base
+PackageArch: x100
+
+Package: packagegroup-base-alsa-dbg
+Architecture: amd64
+Version: 1.0-r0
+Priority: optional
+Section: base
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+Recommends: alsa-state-dbg, alsa-utils-alsactl-dbg, alsa-utils-amixer-dbg
+Filename: ./packagegroup-base-alsa-dbg_1.0-r0_amd64.deb
+Size: 816
+MD5sum: 219ae1d4552965c0d099f2337e92f1d1
+SHA1: 95419df85cd21b8769a9c03014a46982573a7aaf
+SHA256: 7efad45b566d8ef3dcbdef160af067918860ca84b4caca41613092573fb5bfe2
+SHA512: b6863f40384071ef0e74354a91db5cda0a12a1ed1b7f054679d8b90c8a1429759929d587bdae10467eb8554a7a10ee682bc3badf9262872d24a38321bb8d5d8c
+Description: Merge machine and distro options to create a basic machine task/package
+ Merge machine and distro options to create a basic machine task/package.
+OE: packagegroup-base
+PackageArch: x100
+
+Package: packagegroup-base-alsa-dev
+Architecture: amd64
+Version: 1.0-r0
+Priority: optional
+Section: base
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+Recommends: alsa-state-dev, alsa-utils-alsactl-dev, alsa-utils-amixer-dev
+Filename: ./packagegroup-base-alsa-dev_1.0-r0_amd64.deb
+Size: 816
+MD5sum: 2e325b1ed51ac4dd5cd0d89f2789786f
+SHA1: adc4d3807eb98dbc2904603d1b02a5130d429dda
+SHA256: 9cbf512a7545f81ca61f5f0fe19f6c9665124b9098d1f361f2f0fb1ad6a2cabe
+SHA512: ebc4ab0323bb1f8194a295e8f95fe7f199f8503c0c0fafc98c6229a7ea447e8cf5dc518aa2f0a19bca433be9369315b9f7c3a752fe34fe65b35273470f923c1f
+Description: Merge machine and distro options to create a basic machine task/package
+ Merge machine and distro options to create a basic machine task/package.
+OE: packagegroup-base
+PackageArch: x100
+
+Package: packagegroup-base-alsa
+Architecture: amd64
+Version: 1.0-r0
+Priority: optional
+Section: base
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+Depends: alsa-state, alsa-utils-alsactl, alsa-utils-amixer
+Recommends: kernel-module-snd-mixer-oss, kernel-module-snd-pcm-oss
+Filename: ./packagegroup-base-alsa_1.0-r0_amd64.deb
+Size: 848
+MD5sum: 0ba926abdd65d3577ad2d4b4d016546d
+SHA1: 329d814435d2f41186a94bd8ceea8fa4f437e4ed
+SHA256: 0a54d625dcb8d325ebd6b26a15c061303e656f03ea40628731f5ade31b53f49d
+SHA512: d175451ee9cee0626ca92b0c096f1739741dbed455783db45304b99233df5d428e1445d03d289ca4479a63f32ae3ba36c00054324e619ed453fde6ade0042a8b
+Description: ALSA sound support
+ Merge machine and distro options to create a basic machine task/package.
+OE: packagegroup-base
+PackageArch: x100
+
+Package: packagegroup-base-bluetooth-dbg
+Architecture: amd64
+Version: 1.0-r0
+Priority: optional
+Section: base
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+Recommends: bluez5-dbg
+Filename: ./packagegroup-base-bluetooth-dbg_1.0-r0_amd64.deb
+Size: 796
+MD5sum: b1af90331307716dc6546c3384fdf352
+SHA1: af8fa175ead73573bf2177844b8d00f310fcbb49
+SHA256: 5601fd8cab83b50c757955bb9206286417c03507782d9e26713d784ff39e7321
+SHA512: 12c67f7477f007f5c1d314d54d37b19ce7788944b0801155d4bfd29d6d42464b74cdac09444919528b2c97e15f3b3ac8ecf03999e42f2bae56fd08bce54c86c7
+Description: Merge machine and distro options to create a basic machine task/package
+ Merge machine and distro options to create a basic machine task/package.
+OE: packagegroup-base
+PackageArch: x100
+
+Package: packagegroup-base-bluetooth-dev
+Architecture: amd64
+Version: 1.0-r0
+Priority: optional
+Section: base
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+Recommends: bluez5-dev
+Filename: ./packagegroup-base-bluetooth-dev_1.0-r0_amd64.deb
+Size: 796
+MD5sum: ccf4e04dcb5a5faaa45eb1e2ca1b4f3f
+SHA1: 8366611a6162da81dded82e367ac1edf8125bd0b
+SHA256: f4a97e8bc0bac993ae0ee6b15b14b77bcac3023543d5fcc564fae65a7109efa5
+SHA512: fe71cd6d0c3d724203a07bbb70e69427a0b811f6c4c173eeb584f4cb41d6c3aaa7eac9db92d389e0e7c1f45051e68f6c456455b71f330d6e9e5109982e71d170
+Description: Merge machine and distro options to create a basic machine task/package
+ Merge machine and distro options to create a basic machine task/package.
+OE: packagegroup-base
+PackageArch: x100
+
+Package: packagegroup-base-bluetooth
+Architecture: amd64
+Version: 1.0-r0
+Priority: optional
+Section: base
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+Depends: bluez5
+Recommends: kernel-module-bluetooth, kernel-module-bnep, kernel-module-hci-uart, kernel-module-hci-usb, kernel-module-hci-vhci, kernel-module-hidp, kernel-module-l2cap, kernel-module-rfcomm, kernel-module-sco
+Filename: ./packagegroup-base-bluetooth_1.0-r0_amd64.deb
+Size: 856
+MD5sum: d7edaba4f4ac5c16a558e41a225efc6a
+SHA1: 1a97c0691cfb629c2d74fc3772d2a5c381a82571
+SHA256: c1c8b5d380e21ff5c88e6f729c2a3f5ac075240c06dc4bdaa4001b56c5b3ea6e
+SHA512: 5ec054c4c9a916fcaa89ef89634ba3ae443e15a2a7a8d68247f440e4047bf1c7fcf7af0189a037b402d65e7959c42b9db5ad0d975507d07f3b49a96ddf507a58
+Description: Bluetooth support
+ Merge machine and distro options to create a basic machine task/package.
+OE: packagegroup-base
+PackageArch: x100
+
+Package: packagegroup-base-dbg
+Architecture: amd64
+Version: 1.0-r0
+Priority: optional
+Section: devel
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+Recommends: module-init-tools-dbg, packagegroup-base-acpi-dbg, packagegroup-base-alsa-dbg, packagegroup-base-ext2-dbg, packagegroup-base-ipv6-dbg, packagegroup-base-keyboard-dbg, packagegroup-base-nfs-dbg, packagegroup-base-pci-dbg, packagegroup-base-usbgadget-dbg, packagegroup-base-usbhost-dbg, packagegroup-base-zeroconf-dbg, packagegroup-distro-base-dbg, packagegroup-machine-base-dbg
+Filename: ./packagegroup-base-dbg_1.0-r0_amd64.deb
+Size: 936
+MD5sum: bae36b23f47dbd2b9f5279fecfd7d396
+SHA1: 9b9edd13aded606be1c859aac9304e7d93d797dd
+SHA256: ae4d936cd5a89fefea1855df059e31443fcf6b6389cf62efd945384e78d3d89c
+SHA512: 6810d2b2bb57f431c6d2b44bca6b690f539e650d9229207be5cf4041f03ee8eb4fd9bce6de9765e788d11338b77af597e25dbb24c6a7c7e5ae0b11153998eb05
+Description: Merge machine and distro options to create a basic machine task/package - Debugging files
+ Merge machine and distro options to create a basic machine task/package.
+ This package contains ELF symbols and related sources for debugging
+ purposes.
+OE: packagegroup-base
+PackageArch: x100
+
+Package: packagegroup-base-dev
+Architecture: amd64
+Version: 1.0-r0
+Priority: optional
+Section: devel
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+Recommends: module-init-tools-dev, packagegroup-base (= 1.0-r0), packagegroup-base-acpi-dev, packagegroup-base-alsa-dev, packagegroup-base-ext2-dev, packagegroup-base-ipv6-dev, packagegroup-base-keyboard-dev, packagegroup-base-nfs-dev, packagegroup-base-pci-dev, packagegroup-base-usbgadget-dev, packagegroup-base-usbhost-dev, packagegroup-base-zeroconf-dev, packagegroup-distro-base-dev, packagegroup-machine-base-dev
+Filename: ./packagegroup-base-dev_1.0-r0_amd64.deb
+Size: 956
+MD5sum: cfc8c74c58956d84d2dbfb731a200ce3
+SHA1: f8c7ea1f6f6fad7c9402ba337f6b11a0c18adbe4
+SHA256: 4b1f08062f0ed37ec30bdcb95f1dba7b865682c582c7cd21c7887e9f1a43cc0c
+SHA512: be5c2340e9f9c239a3987c85ae617480c8b03c132b75eb4db0224181db44301eff59be257d23d1f9da861fd4ff789dff48bf2da814e61b1406a22a261a286484
+Description: Merge machine and distro options to create a basic machine task/package - Development files
+ Merge machine and distro options to create a basic machine task/package.
+ This package contains symbolic links, header files, and related items
+ necessary for software development.
+OE: packagegroup-base
+PackageArch: x100
+
+Package: packagegroup-base-ext2-dbg
+Architecture: amd64
+Version: 1.0-r0
+Priority: optional
+Section: base
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+Recommends: e2fsprogs-e2fsck-dbg, e2fsprogs-mke2fs-dbg
+Filename: ./packagegroup-base-ext2-dbg_1.0-r0_amd64.deb
+Size: 808
+MD5sum: 03ce3ea568a0169b6a92c184a55f5dd3
+SHA1: bfdd115439f866f29269cf05aafba689ae21276a
+SHA256: cdbfeaecf0eb63e809231c6b8dd3d1184bfae090bdea58e6ad84f6245d7033f8
+SHA512: 6ee06fecd0962887af9e4bb62acdd7586d0fef7013ea40cea824bed6d995418da9d4076984a22965e74c2017a872e1da0a187f95b95a749f8c61c08081744ee7
+Description: Merge machine and distro options to create a basic machine task/package
+ Merge machine and distro options to create a basic machine task/package.
+OE: packagegroup-base
+PackageArch: x100
+
+Package: packagegroup-base-ext2-dev
+Architecture: amd64
+Version: 1.0-r0
+Priority: optional
+Section: base
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+Recommends: e2fsprogs-e2fsck-dev, e2fsprogs-mke2fs-dev
+Filename: ./packagegroup-base-ext2-dev_1.0-r0_amd64.deb
+Size: 808
+MD5sum: d03797c0fc9ad414380001e7b831567b
+SHA1: b745f775735da2c02b6e6e8e4ca75dc08ae0c4c5
+SHA256: 2037dfca9995f5051252b1b9a95ce2677e99ee3d545c2c19ab1c3d523745f385
+SHA512: 20b3e1fa994e52dc723e36fe5f480347e145ffebd4a51521b753b05e70c9a012a3fea706e4d74f0421d61d27edb4d6d5d2df36bb7fee12633066583a33f415ed
+Description: Merge machine and distro options to create a basic machine task/package
+ Merge machine and distro options to create a basic machine task/package.
+OE: packagegroup-base
+PackageArch: x100
+
+Package: packagegroup-base-ext2
+Architecture: amd64
+Version: 1.0-r0
+Priority: optional
+Section: base
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+Depends: e2fsprogs-e2fsck, e2fsprogs-mke2fs
+Recommends: e2fsprogs, hdparm
+Filename: ./packagegroup-base-ext2_1.0-r0_amd64.deb
+Size: 828
+MD5sum: db7b7efb9234a80424200c5b4f190981
+SHA1: a502f881b930632712f019de3dc40695721fefe8
+SHA256: 7dc8ab209d502408ca1dc6a189e573d4656dc2c86d1d9b62688607f449218068
+SHA512: cf0cd9d66c7d4ba71877ec8ab0dc179909ba0622e1fdc396d9340bde6ba5c1844c001a2f3f03fd4794e43cf06b44513f82b6c9d79701cb1b3a6935e6de0a006f
+Description: ext2 filesystem support
+ Merge machine and distro options to create a basic machine task/package.
+OE: packagegroup-base
+PackageArch: x100
+
+Package: packagegroup-base-extended-dbg
+Architecture: amd64
+Version: 1.0-r0
+Priority: optional
+Section: base
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+Recommends: packagegroup-base-3g-dbg, packagegroup-base-bluetooth-dbg, packagegroup-base-dbg, packagegroup-base-nfc-dbg, packagegroup-base-wifi-dbg
+Filename: ./packagegroup-base-extended-dbg_1.0-r0_amd64.deb
+Size: 820
+MD5sum: 2287fdbd19cd2db227af88ad83ca51a5
+SHA1: bdc55a3552127940e0eb6ad4f54946357b9faf48
+SHA256: 7f8dffad65c48f3ccb11b3235fa00f63d3da950e1598b724f1782c98e3fec8af
+SHA512: 2669a35a1b52e86378f207a1b7b4db97b27bf31bc588ed00c2e48b170edc70c7283c7dce2feb1f1cd94e01621bc4bc861139c1177f43a3d9cd8af2e1b21b6e09
+Description: Merge machine and distro options to create a basic machine task/package
+ Merge machine and distro options to create a basic machine task/package.
+OE: packagegroup-base
+PackageArch: x100
+
+Package: packagegroup-base-extended-dev
+Architecture: amd64
+Version: 1.0-r0
+Priority: optional
+Section: base
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+Recommends: packagegroup-base-3g-dev, packagegroup-base-bluetooth-dev, packagegroup-base-dev, packagegroup-base-nfc-dev, packagegroup-base-wifi-dev
+Filename: ./packagegroup-base-extended-dev_1.0-r0_amd64.deb
+Size: 820
+MD5sum: d125ddb7f290132af03bdf1583485ce1
+SHA1: 0768b08126e0994c3afbaa0b29511998cef93a05
+SHA256: 8f6333691d213ed910cf6d4957f472d6b91d942d16d16d4fd4a4642dcd218d8b
+SHA512: 8cd0f7d56c5af098c15717b2eb0356c2886f4eae186896660e2e9b4a0b543712bacd42e296202b2f7c9be9d6f94ee5d0ad1eedf477c6f452794dd861ceb829b0
+Description: Merge machine and distro options to create a basic machine task/package
+ Merge machine and distro options to create a basic machine task/package.
+OE: packagegroup-base
+PackageArch: x100
+
+Package: packagegroup-base-extended
+Architecture: amd64
+Version: 1.0-r0
+Priority: optional
+Section: base
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+Depends: packagegroup-base, packagegroup-base-3g, packagegroup-base-bluetooth, packagegroup-base-nfc, packagegroup-base-wifi
+Filename: ./packagegroup-base-extended_1.0-r0_amd64.deb
+Size: 808
+MD5sum: 3c8d34b958d1f71e9bea86a94777dab9
+SHA1: 1adb9d5f2444e20a052369d4e3ee55b2e28e6960
+SHA256: 8816106ab65d9cad1bb3f561257fee67711541b403e783230eeeac827ddc3f9f
+SHA512: 7b4460627ca86ba2826aacfa33b48b60ef6ce265e79e9c8fd1318f5cb7aade65c8d15896b5b906799ecb67ed1983c8ae4fcae39b1e496722a634923307f550c5
+Description: Merge machine and distro options to create a basic machine task/package
+ Merge machine and distro options to create a basic machine task/package.
+OE: packagegroup-base
+PackageArch: x100
+
+Package: packagegroup-base-ipv6-dbg
+Architecture: amd64
+Version: 1.0-r0
+Priority: optional
+Section: base
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+Filename: ./packagegroup-base-ipv6-dbg_1.0-r0_amd64.deb
+Size: 776
+MD5sum: 2bcd6335d6cc444e5b45d79e9f3b7d7a
+SHA1: d63568b8a4b237329d8f7a930c43a680d2db145d
+SHA256: 593350e0abc07dd16da91e9b55620bef7e1a4c9e13c822435e5f3593b9e6cd97
+SHA512: 14a8705495ed1703837f2c87638bfa52912a273eba99d6c725edd5239731f2d1e298d3e5b946547102e745f36a628c7932122dae946311d9a151ce949df79881
+Description: Merge machine and distro options to create a basic machine task/package
+ Merge machine and distro options to create a basic machine task/package.
+OE: packagegroup-base
+PackageArch: x100
+
+Package: packagegroup-base-ipv6-dev
+Architecture: amd64
+Version: 1.0-r0
+Priority: optional
+Section: base
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+Filename: ./packagegroup-base-ipv6-dev_1.0-r0_amd64.deb
+Size: 776
+MD5sum: f80120c7639b423cce94d615acf44f72
+SHA1: b652678ea65fc1d9e8a2db496db07eaac42e9788
+SHA256: 938f12f8ad032c2e5b7fd6208f1d5baa1943d884002e643829ac84fddb08b6c5
+SHA512: ee35ca7f728874c11aa0bc7d5da00c06d7d861b13cac3a83dc00e253db0730670930a845c7a7011afb118784ec848e9b5a244fce41689ac837ec42ac7f18625d
+Description: Merge machine and distro options to create a basic machine task/package
+ Merge machine and distro options to create a basic machine task/package.
+OE: packagegroup-base
+PackageArch: x100
+
+Package: packagegroup-base-ipv6
+Architecture: amd64
+Version: 1.0-r0
+Priority: optional
+Section: base
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+Recommends: kernel-module-ipv6
+Filename: ./packagegroup-base-ipv6_1.0-r0_amd64.deb
+Size: 800
+MD5sum: 7bbf7061a1385490789f5a9f022dc8da
+SHA1: 0b061db8b19e038980712eddf29650a062b1f512
+SHA256: 2bd72276220f7b2bff81d63085b1a21948da9e10142c7adebda46c222ef8662e
+SHA512: 86041e80369b3a0bb6244bd9357517a584bacb8072bf041de046c01929297ba3b7595b54ffd646ab4f0d6ae886c612c3d1b13ce5c20437bbc6374279d8dc80b6
+Description: IPv6 support
+ Merge machine and distro options to create a basic machine task/package.
+OE: packagegroup-base
+PackageArch: x100
+
+Package: packagegroup-base-keyboard-dbg
+Architecture: amd64
+Version: 1.0-r0
+Priority: optional
+Section: base
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+Recommends: keymaps-dbg
+Filename: ./packagegroup-base-keyboard-dbg_1.0-r0_amd64.deb
+Size: 796
+MD5sum: 038a4ee7941b4a4e086bedadff69db5c
+SHA1: 7f15615fe1e4c2699ace719fc51621d147d35e2d
+SHA256: ef60b362c5c8acb1fd70f6ec0e42ded3ddf6932b1eecdc19fcdd19774a3849e7
+SHA512: ddd2755e520da9d8fd19ad479f117d947ff7203fdda2979b1afe37a42e621a0a38196daf8b2fc50164abc8ef6454ff1af6aebbdade7391197bb4cc38c521d83f
+Description: Merge machine and distro options to create a basic machine task/package
+ Merge machine and distro options to create a basic machine task/package.
+OE: packagegroup-base
+PackageArch: x100
+
+Package: packagegroup-base-keyboard-dev
+Architecture: amd64
+Version: 1.0-r0
+Priority: optional
+Section: base
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+Recommends: keymaps-dev
+Filename: ./packagegroup-base-keyboard-dev_1.0-r0_amd64.deb
+Size: 796
+MD5sum: 61e05f60f7fc67313100e791e2a6b8d6
+SHA1: 8c0e68549225b25875b39d9655b2745c77213239
+SHA256: c398463fb851b6391d9e7f4b197a23e74bc13f7ec8619ddbf6ec2f694e0b4c57
+SHA512: 6be6d8e5ee16e3ed3bb4e512173a32d667bc399275d54148d5cd0bbd86f5b040d85f355900114ac89ed22f83891ee2fb9156271fba8bbeb3c75439b92a580537
+Description: Merge machine and distro options to create a basic machine task/package
+ Merge machine and distro options to create a basic machine task/package.
+OE: packagegroup-base
+PackageArch: x100
+
+Package: packagegroup-base-keyboard
+Architecture: amd64
+Version: 1.0-r0
+Priority: optional
+Section: base
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+Depends: keymaps
+Filename: ./packagegroup-base-keyboard_1.0-r0_amd64.deb
+Size: 796
+MD5sum: 920df45ebdb0bca7bdd19b070ebcbcf7
+SHA1: 06d63b8afb7d255074a986bd47edc04c2e4e83dd
+SHA256: 0ba5bf1ea4b6c9438427e404a11b17a5e5ca2869bd4558d6bd63a5a35b06207d
+SHA512: 077ec1ab7346185eef7bec4cc46887350b3ef91c6f8f29309eb5d12fafba4a6d504891526a3073415d67a998027fa14631527eac48441ca402bf30f18ece9e29
+Description: Keyboard support
+ Merge machine and distro options to create a basic machine task/package.
+OE: packagegroup-base
+PackageArch: x100
+
+Package: packagegroup-base-nfc-dbg
+Architecture: amd64
+Version: 1.0-r0
+Priority: optional
+Section: base
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+Recommends: neard-dbg
+Filename: ./packagegroup-base-nfc-dbg_1.0-r0_amd64.deb
+Size: 792
+MD5sum: bf200917c99c592e49a5583731ce7c9f
+SHA1: 5e14d67d3e8ed7dc2f979e410884b5d99de3f100
+SHA256: 93e4371e97b1095b1f9d5b19c3ae2ffd6fc2a948e26ba39090bec726e9333ff6
+SHA512: 433522784f906f50ded61a3fbde3eeb1d2341c08d85ccbb210531ef353df87bb2adef7ff039229faf4381cdcfe6b24bc1889265192c87e5a2a1597d0e1dc3351
+Description: Merge machine and distro options to create a basic machine task/package
+ Merge machine and distro options to create a basic machine task/package.
+OE: packagegroup-base
+PackageArch: x100
+
+Package: packagegroup-base-nfc-dev
+Architecture: amd64
+Version: 1.0-r0
+Priority: optional
+Section: base
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+Recommends: neard-dev
+Filename: ./packagegroup-base-nfc-dev_1.0-r0_amd64.deb
+Size: 792
+MD5sum: c2681d8d81cdc91f18ac1663cba81849
+SHA1: 490fc6933649705fc4e4116d414bd2454ad57e58
+SHA256: d3fdf2ea1273de133accf6ac3df9c4b5431e64c39247adaf357969e050c94abb
+SHA512: 265f7ef8a973a86b9101dc47c893c55a9e01adc585b7b48f3adcd25fe0e4217771c74cf110543e2f697381d5052fd01105976714e020b66ac447a1c17fbc9341
+Description: Merge machine and distro options to create a basic machine task/package
+ Merge machine and distro options to create a basic machine task/package.
+OE: packagegroup-base
+PackageArch: x100
+
+Package: packagegroup-base-nfc
+Architecture: amd64
+Version: 1.0-r0
+Priority: optional
+Section: base
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+Depends: neard
+Recommends: kernel-module-nfc
+Filename: ./packagegroup-base-nfc_1.0-r0_amd64.deb
+Size: 820
+MD5sum: 7dc86f9b0ad64a10acc957070cf6a4aa
+SHA1: 956260624b38b3a826dede78a2b9d634e61bfc65
+SHA256: a13f70ae5cf0e3da21361b91aac160090d868c189fb38239ffed8f867d9daf1b
+SHA512: 973043feca0218ea647a81811a8cb9c832f1786fd7a9f7af448a1fdfa978e85e7ef4c659ff55100cde72d893fec35377505139bdb81acc0cc9a7c48b67174478
+Description: Near Field Communication support
+ Merge machine and distro options to create a basic machine task/package.
+OE: packagegroup-base
+PackageArch: x100
+
+Package: packagegroup-base-nfs-dbg
+Architecture: amd64
+Version: 1.0-r0
+Priority: optional
+Section: base
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+Recommends: rpcbind-dbg
+Filename: ./packagegroup-base-nfs-dbg_1.0-r0_amd64.deb
+Size: 792
+MD5sum: d4e483cb86e95bd06bb813c01468c427
+SHA1: 375979880eb3726eed0425eb80ff233b66ebf41f
+SHA256: 7e821b8ce0dda40534273ee84a1808c98dd52f01e882e85e38572fc5a688b791
+SHA512: 4a6a8d32fd8c80fbbacbb744fa40181afc2f12734630d6405541fb91302e8525fef3e76bbd1676f6b3947910fbfea655cb5f89535dcfef47e6b71d811ad5207c
+Description: Merge machine and distro options to create a basic machine task/package
+ Merge machine and distro options to create a basic machine task/package.
+OE: packagegroup-base
+PackageArch: x100
+
+Package: packagegroup-base-nfs-dev
+Architecture: amd64
+Version: 1.0-r0
+Priority: optional
+Section: base
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+Recommends: rpcbind-dev
+Filename: ./packagegroup-base-nfs-dev_1.0-r0_amd64.deb
+Size: 792
+MD5sum: b0176af1174c54f2085864183751aeea
+SHA1: ae2de22259fb90f63ad80f117b1f7eff902221b1
+SHA256: f4f22e703734c773d6b3e63a1acd576f915c4246aa39f88ae47844f75c5762af
+SHA512: 65a5efdd3b4fa8f8826c8cf536f6c6b80842e19d65fcd91e8c6c6796aa89ea9484506607abe2019f2a4b88b00b16b0073157fe22a53d975fae2375e3d00541b0
+Description: Merge machine and distro options to create a basic machine task/package
+ Merge machine and distro options to create a basic machine task/package.
+OE: packagegroup-base
+PackageArch: x100
+
+Package: packagegroup-base-nfs
+Architecture: amd64
+Version: 1.0-r0
+Priority: optional
+Section: base
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+Depends: rpcbind
+Recommends: kernel-module-nfs
+Filename: ./packagegroup-base-nfs_1.0-r0_amd64.deb
+Size: 824
+MD5sum: fd19a75dfebf315be1ad0f7dcb037d65
+SHA1: 9d347026f0def1cfad36bdf7374f1767cb05b2e7
+SHA256: cd9a3069200a71b1acacf7c2b53676128aec7ff26d6e481fd816d3a84da5df47
+SHA512: dcd5ccff89b58d9201d3943331441b10e18ba474672783f5ef174995e77a69b3050bd7acfa759b5a6f1e06d4c006df33a46699493e019ae6ab4187ddabf6e76a
+Description: NFS network filesystem support
+ Merge machine and distro options to create a basic machine task/package.
+OE: packagegroup-base
+PackageArch: x100
+
+Package: packagegroup-base-pci-dbg
+Architecture: amd64
+Version: 1.0-r0
+Priority: optional
+Section: base
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+Recommends: pciutils-dbg
+Filename: ./packagegroup-base-pci-dbg_1.0-r0_amd64.deb
+Size: 792
+MD5sum: f01efc666b45c9d4c46defc019bbfb6e
+SHA1: 31bd6481a167ad5179a05efe14fd73d6fba5b11a
+SHA256: 2243b0f358be2271029aeaeccf482eeb0c74b6c99fc5d94012f396af9b7b6b78
+SHA512: f648fa5af0295504d4e70f2fc382a154f7b6e108b8cfd5a356855eeffb1d1219dd6b636e60e770573b79225cedcf3764a2ea4432213dc5a031c63f2dcc63f188
+Description: Merge machine and distro options to create a basic machine task/package
+ Merge machine and distro options to create a basic machine task/package.
+OE: packagegroup-base
+PackageArch: x100
+
+Package: packagegroup-base-pci-dev
+Architecture: amd64
+Version: 1.0-r0
+Priority: optional
+Section: base
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+Recommends: pciutils-dev
+Filename: ./packagegroup-base-pci-dev_1.0-r0_amd64.deb
+Size: 792
+MD5sum: 23b79cd8bc5e722c05ca59d89a066c06
+SHA1: ac1ae62599178b44123b25422ba856446d342365
+SHA256: 9a98fbd17e5227a7311f6df94c229edf752b9c1d71e489c2aea74286c7245cb9
+SHA512: 0947579c56289e8217d9dc90f6860e8096936f5b5dcd451ec1274b670eabcda584134d155d4545bcb9b20b7a86a254ed2625b96c745cc70e9f34d8d83f9ff8b2
+Description: Merge machine and distro options to create a basic machine task/package
+ Merge machine and distro options to create a basic machine task/package.
+OE: packagegroup-base
+PackageArch: x100
+
+Package: packagegroup-base-pci
+Architecture: amd64
+Version: 1.0-r0
+Priority: optional
+Section: base
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+Depends: pciutils
+Filename: ./packagegroup-base-pci_1.0-r0_amd64.deb
+Size: 796
+MD5sum: 0589885acfe531d273cf87aed0469b62
+SHA1: 4b6aa749cbd5d0fe3f1034259750ba9e111e211e
+SHA256: 9b56776715f500ee620f9ce4ad76ae1a57652fcb3e89d99d344c9cddb04fe573
+SHA512: 8ef024230328f71448c548db8d4327db2dfeb01fb06b4ba28c99ec14f4bc4c96366bf6c11f0119d8e0ab78ad76e20c86bd243471fd3682b702df43ea2034b23d
+Description: PCI bus support
+ Merge machine and distro options to create a basic machine task/package.
+OE: packagegroup-base
+PackageArch: x100
+
+Package: packagegroup-base-serial-dbg
+Architecture: amd64
+Version: 1.0-r0
+Priority: optional
+Section: base
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+Recommends: lrzsz-dbg, setserial-dbg
+Filename: ./packagegroup-base-serial-dbg_1.0-r0_amd64.deb
+Size: 800
+MD5sum: 13b73e55f8d20060e0b74c9122e80183
+SHA1: 22d2d3ca8513c7d9bd3e4f419b23c0b8c3109664
+SHA256: 99ceaf8d50bf12a9d388219eaaaf7c103e461e1ec11e47fdf2875cd1cc975994
+SHA512: 1899639b6a3b412bc6f487790220141a89c648bb4d00bf6cb9a5d1c5d0560bf2ba32d404099dfd2bf8ffb8c184635a8c2700111b662356e9b8793bc253960c5c
+Description: Merge machine and distro options to create a basic machine task/package
+ Merge machine and distro options to create a basic machine task/package.
+OE: packagegroup-base
+PackageArch: x100
+
+Package: packagegroup-base-serial-dev
+Architecture: amd64
+Version: 1.0-r0
+Priority: optional
+Section: base
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+Recommends: lrzsz-dev, setserial-dev
+Filename: ./packagegroup-base-serial-dev_1.0-r0_amd64.deb
+Size: 800
+MD5sum: 53dc2c0cc9f7d71ff6962c3f2dd5db59
+SHA1: e64c3cccd1d6871aae163bd3b39c9879cf6a029c
+SHA256: 9a91cb7d5ce231dee3fe437097cc483e9f8c8f2556b43c5d8c07f292a5ba1bbb
+SHA512: 0e1f52e02d4fcd52aff8360a17ea7f2bb77ea6901575497dcc71ad033ddca205cd2f3439a2ec7f96272e5d8dc0c258e535fadc0709fd759c7dbe936282783b71
+Description: Merge machine and distro options to create a basic machine task/package
+ Merge machine and distro options to create a basic machine task/package.
+OE: packagegroup-base
+PackageArch: x100
+
+Package: packagegroup-base-serial
+Architecture: amd64
+Version: 1.0-r0
+Priority: optional
+Section: base
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+Depends: lrzsz, setserial
+Filename: ./packagegroup-base-serial_1.0-r0_amd64.deb
+Size: 800
+MD5sum: 3f821a07d82ce62ae1d0f64630d8bfb8
+SHA1: fe0a3fdb479f1d09f9c02436805639e39ca449fd
+SHA256: 054c1ada06d09ff304cebbd5f1a507cdeb15128512482aada020edbce60dde61
+SHA512: 50290ed5885f1d35f16fb9097891e718e52e4adb3e4734c5b469abb0622785eed18ed6b5586860f40e3066f31c8f13117469d7bb4ce3d321ecd2682098650484
+Description: Serial port support
+ Merge machine and distro options to create a basic machine task/package.
+OE: packagegroup-base
+PackageArch: x100
+
+Package: packagegroup-base-usbgadget-dbg
+Architecture: amd64
+Version: 1.0-r0
+Priority: optional
+Section: base
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+Filename: ./packagegroup-base-usbgadget-dbg_1.0-r0_amd64.deb
+Size: 780
+MD5sum: e2a5ac8b5130a8b803f26d6bf6667a65
+SHA1: ca85594cf868223c4ccd92514010c352c77f7c82
+SHA256: e091943384898b6e156fdfa977511ea509eccddaebcccd10d8a4177336f0e5f8
+SHA512: 698d8e8b836329dd9ef584ef524db51cb76d493fd5a23517ad50a14c5d65dce8061da2718845b8945654c9702a59705f88d44adbbd5c5d96f78970fbf95e622c
+Description: Merge machine and distro options to create a basic machine task/package
+ Merge machine and distro options to create a basic machine task/package.
+OE: packagegroup-base
+PackageArch: x100
+
+Package: packagegroup-base-usbgadget-dev
+Architecture: amd64
+Version: 1.0-r0
+Priority: optional
+Section: base
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+Filename: ./packagegroup-base-usbgadget-dev_1.0-r0_amd64.deb
+Size: 780
+MD5sum: 1e103e0fc0b67198f63f1a97fb70154a
+SHA1: 450a8b4c4ba6ad490c159f956c1c9e4078ab7575
+SHA256: 8cbed5f00a900b29e94fccb1ed81001c2763ab58aa944c306684a557bd986a9e
+SHA512: 67f63824ab614a625f5d1a96f079f942530acd9ab01ba28a6a413ee4c79c6cdfa5fe95561bc9fda3835f43288d05121f861c4610b533b00eb5523f5d278ebd32
+Description: Merge machine and distro options to create a basic machine task/package
+ Merge machine and distro options to create a basic machine task/package.
+OE: packagegroup-base
+PackageArch: x100
+
+Package: packagegroup-base-usbgadget
+Architecture: amd64
+Version: 1.0-r0
+Priority: optional
+Section: base
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+Recommends: kernel-module-g-ether, kernel-module-g-file-storage, kernel-module-g-serial, kernel-module-gadgetfs, kernel-module-pxa27x_udc
+Filename: ./packagegroup-base-usbgadget_1.0-r0_amd64.deb
+Size: 844
+MD5sum: 136315120b732c1951a290d438227afe
+SHA1: 23d13ebd967b9543942fce68baefb57b9e52e48e
+SHA256: c3696121650c3a71acd4f4866907a977004f36f9c4f75f11a7a40b667b083739
+SHA512: 8c91ecb6a607bb3ca49513abf27a7a310c6b504744a9973e63cf2b21ad7595ff7b8375eac795ae1023fc1e9b3d4c3538ff811e09ff5d968d7dea36d5df1aaf1d
+Description: USB gadget support
+ Merge machine and distro options to create a basic machine task/package.
+OE: packagegroup-base
+PackageArch: x100
+
+Package: packagegroup-base-usbhost-dbg
+Architecture: amd64
+Version: 1.0-r0
+Priority: optional
+Section: base
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+Recommends: usbutils-dbg
+Filename: ./packagegroup-base-usbhost-dbg_1.0-r0_amd64.deb
+Size: 796
+MD5sum: 52b27cbfe88a68890a824f6c690dd152
+SHA1: b0421f43bb90d8c21a9cf8a56ce164b9c456cc57
+SHA256: e62138b84e5d2be1eaa59ea1285ae5c23de0a9df6bc2b9d9d9ff0bfe1d7ceef4
+SHA512: b77ac14d47171ae0eeef23df76b6522d49f8098fab8ad2555c6f46a6082b10b547f320df885dbe948b74641104be37c146480494567e85a1821e03373fc5dec4
+Description: Merge machine and distro options to create a basic machine task/package
+ Merge machine and distro options to create a basic machine task/package.
+OE: packagegroup-base
+PackageArch: x100
+
+Package: packagegroup-base-usbhost-dev
+Architecture: amd64
+Version: 1.0-r0
+Priority: optional
+Section: base
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+Recommends: usbutils-dev
+Filename: ./packagegroup-base-usbhost-dev_1.0-r0_amd64.deb
+Size: 796
+MD5sum: 49068771a014bb34b09be7ead3aae0c4
+SHA1: 4ad528ae2a43637be2dbec5d9eb2811c945948da
+SHA256: a32dc6c7d9e08036c968972eda88c26811c66442510b19f7d4645ce4596c015c
+SHA512: a76247dfd3a5fae81d71771d345b6af4f563e15524b1fd68ecabeb271489c34b49079475cdb4cd104f5317296b2b8ade1e8ef30b31413717000fddcd19775b3a
+Description: Merge machine and distro options to create a basic machine task/package
+ Merge machine and distro options to create a basic machine task/package.
+OE: packagegroup-base
+PackageArch: x100
+
+Package: packagegroup-base-usbhost
+Architecture: amd64
+Version: 1.0-r0
+Priority: optional
+Section: base
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+Depends: usbutils
+Recommends: kernel-module-ehci-hcd, kernel-module-mousedev, kernel-module-ohci-hcd, kernel-module-scsi-mod, kernel-module-sd-mod, kernel-module-uhci-hcd, kernel-module-usb-storage, kernel-module-usbcore, kernel-module-usbhid, kernel-module-usbmouse, kernel-module-usbnet, kernel-module-usbserial
+Filename: ./packagegroup-base-usbhost_1.0-r0_amd64.deb
+Size: 884
+MD5sum: 5ec883f00debc92ca2671e83d2772768
+SHA1: 8d7ed4c7ab75f615f6382415af66bcd444f5ee1c
+SHA256: f1848ed57970f049f6e2631159c4ff6c8c9a527df8f165ccb6dc210e6cab8a43
+SHA512: 2044d29a187496807dedbde4574a1839945462f2feeccb462e8ada22481666e5d439698838f3bfdc550ed664ab27671753317a041cd40d8eb6767435fd663fcf
+Description: USB host support
+ Merge machine and distro options to create a basic machine task/package.
+OE: packagegroup-base
+PackageArch: x100
+
+Package: packagegroup-base-wifi-dbg
+Architecture: amd64
+Version: 1.0-r0
+Priority: optional
+Section: base
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+Recommends: iw-dbg, wireless-regdb-static-dbg, wpa-supplicant-dbg
+Filename: ./packagegroup-base-wifi-dbg_1.0-r0_amd64.deb
+Size: 820
+MD5sum: 7b2daa372a9f5cad00dbf2ae903837ef
+SHA1: ea5296a75b4e46d618448d3fff6c58049beba55a
+SHA256: 97b1da2b2d5940956f87154b06dd059668cacae2e710b671341429d1b52915a9
+SHA512: 40334b6a2503a8f63df3dd73d752a0f45079b73ff6f66bbf9027907d04cf8a3987e13f28033233c8e6226993551b4064a4d4601de09165e6c25e845923eae238
+Description: Merge machine and distro options to create a basic machine task/package
+ Merge machine and distro options to create a basic machine task/package.
+OE: packagegroup-base
+PackageArch: x100
+
+Package: packagegroup-base-wifi-dev
+Architecture: amd64
+Version: 1.0-r0
+Priority: optional
+Section: base
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+Recommends: iw-dev, wireless-regdb-static-dev, wpa-supplicant-dev
+Filename: ./packagegroup-base-wifi-dev_1.0-r0_amd64.deb
+Size: 820
+MD5sum: abd5ea2e5c3070e627f766badd0d792c
+SHA1: 89d55180672a240e268d9f41c83e4a69f6c1df88
+SHA256: b423999a8ea7aa43e738dccdf5c16df1df3acb71f2c2b65b6fc489646a8f6687
+SHA512: 9d20ee2cf85aa9db31780cde5203665575a51cd58b88e1786f5aad1760289d47249e8943c8922b6c83d79772fae823ae06a8be46a42fc34654111a4e3ab08e33
+Description: Merge machine and distro options to create a basic machine task/package
+ Merge machine and distro options to create a basic machine task/package.
+OE: packagegroup-base
+PackageArch: x100
+
+Package: packagegroup-base-wifi
+Architecture: amd64
+Version: 1.0-r0
+Priority: optional
+Section: base
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+Depends: iw, wireless-regdb-static, wpa-supplicant
+Recommends: kernel-module-aes, kernel-module-aes-generic, kernel-module-arc4, kernel-module-crypto_algapi, kernel-module-cryptomgr, kernel-module-ecb, kernel-module-ieee80211-crypt, kernel-module-ieee80211-crypt-ccmp, kernel-module-ieee80211-crypt-tkip, kernel-module-ieee80211-crypt-wep, kernel-module-michael-mic, kernel-module-zd1211rw
+Filename: ./packagegroup-base-wifi_1.0-r0_amd64.deb
+Size: 916
+MD5sum: 9850c5b47b4a65d2a773b834064e9f6a
+SHA1: 177a22fc9be2da0934c22141a8420a47b4dd0e30
+SHA256: 2c39226744c5b906bb20749c2b2b7b8959e6fa4786ca74f406df358dcb69b9b5
+SHA512: 87404c2805cfcd92d270951bdfded77739b8b3040baff967ee52a2fcfced43b78091332752831cf4f5b546250bc2619a18f30370636311c2be65348dd08a8cf5
+Description: WiFi support
+ Merge machine and distro options to create a basic machine task/package.
+OE: packagegroup-base
+PackageArch: x100
+
+Package: packagegroup-base-zeroconf-dbg
+Architecture: amd64
+Version: 1.0-r0
+Priority: optional
+Section: base
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+Recommends: avahi-daemon-dbg, libnss-mdns-dbg
+Filename: ./packagegroup-base-zeroconf-dbg_1.0-r0_amd64.deb
+Size: 812
+MD5sum: 0495392afa4dd120397f7bb28a76449e
+SHA1: aeeaabb5cfcdb3931661a42bd99c1c2bf9854c22
+SHA256: 002fb13b5f859e1c678f39235161abdf8bb296b67b44ac203c2a90b6d604335f
+SHA512: 52e171cda7da2f5a07427dfbad2d8f3f020760c9a613e23b33c26daf820b1e9de85a5a1c76d0608e3c0385a6fcc249f3632913fb51b5625c8ae0d8afb78463e7
+Description: Merge machine and distro options to create a basic machine task/package
+ Merge machine and distro options to create a basic machine task/package.
+OE: packagegroup-base
+PackageArch: x100
+
+Package: packagegroup-base-zeroconf-dev
+Architecture: amd64
+Version: 1.0-r0
+Priority: optional
+Section: base
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+Recommends: avahi-daemon-dev, libnss-mdns-dev
+Filename: ./packagegroup-base-zeroconf-dev_1.0-r0_amd64.deb
+Size: 812
+MD5sum: 7c2809664d0d545a38c989346499644e
+SHA1: 7f90ebfc3764f7ee0afc2d75590380f5ce1cea5b
+SHA256: b695cab241fc3f8d0a9b0d8ac15a6e0cf57fc1f353dd0a1478aa7c4f6f4a0ed1
+SHA512: 9cea3cce9633dcab5e545eef5163110a4e8ae76136ac687a171f5668cb81469dc88ab7b94cd8fa47b1572690454bb447310db47dc22f78dc3b0259f0976a2929
+Description: Merge machine and distro options to create a basic machine task/package
+ Merge machine and distro options to create a basic machine task/package.
+OE: packagegroup-base
+PackageArch: x100
+
+Package: packagegroup-base-zeroconf
+Architecture: amd64
+Version: 1.0-r0
+Priority: optional
+Section: base
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+Depends: avahi-daemon, libnss-mdns
+Filename: ./packagegroup-base-zeroconf_1.0-r0_amd64.deb
+Size: 808
+MD5sum: ad981e4f585e866c1e248c1ee60ee019
+SHA1: 1f1bc4bf96a89ceeb64861a69f81c93c287db2c3
+SHA256: 92d8350d7c33a2001bf61927bdf944c1af965286cf554c82c79b8a091b8fa65e
+SHA512: b1bbbb278ea25a9b11b096e98e8030178ae9414d0a5dfbff980c13ea93f80e57f35d2f445eea467a76b7f7b7467c74148becec472bbb1ef4c39c442402ffd957
+Description: Zeroconf support
+ Merge machine and distro options to create a basic machine task/package.
+OE: packagegroup-base
+PackageArch: x100
+
+Package: packagegroup-base
+Architecture: amd64
+Version: 1.0-r0
+Priority: optional
+Section: base
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+Depends: module-init-tools, packagegroup-base-acpi, packagegroup-base-alsa, packagegroup-base-ext2, packagegroup-base-ipv6, packagegroup-base-keyboard, packagegroup-base-nfs, packagegroup-base-pci, packagegroup-base-usbgadget, packagegroup-base-usbhost, packagegroup-base-zeroconf, packagegroup-distro-base, packagegroup-machine-base
+Recommends: kernel-module-input, kernel-module-nls-utf8, kernel-module-rtc-dev, kernel-module-rtc-proc, kernel-module-rtc-sysfs, kernel-module-uinput, kernel-module-unix
+Filename: ./packagegroup-base_1.0-r0_amd64.deb
+Size: 916
+MD5sum: 1b52b7eb5e4766672a7ded1d37a27e6e
+SHA1: 94b6868339ba0fa5ff9c9624a6a74b772969cad7
+SHA256: 000bd78c8d211ba2437202f3a9cbdff5a3a2b51ebbcf484b13e446fb97fb57b4
+SHA512: 70ff45dac25220e18e17047d4f65955c68b6561586a839d00976916fe3da413ad9df48d9e4d3d01fc33e93c45b9fba17224413a5e92e6260d2f896a7bbfc828b
+Description: Merge machine and distro options to create a basic machine task/package
+ Merge machine and distro options to create a basic machine task/package.
+OE: packagegroup-base
+PackageArch: x100
+
+Package: packagegroup-core-boot-dbg
+Architecture: amd64
+Version: 1.0-r0
+Priority: optional
+Section: devel
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+Recommends: base-files-dbg, base-passwd-dbg, busybox-dbg, grub-efi-dbg, kernel-dbg, keymaps-dbg, netbase-dbg, shadow-base-dbg, systemd-dbg, update-alternatives-opkg-dbg
+Filename: ./packagegroup-core-boot-dbg_1.0-r0_amd64.deb
+Size: 924
+MD5sum: 1928d747a8f6d9ecf2ac9dcfb861e05b
+SHA1: 8bdc59161f47ceb4a8c5c69d21e75fb5d63500cb
+SHA256: ce253dad78768fbb41d945016919df8a052121ad4797fcad82a3b66918374c4d
+SHA512: 217e23853a6eaa1888df846e9dcd2145353bbf7cab464d2cea8521d87e9436f5594da34cc2f11bc5d4d2e7b116fc86df16c131fd8b3aa391c1830a386aa2b3e8
+Description: Minimal boot requirements - Debugging files
+ The minimal set of packages required to boot the system  This package
+ contains ELF symbols and related sources for debugging purposes.
+OE: packagegroup-core-boot
+PackageArch: x100
+
+Package: packagegroup-core-boot-dev
+Architecture: amd64
+Version: 1.0-r0
+Priority: optional
+Section: devel
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+Recommends: base-files-dev, base-passwd-dev, busybox-dev, grub-efi-dev, kernel-dev, keymaps-dev, netbase-dev, packagegroup-core-boot (= 1.0-r0), shadow-base-dev, systemd-dev, update-alternatives-opkg-dev
+Filename: ./packagegroup-core-boot-dev_1.0-r0_amd64.deb
+Size: 956
+MD5sum: 026d40ae277bd65de6a4a8ac37f36b1d
+SHA1: b860f9889bbc3b5b7b1e8c3f7f40ae790ed9c484
+SHA256: e10eca3799659dcfb12191a5d5a6145f705872203f481c77aa543e51404e24de
+SHA512: 3174351ae7ec9a81363225dd2bed481a7cd431a2e0e676a426f9ce94032206c52e71d108a456b1f478e44ceb58b6c1c0b9d0b2cacf941a840c8297b6b3737b48
+Description: Minimal boot requirements - Development files
+ The minimal set of packages required to boot the system  This package
+ contains symbolic links, header files, and related items necessary for
+ software development.
+OE: packagegroup-core-boot
+PackageArch: x100
+
+Package: packagegroup-core-boot
+Architecture: amd64
+Version: 1.0-r0
+Priority: optional
+Section: base
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+Depends: base-files, base-passwd, busybox, grub-efi, kernel, keymaps, netbase, shadow-base, systemd, update-alternatives-opkg
+Recommends: busybox-syslog
+Filename: ./packagegroup-core-boot_1.0-r0_amd64.deb
+Size: 868
+MD5sum: 2044b182186565e121654c6f4ccf9233
+SHA1: 2fe2a21e30ef948c9423bbe4b6c8c8dd0ed7f36b
+SHA256: a09e78f4977275723502d2985873efd73045a2a17add5e0cb7f03869cc8000d1
+SHA512: 68bf03fb87ab303eb78078979141b9cb5b69e5c9be9471b3ea700690e8e817ac16c2a65a5332b46b37e4ba8f4304c87f7f925edb5d2da35cd17bb7453dfd9f0b
+Description: Minimal boot requirements
+ The minimal set of packages required to boot the system
+OE: packagegroup-core-boot
+PackageArch: x100
+
+Package: packagegroup-distro-base-dbg
+Architecture: amd64
+Version: 1.0-r0
+Priority: optional
+Section: base
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+Filename: ./packagegroup-distro-base-dbg_1.0-r0_amd64.deb
+Size: 776
+MD5sum: 5cccdf98681ff221982f76fdfe18cfdd
+SHA1: 70e30cc85ffc3b44d864a8a9fd498e7546121a17
+SHA256: 0a18280e7be49980c9c04087ef0f53b75a1c9844220d5d13c3b67f9faee1a145
+SHA512: f326f230668a86af679a6e78b3fc79db97d277992f7a0aed645f4473ff91f17246ab935d87315b250ef9b4c6a0741ad80a861c880a544ef84e4e1752dbf84d72
+Description: Merge machine and distro options to create a basic machine task/package
+ Merge machine and distro options to create a basic machine task/package.
+OE: packagegroup-base
+PackageArch: x100
+
+Package: packagegroup-distro-base-dev
+Architecture: amd64
+Version: 1.0-r0
+Priority: optional
+Section: base
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+Filename: ./packagegroup-distro-base-dev_1.0-r0_amd64.deb
+Size: 776
+MD5sum: c2255648cddf63648e5b427556795fdf
+SHA1: 8e49744be0e28032a6ee05fe0082a051d13fe308
+SHA256: 5206c4d8abeb47ddb80c4cd9810b35a81172a7db2f319f1e2a5af8baacbe99a0
+SHA512: f1e7d6ce0cdb6c81ea3df0ae0e6f58c43271ff616c03f6de1bf494c06c9442b284d036d51cf3b2e5142b0cca50445740a997349f1ebf33039cf7ce543c2c33b7
+Description: Merge machine and distro options to create a basic machine task/package
+ Merge machine and distro options to create a basic machine task/package.
+OE: packagegroup-base
+PackageArch: x100
+
+Package: packagegroup-distro-base
+Architecture: amd64
+Version: 1.0-r0
+Priority: optional
+Section: base
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+Filename: ./packagegroup-distro-base_1.0-r0_amd64.deb
+Size: 776
+MD5sum: 1e514815ee7653c5368c12af3132f660
+SHA1: 7178aacdc9713bde4dd293a221a0fbfd41218c21
+SHA256: bb558849b3839241853b545ba41fe8f1271d7f31829be273418a3a7c324ea5f9
+SHA512: 21adcf4bd26e8b45960a48ce7e9e4fa29b31e8cd4b4508ba5d11b2ba4367721350fb8662fce21d718e68c17c71f4ce7130ce1e6afdeb893090346d137e600a9c
+Description: nodistro extras
+ Merge machine and distro options to create a basic machine task/package.
+OE: packagegroup-base
+PackageArch: x100
+
+Package: packagegroup-machine-base-dbg
+Architecture: amd64
+Version: 1.0-r0
+Priority: optional
+Section: base
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+Filename: ./packagegroup-machine-base-dbg_1.0-r0_amd64.deb
+Size: 776
+MD5sum: 1e4c493f22cd61b773ee31ce604cc188
+SHA1: e2f48bdc25501634ba57eb85159aa874d92bdc64
+SHA256: 847ba06081fc0ed9aa579da51208dd07613b4995c49c55c139109940a0e7fa32
+SHA512: 72bd16aee4232a3013ed0d507e9cdda482c9165ac236ad2b107d068cf0f406e748efb63912593a68c827894424e32a3f49cab483ed9e4fc55f1fa03d64233918
+Description: Merge machine and distro options to create a basic machine task/package
+ Merge machine and distro options to create a basic machine task/package.
+OE: packagegroup-base
+PackageArch: x100
+
+Package: packagegroup-machine-base-dev
+Architecture: amd64
+Version: 1.0-r0
+Priority: optional
+Section: base
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+Filename: ./packagegroup-machine-base-dev_1.0-r0_amd64.deb
+Size: 776
+MD5sum: 63ac43a89b4f9ca81d8cb614416055d5
+SHA1: 162d4d74475745e92cc404b2e1064f45bddc3019
+SHA256: adc8d07a3648440d612bc87942dfff4c3b4963b6266e6c28d64f696199b32852
+SHA512: a6aec3e980a8c9f9c6d9cb3b0ecdc10195ade7353760903ae05c4973fb1d46d4776b767f69801f71a15735d28497e5f8947fcc38e6ad8bf82583a5869ecd22c2
+Description: Merge machine and distro options to create a basic machine task/package
+ Merge machine and distro options to create a basic machine task/package.
+OE: packagegroup-base
+PackageArch: x100
+
+Package: packagegroup-machine-base
+Architecture: amd64
+Version: 1.0-r0
+Priority: optional
+Section: base
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+Recommends: libegl-mesa, libegl-mesa-dev, libgbm, libgbm-dev, libgl-mesa, libgl-mesa-dev, libgles1-mesa, libgles1-mesa-dev, libgles2-mesa, libgles2-mesa-dev, libgles3-mesa, libgles3-mesa-dev, libglx-mesa, libglx-mesa-dev, libosmesa, libosmesa-dev, mesa, mesa-megadriver, mesa-tools, mesa-vdpau-drivers, mesa-vulkan-drivers
+Filename: ./packagegroup-machine-base_1.0-r0_amd64.deb
+Size: 900
+MD5sum: c2a029ef457bedf8bd59f0712d84d044
+SHA1: 8729163956ed6e9a8a2ed4ac0dd3bc89af399226
+SHA256: ea2a525628ec6b40b9a1ca941c1d48eaf22f09dbbd074c22de35495c86c3af22
+SHA512: 3c03567ea19d2b051700977c0ce8f50ec450892e4ca38dc4050650925b60ec087221249989b9de283454e5fe6c8ea891d1258a387af03b7ad89f8b6ac6286571
+Description: Extra packages required to fully support x100 hardware
+ Merge machine and distro options to create a basic machine task/package.
+OE: packagegroup-base
+PackageArch: x100
+
+Package: perf-dbg
+Architecture: amd64
+Version: 6.18.46-r2
+Priority: optional
+Section: devel
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+Recommends: glibc-dbg, libatomic-dbg, libdebuginfod-dbg, libdw-dbg, libelf-dbg, liblzma-dbg, libpython3-dbg, libstdc++-dbg, libtraceevent-dbg, libzstd-dbg, slang-dbg, zlib-dbg
+Filename: ./perf-dbg_6.18.46-r2_amd64.deb
+Size: 8742220
+MD5sum: 1d6c05be3efc0a30a34b45f8928c17a8
+SHA1: 9e096f1b3227753d9d8acdf81218d2e188c752cf
+SHA256: 47e7bffa384fc22171cdcc5315ab4fe7316351163837aa68f23039be4e1bab84
+SHA512: 3138d0871d4e2fcacb0eaff456cf2c1b290d48b1104730a6ab18435e0f78da772dd19c17a959104f2dd337e8cef681e2f0b9ba844ce4ed79dd36acc6dd9367f7
+Homepage: https://perf.wiki.kernel.org/index.php/Main_Page
+Description: Performance analysis tools for Linux - Debugging files
+ Performance counters for Linux are a new kernel-based subsystem that
+ provide a framework for all things performance analysis. It covers
+ hardware level (CPU/PMU, Performance Monitoring Unit) features and
+ software features (software counters, tracepoints) as well.  This package
+ contains ELF symbols and related sources for debugging purposes.
+OE: perf
+PackageArch: x100
+
+Package: perf-dev
+Architecture: amd64
+Version: 6.18.46-r2
+Priority: optional
+Section: devel
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+Recommends: bash-dev, binutils-dev, elfutils-dev, glibc-dev, libatomic-dev, libdebuginfod-dev, libdw-dev, libelf-dev, liblzma-dev, libpython3-dev, libstdc++-dev, libtraceevent-dev, libunwind-dev, libzstd-dev, perf (= 6.18.46-r2), perl-dev, perl-modules-dev, python3-dev, python3-modules-dev, slang-dev, xz-dev, zlib-dev, zstd-dev
+Filename: ./perf-dev_6.18.46-r2_amd64.deb
+Size: 3208
+MD5sum: 2ac2844bc4c665c32303569ba57f97b3
+SHA1: f11bb328aeee8885d52ccd289285d0862ffb5bc2
+SHA256: d6f2db304055b167d944575339c96a8d4339d11cece742e1d10c3b32d7926775
+SHA512: 5efaf954cf81b9857e332e5ff75e5d9a443b8130a0f87705d1c84adc2316830f387941eecdff158222de9e9296208079bd0051d0498390c601c1e43a41cfdf96
+Homepage: https://perf.wiki.kernel.org/index.php/Main_Page
+Description: Performance analysis tools for Linux - Development files
+ Performance counters for Linux are a new kernel-based subsystem that
+ provide a framework for all things performance analysis. It covers
+ hardware level (CPU/PMU, Performance Monitoring Unit) features and
+ software features (software counters, tracepoints) as well.  This package
+ contains symbolic links, header files, and related items necessary for
+ software development.
+OE: perf
+PackageArch: x100
+
+Package: perf-python
+Architecture: amd64
+Version: 6.18.46-r2
+Priority: optional
+Section: base
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+Depends: bash, libatomic1 (>= 15.2.0), libc6 (>= 2.43+git0+ce1013a197), libdebuginfod1 (>= 0.194), libdw1 (>= 0.194), libelf1 (>= 0.194), liblzma5 (>= 5.8.2), libpython3.14-1.0 (>= 3.14.4), libstdc++6 (>= 15.2.0), libtraceevent1 (>= 1.9.0), libz1 (>= 1.3.2), libzstd1 (>= 1.5.7), python3, python3-modules, slang (>= 2.3.3)
+Filename: ./perf-python_6.18.46-r2_amd64.deb
+Size: 1081036
+MD5sum: a97b46ec40233d288011395c879b76c9
+SHA1: 7e802342c49029708a3e06342d30e31c804376cf
+SHA256: eb6269e54b10c82816d9ce47f7c7c3540905bb8134e3213a04320177b8922ec8
+SHA512: 25dfd2faab34f95e1a8f08659b5ad60a39b0f7a2a760f31cea026d419563c5b8008ab444aa40800ed2b9ea86b52b31603f3f92196f93c3eb69a2dc341d818f31
+Homepage: https://perf.wiki.kernel.org/index.php/Main_Page
+Description: Performance analysis tools for Linux
+ Performance counters for Linux are a new kernel-based subsystem that
+ provide a framework for all things performance analysis. It covers
+ hardware level (CPU/PMU, Performance Monitoring Unit) features and
+ software features (software counters, tracepoints) as well.
+OE: perf
+PackageArch: x100
+
+Package: perf-tests
+Architecture: amd64
+Version: 6.18.46-r2
+Priority: optional
+Section: base
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+Depends: bash, perl, python3
+Filename: ./perf-tests_6.18.46-r2_amd64.deb
+Size: 155368
+MD5sum: 8c7fba7b1504ef1d2b58ccefef9e208a
+SHA1: ed59f23ffd997164c8e3f50fb1147904a16cd274
+SHA256: a8825ae6251d2c08c6d7b2be91c89de62860219f858c294c7ce43e6dcf011bb4
+SHA512: 149361cdf9b8a3df1e5fd6522fe440e7ef76788092fdb040aee513bea7e3f9f843460a9e887db460b56a17d6766ced08781d69e3dc3b9c4d2f229de419ec2bea
+Homepage: https://perf.wiki.kernel.org/index.php/Main_Page
+Description: Performance analysis tools for Linux
+ Performance counters for Linux are a new kernel-based subsystem that
+ provide a framework for all things performance analysis. It covers
+ hardware level (CPU/PMU, Performance Monitoring Unit) features and
+ software features (software counters, tracepoints) as well.
+OE: perf
+PackageArch: x100
+
+Package: perf
+Architecture: amd64
+Version: 6.18.46-r2
+Priority: optional
+Section: base
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+Depends: bash, elfutils, libatomic1 (>= 15.2.0), libc6 (>= 2.43+git0+ce1013a197), libdebuginfod1 (>= 0.194), libdw1 (>= 0.194), libelf1 (>= 0.194), liblzma5 (>= 5.8.2), libpython3.14-1.0 (>= 3.14.4), libstdc++6 (>= 15.2.0), libtraceevent1 (>= 1.9.0), libz1 (>= 1.3.2), libzstd1 (>= 1.5.7), slang (>= 2.3.3)
+Suggests: perf-archive, perf-python, perf-tests
+Filename: ./perf_6.18.46-r2_amd64.deb
+Size: 1393584
+MD5sum: fd1ebc8296f72f1f1cd7803374b54c83
+SHA1: 6948c1091f964476f1378a98b9fcf7c77bd15356
+SHA256: 4f997d4424f4be70e3421f7541f1f8c3f709b3898560852a9d09cc0f0c404b08
+SHA512: 8358e1bb56981b20df5bf3e41c2283d8445bd2255459620563fdfb02bc9be8deddffa2e787d414ce2161986d4b9f80c5005ff76389d58a6e8a0b2657fb6e7aa5
+Homepage: https://perf.wiki.kernel.org/index.php/Main_Page
+Description: Performance analysis tools for Linux
+ Performance counters for Linux are a new kernel-based subsystem that
+ provide a framework for all things performance analysis. It covers
+ hardware level (CPU/PMU, Performance Monitoring Unit) features and
+ software features (software counters, tracepoints) as well.
+OE: perf
+PackageArch: x100
+
+Package: rtla-dbg
+Architecture: amd64
+Version: 6.18.46-r0
+Priority: optional
+Section: devel
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+Recommends: cpupower-dbg, glibc-dbg, libtraceevent-dbg, libtracefs-dbg
+Filename: ./rtla-dbg_6.18.46-r0_amd64.deb
+Size: 100108
+MD5sum: b9a1509472cb61ae2859f2f0a6af5568
+SHA1: 7b2ef4d8dc6917ea3f68eda66c4f97586b700bdd
+SHA256: e6bef112b8c105308d107717280d1f4075f5a57d4ce381c3e75ad52bc64be937
+SHA512: 0842dd033d0f08a0ce669ebb2eeef6b548db426c01c3d72b9bf8c208573a327e0a69aaad741cdabf7281e8460fa01065e9416db9dd400f8a04179aa4cccee37f
+Description: Real-Time Linux Analysis tool - Debugging files
+ Real-Time Linux Analysis tool.  This package contains ELF symbols and
+ related sources for debugging purposes.
+OE: rtla
+PackageArch: x100
+
+Package: rtla-dev
+Architecture: amd64
+Version: 6.18.46-r0
+Priority: optional
+Section: devel
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+Recommends: bash-completion-dev, bash-dev, cpupower-dev, glibc-dev, libtraceevent-dev, libtracefs-dev, rtla (= 6.18.46-r0)
+Filename: ./rtla-dev_6.18.46-r0_amd64.deb
+Size: 888
+MD5sum: b990e6d55d85d0041be1e75859966f34
+SHA1: 68266120c439d0ca2d1a998a65e24f8964b889bf
+SHA256: a1e2f790199fc44a0005408a6ba7286dc9a91f3da75604342ac6ee01bc4e80de
+SHA512: 45c08717535ecd308cfb259c2b78109260eecf6b4acf3f0d076d7ad574e300b8aed28404f14b8cb72bd6dd8079b346936f616133001b3caa646a856ad5c6bf78
+Description: Real-Time Linux Analysis tool - Development files
+ Real-Time Linux Analysis tool.  This package contains symbolic links,
+ header files, and related items necessary for software development.
+OE: rtla
+PackageArch: x100
+
+Package: rtla
+Architecture: amd64
+Version: 6.18.46-r0
+Priority: optional
+Section: base
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+Depends: bash, cpupower (>= 6.18.46), libc6 (>= 2.43+git0+ce1013a197), libtraceevent1 (>= 1.9.0), libtracefs1 (>= 1.8.3)
+Filename: ./rtla_6.18.46-r0_amd64.deb
+Size: 37536
+MD5sum: 6e2cf5699510a5fbb4f3a6531988d30a
+SHA1: abef2c352d7d77e3f67d156995fdd31ef8aa9a75
+SHA256: 401f751f62e80e842ad09d01b0c9b4455d9dc19d72cbc045bce11b97e1a8e4c9
+SHA512: 0d1e9d45464dc6da6d3d79b3b3a93a18a4ee22c4d0c31b1d15e43b047c2ca926fdef2176ad40bc8c053c2cb8e7140a17a600117bfed95f30a21b4fa290a00eeb
+Description: Real-Time Linux Analysis tool
+ Real-Time Linux Analysis tool.
+OE: rtla
+PackageArch: x100
+
+Package: shadow-securetty-dbg
+Architecture: amd64
+Version: 4.6-r0
+Priority: optional
+Section: devel
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+Filename: ./shadow-securetty-dbg_4.6-r0_amd64.deb
+Size: 828
+MD5sum: 6788376a227186bdc8aea632767c0951
+SHA1: 860e9f83608d3159bd454b6ca0defb5588c956bb
+SHA256: c849f933d634dc2cb0e46a1eba0ae9ad939ff16ff92b496a1d27235748eac86e
+SHA512: 49e874af7c313eacfc33a13efda245ce967cd869de06e658ef62846731980d72402d8a842b315ef1903236a3383ba67fc609cfb5a5a355660bd96fccfcba322f
+Description: Provider of the machine specific securetty file - Debugging files
+ Provider of the machine specific securetty file.  This package contains
+ ELF symbols and related sources for debugging purposes.
+OE: shadow-securetty
+PackageArch: x100
+
+Package: shadow-securetty-dev
+Architecture: amd64
+Version: 4.6-r0
+Priority: optional
+Section: devel
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+Recommends: shadow-securetty (= 4.6-r0)
+Filename: ./shadow-securetty-dev_4.6-r0_amd64.deb
+Size: 860
+MD5sum: 9b6f0185affba961611e138f5d346340
+SHA1: 6527475b1b8b7deccb7b4d7da61350e67921376d
+SHA256: 85355bb0955bf6f414f7e59fe6c73ed45e42ed771264827d1fc94607dc156991
+SHA512: 18ee0fed6673c7959fd5fa7d92d30fd91f79882de468375a72d3817fab4160e63bc2f955e8e84822b272ddb4995e2dc98bc488f15a91af7fe32950584706ba96
+Description: Provider of the machine specific securetty file - Development files
+ Provider of the machine specific securetty file.  This package contains
+ symbolic links, header files, and related items necessary for software
+ development.
+OE: shadow-securetty
+PackageArch: x100
+
+Package: shadow-securetty
+Architecture: amd64
+Version: 4.6-r0
+Priority: optional
+Section: base utils
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+Filename: ./shadow-securetty_4.6-r0_amd64.deb
+Size: 1468
+MD5sum: fc82cea9aff5f7f465d24a6fce3d16d5
+SHA1: 0eea188cdf50490f9d594074e9f4591362c87ae5
+SHA256: 237261de698390fa8cf72df9f83a264df9fe580740eafc5d6959e74c93f0acb5
+SHA512: 426509a4cee2a484b3b9d85a6b80a18ff5984f7c5663126465ac20590b8abde00e91412d507f4791a22719fe10e6a7d416dd5c6deed2855be053c2cc99ed9aa1
+Description: Provider of the machine specific securetty file
+ Provider of the machine specific securetty file.
+OE: shadow-securetty
+PackageArch: x100
+
+Package: spidev-test-dbg
+Architecture: amd64
+Version: 6.18.46-r0
+Priority: optional
+Section: devel
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+Recommends: glibc-dbg
+Filename: ./spidev-test-dbg_6.18.46-r0_amd64.deb
+Size: 15784
+MD5sum: f1bb74eeee255c6e807ebc67e99d2169
+SHA1: 14822822e55e40d9fabdfad3785419920eceeffc
+SHA256: 87b2a0cbca83276ee14a17b184472c0ab48465d335aab568289e5533603337b3
+SHA512: 817d50e43098288402e61885d531e34a296e3830c519491c411261958219dd313d31cf8612039aff0a4a0c2cf8029fe91c9ec696d07d9a82c76e2c4e1e8b6a61
+Description: Test SPI devices - Debugging files
+ SPI testing utility using the spidev driver  This package contains ELF
+ symbols and related sources for debugging purposes.
+OE: spidev-test
+PackageArch: x100
+
+Package: spidev-test-dev
+Architecture: amd64
+Version: 6.18.46-r0
+Priority: optional
+Section: devel
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+Recommends: bash-completion-dev, glibc-dev, spidev-test (= 6.18.46-r0)
+Filename: ./spidev-test-dev_6.18.46-r0_amd64.deb
+Size: 884
+MD5sum: eb55041ffeb4c81eea91fe09b1251423
+SHA1: 8e5bc8e4c55ef46e37f9eece079c5916b6b21c4f
+SHA256: 78f4c9a98408479c675e89cfdabf396e6a16abc7ed136749f9a42b3da97e1233
+SHA512: 302d758755f740f708acb9f54c40e806ddfdd9c65374f3a61c0279ebdfacbf93b3f899be900e4ebc83b867e9d9f54d32886b814be4f4b206925a61381e5d7de7
+Description: Test SPI devices - Development files
+ SPI testing utility using the spidev driver  This package contains
+ symbolic links, header files, and related items necessary for software
+ development.
+OE: spidev-test
+PackageArch: x100
+
+Package: spidev-test
+Architecture: amd64
+Version: 6.18.46-r0
+Priority: optional
+Section: base
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+Depends: libc6 (>= 2.43+git0+ce1013a197)
+Filename: ./spidev-test_6.18.46-r0_amd64.deb
+Size: 7776
+MD5sum: e4b68ef6ed8a8687f780fad74cec8918
+SHA1: 09d135869f104f62da7c45e499e11fc7753ef4d8
+SHA256: 20a40cbbf71ca2594cdaabd92d706ce7728539cab04b473ed97006bfb0066eb3
+SHA512: 13bb4cd22e9f794352d686d7d59251453f2c39f7991a464a18454366526fab56d28953edacba24a94b0db09aab7c96f7efb167abda63aff7e15b5819b0a217a8
+Description: Test SPI devices
+ SPI testing utility using the spidev driver
+OE: spidev-test
+PackageArch: x100
+
+Package: systemd-bootconf-dbg
+Architecture: amd64
+Version: 1.00-r0
+Priority: optional
+Section: devel
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+Filename: ./systemd-bootconf-dbg_1.00-r0_amd64.deb
+Size: 816
+MD5sum: 03f7d7f6e00585c143707ec8606fd39c
+SHA1: f55f3727a2892399ac3c425fe8a6ae263743f54a
+SHA256: 237d21eac2a615f2498b7aa2c92969861bb0b58c09b029a579898291fbf8c317
+SHA512: 05b0108f3106ca7ad34b0a48c6a78e5b2ee8bb647a13ee8a767ea6ed2b14f6752249563482a283fa1d9522e760bfb2e5f07a16f17152eaeb5e87a243f33672a0
+Description: Basic systemd-boot configuration files - Debugging files
+ Basic systemd-boot configuration files.  This package contains ELF
+ symbols and related sources for debugging purposes.
+OE: systemd-bootconf
+PackageArch: x100
+
+Package: systemd-bootconf-dev
+Architecture: amd64
+Version: 1.00-r0
+Priority: optional
+Section: devel
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+Recommends: systemd-bootconf (= 1.00-r0)
+Filename: ./systemd-bootconf-dev_1.00-r0_amd64.deb
+Size: 848
+MD5sum: 81d5437be425a49a68e2f5432d88c434
+SHA1: 0916ff665c674ef2e29926df88485bb0d3c56e62
+SHA256: 9109cbdda9fccdff9932ca54df7ae2a357ffeefae7aca8db2b04a8231e5d0d89
+SHA512: b904ee46a9256b64e7ffce26ca37a783ba57379c7abaa363d2178e5d0d774001e0cd6596741b560145b1ff552180124780e214344ae804dee7cfccb6a32ed3ea
+Description: Basic systemd-boot configuration files - Development files
+ Basic systemd-boot configuration files.  This package contains symbolic
+ links, header files, and related items necessary for software
+ development.
+OE: systemd-bootconf
+PackageArch: x100
+
+Package: systemd-bootconf
+Architecture: amd64
+Version: 1.00-r0
+Priority: optional
+Section: base
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+Provides: virtual-systemd-bootconf
+Filename: ./systemd-bootconf_1.00-r0_amd64.deb
+Size: 980
+MD5sum: 5242d4b468c146238de6a0469d11138b
+SHA1: ae5229f518faa60ec4e53265d0f6ce6703251232
+SHA256: 7ea6d9b870818f2bb4773fbeaad2023c39bec21d7b72412c3241d39337797e4e
+SHA512: 0dc212057d21d380eab71cb40ede76e850a7e12e9507b33cbbcfab0449809ea28aa9de71c75aa22833b25321d92493946b3415270e7c86aa75084bdb543ef3be
+Description: Basic systemd-boot configuration files
+ Basic systemd-boot configuration files.
+OE: systemd-bootconf
+PackageArch: x100
+
+Package: systemd-conf-dbg
+Architecture: amd64
+Version: 1:1.0-r0
+Priority: optional
+Section: devel
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+Filename: ./systemd-conf-dbg_1.0-r0_amd64.deb
+Size: 892
+MD5sum: 40744c180620aac4c18a3aea687af5a1
+SHA1: dc651a328d2358d29cb4b9bb32a89471d07f0487
+SHA256: afe9bae40649572797ba3fbc2b62b7e0a72169a16e3735f8e2a8a62dbd94f40f
+SHA512: 1fbd1890d880091945da8ccf2c686ecb7d06322a6a007456e20142215f29d4ebad450869c2bd48826222bbdd140e00e9840ceb5cf814f55887f80bcc1b2929e9
+Description: Systemd system configuration - Debugging files
+ Systemd may require slightly different configuration for different
+ machines.  For example, qemu machines require a longer
+ DefaultTimeoutStartSec setting.  This package contains ELF symbols and
+ related sources for debugging purposes.
+OE: systemd-conf
+PackageArch: x100
+
+Package: systemd-conf-dev
+Architecture: amd64
+Version: 1:1.0-r0
+Priority: optional
+Section: devel
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+Recommends: systemd-conf (= 1:1.0-r0)
+Filename: ./systemd-conf-dev_1.0-r0_amd64.deb
+Size: 924
+MD5sum: d8b48fa9272570d6d3b15b4a9eb2c00e
+SHA1: 39b7131913740be84fc42802adc3cfc183005479
+SHA256: e04e0abf1fb49d8d64b5aa07b467feba775a75769043dbebf3b21bdea2fab483
+SHA512: bacd7e4375dd20aa7fa62c9e8da3da8ab2898e625b9cc47657f16b738cf55adf35238621431cffb144288255719c3a102cc950f4513ab65646266ccc223af37e
+Description: Systemd system configuration - Development files
+ Systemd may require slightly different configuration for different
+ machines.  For example, qemu machines require a longer
+ DefaultTimeoutStartSec setting.  This package contains symbolic links,
+ header files, and related items necessary for software development.
+OE: systemd-conf
+PackageArch: x100
+
+Package: systemd-conf
+Architecture: amd64
+Version: 1:1.0-r0
+Priority: optional
+Section: base
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+Filename: ./systemd-conf_1.0-r0_amd64.deb
+Size: 1308
+MD5sum: 2d4f55e3b574d2275fbc234f457b7bdf
+SHA1: 5f1068d048b201579f298b77771377e967a1a0be
+SHA256: 96b5839ad829e3cbfae02dd35e3129099005791b893f02b1a422ada087ec7267
+SHA512: f2e9f0bed79d212e1020debb44be54c25277d628dd8700b533d4392d8d0268cfca9f1b7599815c9adff8ff14bdf809f35b608a38c843b9ed73c832aaf97b7187
+Description: Systemd system configuration
+ Systemd may require slightly different configuration for different
+ machines.  For example, qemu machines require a longer
+ DefaultTimeoutStartSec setting.
+OE: systemd-conf
+PackageArch: x100
+
+Package: systemd-serialgetty-dbg
+Architecture: amd64
+Version: 1.0-r0
+Priority: optional
+Section: devel
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+Filename: ./systemd-serialgetty-dbg_1.0-r0_amd64.deb
+Size: 880
+MD5sum: 7619c08d0474a4fc0e817511413c6b5a
+SHA1: bbbf0ef35791065478973eb6544881f382d2859a
+SHA256: 89b86d83babcae1ac124340134bc74b1e6bb3e63e53580da70b6b35ed79a845e
+SHA512: eb8080c76554ba987a01b46377270d9d54686fe097c40907ae62533ed3eb173d62e7d6d25da42a03e89db252d43eeaafcbfe4c63f72f1d1c71db15a188e5e6bf
+Homepage: https://www.freedesktop.org/wiki/Software/systemd/
+Description: Serial terminal support for systemd (using SERIAL_CONSOLES) - Debugging files
+ Serial terminal support for systemd (using SERIAL_CONSOLES).  This
+ package contains ELF symbols and related sources for debugging purposes.
+OE: systemd-serialgetty
+PackageArch: x100
+
+Package: systemd-serialgetty-dev
+Architecture: amd64
+Version: 1.0-r0
+Priority: optional
+Section: devel
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+Recommends: systemd-serialgetty (= 1.0-r0)
+Filename: ./systemd-serialgetty-dev_1.0-r0_amd64.deb
+Size: 908
+MD5sum: 95243d6cd8ee24cfa9e901bda9e138ae
+SHA1: b81068991b0d9435c992eef5b29e96b76f184cdc
+SHA256: 254d1851c8d53fef42d758d8c1ad3b145c538e1b8ddce3ac8864a507981a833e
+SHA512: c9a262955247682016b9b266461266f8985584b3b827ecffdb6c7112a97e5011c75593d29b752d4d441a51198fa2a495cb3f157b34f9436489788f10f9c02d4e
+Homepage: https://www.freedesktop.org/wiki/Software/systemd/
+Description: Serial terminal support for systemd (using SERIAL_CONSOLES) - Development files
+ Serial terminal support for systemd (using SERIAL_CONSOLES).  This
+ package contains symbolic links, header files, and related items
+ necessary for software development.
+OE: systemd-serialgetty
+PackageArch: x100
+
+Package: systemd-serialgetty
+Architecture: amd64
+Version: 1.0-r0
+Priority: optional
+Section: base
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+Filename: ./systemd-serialgetty_1.0-r0_amd64.deb
+Size: 928
+MD5sum: 1530f329b318c0d91b0cdfa3497f52c4
+SHA1: cb680d2522d5fdfa7524dafde1bc25a53166f38a
+SHA256: 49279fc373a7d630880938a8ca95b635e98da9ca5bce4be7a3579f1061b4da9d
+SHA512: b5935d66bd6176ec0b2ba050352912c8914d494a4c95f13b877e45d0a78f3ace68760d8a48558d242e2df4709179249309769107f059b46b105fa74a16662039
+Homepage: https://www.freedesktop.org/wiki/Software/systemd/
+Description: Serial terminal support for systemd (using SERIAL_CONSOLES)
+ Serial terminal support for systemd (using SERIAL_CONSOLES).
+OE: systemd-serialgetty
+PackageArch: x100
+
+Package: weston-init-dbg
+Architecture: amd64
+Version: 1.0-r0
+Priority: optional
+Section: devel
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+Filename: ./weston-init-dbg_1.0-r0_amd64.deb
+Size: 864
+MD5sum: dfd46bb6604e64e795383baaf93055d0
+SHA1: 0f9c13841da88595bd3824f6acbb99a8972515a4
+SHA256: 246e9f3126a66d0dcbed0b43f76fd8f85b48ef52fd6838422ee15fc2e8f46842
+SHA512: 38758661b8c2bf1c89193ec6beadad4c800898a9fe8126624b98496315947f04e4a7a7f6eb1dde0de86ccec245703de1b4ca2cc36adfc03239ca14ec447340c7
+Homepage: https://www.yoctoproject.org/
+Description: Startup script and systemd unit file for the Weston Wayland compositor - Debugging files
+ Startup script and systemd unit file for the Weston Wayland compositor.
+ This package contains ELF symbols and related sources for debugging
+ purposes.
+OE: weston-init
+PackageArch: x100
+
+Package: weston-init-dev
+Architecture: amd64
+Version: 1.0-r0
+Priority: optional
+Section: devel
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+Recommends: base-files-dev, base-passwd-dev, kbd-dev, shadow-dev, shadow-sysroot-dev, weston-dev, weston-init (= 1.0-r0), weston-xwayland-dev
+Filename: ./weston-init-dev_1.0-r0_amd64.deb
+Size: 940
+MD5sum: dad5648cedd48f1508081077d7476fdd
+SHA1: 15316e122b950e463689ea886e0cadd40ce79af5
+SHA256: 39fa8e89e0233b04e03ab34d718bd3f3fda80aab4e173b5429f7faeddb90a89b
+SHA512: cee83930f2763373f1c864a1591fa80b192a242d03ef79b9200ca7d52567c95d3f19c7d2a48f6756021463b1d4b762a0f7c45e8ba8c9ac11571227a50f3c3292
+Homepage: https://www.yoctoproject.org/
+Description: Startup script and systemd unit file for the Weston Wayland compositor - Development files
+ Startup script and systemd unit file for the Weston Wayland compositor.
+ This package contains symbolic links, header files, and related items
+ necessary for software development.
+OE: weston-init
+PackageArch: x100
+
+Package: weston-init
+Architecture: amd64
+Version: 1.0-r0
+Priority: optional
+Section: base
+Maintainer: OE-Core Developers <openembedded-core@lists.openembedded.org>
+Depends: base-files, base-passwd, kbd, shadow, weston, weston-xwayland
+Filename: ./weston-init_1.0-r0_amd64.deb
+Size: 5124
+MD5sum: 73dc86684810693220a3c4fed1683236
+SHA1: 2d2a7d12b4d4b947f6ac6535d702e5c1b16108b2
+SHA256: c5f723627d75b3da42e8abf13fe4d4e7fd6c643402441a8af71cbef8f3d1cc4b
+SHA512: 82c550d06a0a2d9c9ae1f7db666083d1722a54a982eea26e0a187738624f1c96255bf1a19f32efd5628bd5fd7895c4757872fd410b42a8b3673e2a87a75dc045
+Homepage: https://www.yoctoproject.org/
+Description: Startup script and systemd unit file for the Weston Wayland compositor
+ Startup script and systemd unit file for the Weston Wayland compositor.
+OE: weston-init
+PackageArch: x100
+
